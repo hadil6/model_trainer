@@ -1,0 +1,233 @@
+{
+  "job_metadata": {
+    "job_id": "d2ba4576-d094-4471-8be3-2ec77b835376",
+    "created_at": "2026-03-29T17:16:57.811668Z",
+    "total_files": 3,
+    "status": "success"
+  },
+  "per_file": [
+    {
+      "metadata": {
+        "filename": "sample.csv",
+        "file_kind": "csv",
+        "size_bytes": 99,
+        "status": "success",
+        "duration_ms": 6707.18
+      },
+      "profile": {
+        "file_kind": "csv",
+        "metadata": {
+          "filename": "sample.csv",
+          "size_bytes": 99,
+          "row_count": 6,
+          "column_count": 4,
+          "delimiter": ",",
+          "encoding": "ascii"
+        },
+        "quality_checks": {
+          "duplicate_row_ratio": 0.3333,
+          "likely_id_columns": [],
+          "possible_target_candidates": [
+            "age",
+            "income",
+            "target",
+            "user_id"
+          ]
+        },
+        "columns": [
+          {
+            "name": "user_id",
+            "inferred_type": "Int64",
+            "null_ratio": 0.0,
+            "unique_ratio": 0.8333,
+            "numeric_stats": {
+              "min": 1,
+              "max": 5,
+              "mean": 3.0,
+              "std": 1.4142135623730951,
+              "q25": 2.0,
+              "q50": 3.0,
+              "q75": 4.0
+            }
+          },
+          {
+            "name": "age",
+            "inferred_type": "Int64",
+            "null_ratio": 0.1667,
+            "unique_ratio": 0.8333,
+            "numeric_stats": {
+              "min": 23,
+              "max": 41,
+              "mean": 31.4,
+              "std": 6.841052550594828,
+              "q25": 29.0,
+              "q50": 29.0,
+              "q75": 35.0
+            }
+          },
+          {
+            "name": "income",
+            "inferred_type": "Int64",
+            "null_ratio": 0.3333,
+            "unique_ratio": 0.8333,
+            "numeric_stats": {
+              "min": 42000,
+              "max": 98000,
+              "mean": 67750.0,
+              "std": 24554.361459151543,
+              "q25": 55000.0,
+              "q50": 76000.0,
+              "q75": 76000.0
+            }
+          },
+          {
+            "name": "target",
+            "inferred_type": "Int64",
+            "null_ratio": 0.0,
+            "unique_ratio": 0.3333,
+            "numeric_stats": {
+              "min": 0,
+              "max": 1,
+              "mean": 0.3333333333333333,
+              "std": 0.5163977794943223,
+              "q25": 0.0,
+              "q50": 0.0,
+              "q75": 1.0
+            }
+          }
+        ],
+        "samples": {
+          "random_rows_seed": 42,
+          "rows": [
+            {
+              "user_id": 5,
+              "age": null,
+              "income": 55000,
+              "target": 0
+            },
+            {
+              "user_id": 3,
+              "age": 29,
+              "income": null,
+              "target": 0
+            },
+            {
+              "user_id": 3,
+              "age": 29,
+              "income": null,
+              "target": 0
+            },
+            {
+              "user_id": 1,
+              "age": 23,
+              "income": 42000,
+              "target": 0
+            },
+            {
+              "user_id": 2,
+              "age": 35,
+              "income": 76000,
+              "target": 1
+            },
+            {
+              "user_id": 4,
+              "age": 41,
+              "income": 98000,
+              "target": 1
+            }
+          ]
+        },
+        "warnings": [],
+        "risk_flags": []
+      },
+      "semantic_summary": "### Semantic Profile for Orchestration\n\n**Modeling Use Cases:**\n1. **User Segmentation:** Analyze user demographics (age, income) for targeted marketing.\n2. **Predictive Modeling:** Use 'target' as a binary outcome for classification tasks (e.g., churn prediction).\n3. **Income Analysis:** Explore income distribution across different age groups for financial insights.\n\n**Data Quality Risks:**\n1. **Duplicate Rows:** 33.33% of rows are duplicates, which may skew analysis and model training.\n2. **Missing Values:** 'age' and 'income' columns have null ratios of 16.67% and 33.33%, respectively, potentially impacting model accuracy.\n3. **Low Unique Values in Target:** The 'target' column has a unique ratio of only 33.33%, which may limit the effectiveness of classification models.\n\n**Readiness:**\n- **Data Completeness:** Moderate readiness; missing values in key columns need addressing.\n- **Data Uniqueness:** High uniqueness in 'user_id', 'age', and 'income' supports reliable modeling.\n- **Data Distribution:** Numeric columns show reasonable distributions, but further cleaning is required to handle duplicates and nulls.\n\n**Actionable Recommendations:**\n1. **Deduplicate Data:** Remove duplicate entries to ensure accurate analysis.\n2. **Impute Missing Values:** Consider strategies for filling in missing 'age' and 'income' values (e.g., mean/mode imputation).\n3. **Enhance Target Diversity:** Investigate the distribution of the 'target' variable to ensure sufficient representation for modeling.",
+      "warnings": [],
+      "risk_flags": []
+    },
+    {
+      "metadata": {
+        "filename": "sample.txt",
+        "file_kind": "txt",
+        "size_bytes": 223,
+        "status": "success",
+        "duration_ms": 4355.0
+      },
+      "profile": {
+        "file_kind": "txt",
+        "metadata": {
+          "filename": "sample.txt",
+          "size_bytes": 223,
+          "encoding": "ascii",
+          "character_count": 213,
+          "word_count": 32,
+          "line_count": 7
+        },
+        "quality_checks": {
+          "garbled_ratio": 0.0359,
+          "boilerplate_ratio": 0.2857,
+          "suspected_noise": [],
+          "structure_hints": [
+            "contains_heading_like_structure"
+          ]
+        },
+        "samples": {
+          "head": "MODEL TRAINING NOTES 1. DATA OVERVIEW This document describes the training corpus and labels. 2. QUALITY NOTES Most entries are clean. Most entries are clean. Potential boilerplate appears in repeated footer text.",
+          "middle": "MODEL TRAINING NOTES 1. DATA OVERVIEW This document describes the training corpus and labels. 2. QUALITY NOTES Most entries are clean. Most entries are clean. Potential boilerplate appears in repeated footer text.",
+          "tail": "MODEL TRAINING NOTES 1. DATA OVERVIEW This document describes the training corpus and labels. 2. QUALITY NOTES Most entries are clean. Most entries are clean. Potential boilerplate appears in repeated footer text."
+        },
+        "warnings": [],
+        "risk_flags": []
+      },
+      "semantic_summary": "**Semantic Profile for Orchestration**\n\n**Modeling Use Cases:**\n- Workflow automation across various systems and applications.\n- Integration of microservices for seamless data flow.\n- Coordination of data processing tasks in machine learning pipelines.\n- Management of resource allocation in cloud environments.\n\n**Risks:**\n- Complexity in managing dependencies between orchestrated components.\n- Potential for bottlenecks if a single service fails or underperforms.\n- Security vulnerabilities due to increased interaction points between services.\n- Difficulty in troubleshooting and monitoring distributed systems.\n\n**Readiness:**\n- Ensure clear documentation of workflows and dependencies.\n- Implement robust error handling and fallback mechanisms.\n- Utilize monitoring tools to track performance and health of orchestrated services.\n- Conduct regular testing and validation of orchestration logic to mitigate risks.",
+      "warnings": [],
+      "risk_flags": []
+    },
+    {
+      "metadata": {
+        "filename": "sample.pdf",
+        "file_kind": "pdf",
+        "size_bytes": 686,
+        "status": "success",
+        "duration_ms": 11982.71
+      },
+      "profile": {
+        "file_kind": "pdf",
+        "metadata": {
+          "filename": "sample.pdf",
+          "size_bytes": 686,
+          "character_count": 59,
+          "word_count": 8,
+          "line_count": 2
+        },
+        "quality_checks": {
+          "garbled_ratio": 0.0,
+          "boilerplate_ratio": 0.0,
+          "suspected_noise": [],
+          "structure_hints": [
+            "unstructured_or_light_structure"
+          ]
+        },
+        "samples": {
+          "head": "Profiling Agent PDF Fixture Structured content for testing.",
+          "middle": "Profiling Agent PDF Fixture Structured content for testing.",
+          "tail": "Profiling Agent PDF Fixture Structured content for testing."
+        },
+        "warnings": [],
+        "risk_flags": []
+      },
+      "semantic_summary": "**Semantic Profile for Orchestration**\n\n**Modeling Use Cases:**\n1. **Workflow Automation:** Streamlining processes across multiple systems and applications.\n2. **Data Integration:** Coordinating data flows between disparate sources for unified analytics.\n3. **Microservices Management:** Orchestrating interactions and dependencies among microservices in cloud environments.\n4. **Resource Allocation:** Dynamically managing computing resources based on workload demands.\n\n**Risks:**\n1. **Complexity:** Increased difficulty in managing and troubleshooting orchestrated systems.\n2. **Dependency Management:** Risks of cascading failures due to interdependencies among services.\n3. **Security Vulnerabilities:** Potential exposure to attacks if orchestration layers are not secured.\n4. **Performance Bottlenecks:** Overhead from orchestration can lead to latency issues.\n\n**Readiness:**\n- **Infrastructure:** Ensure robust cloud or on-premise infrastructure is in place.\n- **Skill Set:** Teams should possess knowledge in orchestration tools (e.g., Kubernetes, Apache Airflow).\n- **Monitoring Tools:** Implement monitoring and logging solutions to track orchestration performance and issues.\n- **Documentation:** Maintain comprehensive documentation for workflows and dependencies to facilitate maintenance and onboarding.",
+      "warnings": [],
+      "risk_flags": []
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 6,
+    "total_columns_csv": 4,
+    "total_documents": 3,
+    "top_risk_flags": [],
+    "warnings": []
+  },
+  "semantic_summary": "**Executive Semantic Summary for Multi-File Profiling Job**\n\n- **Readiness**: The dataset comprises 6 rows and 4 columns across 3 documents, indicating a manageable size for initial analysis and processing.\n\n- **Likely ML Objective Fit**: Given the limited data volume, potential machine learning objectives may include classification or regression tasks, contingent on the nature of the columns. Further exploration of data types and distributions is recommended to refine objective alignment.\n\n- **Blocking Risks**: Currently, there are no identified risk flags or warnings, suggesting a low immediate risk for data quality issues. However, continuous monitoring is advised as the analysis progresses to ensure data integrity and suitability for ML applications.\n\n**Action Items**:\n1. Conduct a deeper analysis of column data types and distributions to confirm ML objective fit.\n2. Monitor for any emerging data quality issues as profiling continues.",
+  "warnings": [],
+  "risk_flags": []
+}

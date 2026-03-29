@@ -1,0 +1,44 @@
+{
+  "job_id": "748d2139-8695-476a-a8b1-31b603c59874",
+  "started_at": "2026-03-29T17:56:04.827548Z",
+  "finished_at": "2026-03-29T17:56:30.876723Z",
+  "status": "success",
+  "total_duration_ms": 26049.18,
+  "file_executions": [
+    {
+      "filename": "crypto_supcom_ch1.pdf",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 16400.58,
+      "error": null
+    },
+    {
+      "filename": "WA_Fn-UseC_-Telco-Customer-Churn.csv",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 9648.47,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "openrouter",
+      "retries": 0,
+      "error": null
+    },
+    "per_file": [
+      {
+        "filename": "crypto_supcom_ch1.pdf",
+        "provider": "openrouter",
+        "retries": 0,
+        "error": null
+      },
+      {
+        "filename": "WA_Fn-UseC_-Telco-Customer-Churn.csv",
+        "provider": "openrouter",
+        "retries": 0,
+        "error": null
+      }
+    ]
+  }
+}

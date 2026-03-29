@@ -1,0 +1,27 @@
+{
+  "job_id": "748d2139-8695-476a-a8b1-31b603c59874",
+  "status": "success",
+  "total_files": 2,
+  "file_statuses": [
+    {
+      "filename": "crypto_supcom_ch1.pdf",
+      "status": "success",
+      "file_kind": "pdf",
+      "warnings_count": 0,
+      "risk_count": 0
+    },
+    {
+      "filename": "WA_Fn-UseC_-Telco-Customer-Churn.csv",
+      "status": "success",
+      "file_kind": "csv",
+      "warnings_count": 0,
+      "risk_count": 0
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 7043,
+    "total_columns_csv": 21,
+    "total_documents": 2,
+    "top_risk_flags": []
+  }
+}

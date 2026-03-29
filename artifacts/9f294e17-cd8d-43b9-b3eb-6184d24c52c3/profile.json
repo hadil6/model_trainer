@@ -1,0 +1,57 @@
+{
+  "job_metadata": {
+    "job_id": "9f294e17-cd8d-43b9-b3eb-6184d24c52c3",
+    "created_at": "2026-03-29T17:30:14.776259Z",
+    "total_files": 1,
+    "status": "success"
+  },
+  "per_file": [
+    {
+      "metadata": {
+        "filename": "LLM_benchmark_.pdf",
+        "file_kind": "pdf",
+        "size_bytes": 113542,
+        "status": "success",
+        "duration_ms": 7106.95
+      },
+      "profile": {
+        "file_kind": "pdf",
+        "metadata": {
+          "filename": "LLM_benchmark_.pdf",
+          "size_bytes": 113542,
+          "character_count": 3887,
+          "word_count": 529,
+          "line_count": 86
+        },
+        "quality_checks": {
+          "garbled_ratio": 0.0,
+          "boilerplate_ratio": 0.0,
+          "suspected_noise": [],
+          "structure_hints": [
+            "contains_heading_like_structure"
+          ]
+        },
+        "samples": {
+          "head": "LLM API Benchmarking & Selection AI-Powered Data Explorer (Multi-Agent Architecture) Summary of Winners The table below outlines the final selected free-tier APIs for each pillar of the LangGraph architecture. Load balancing across three different providers ensures we do not hit global rate limits during complex multi-agent workflows. # Pillar Winner Notes 1 OrchestrationGemini 1.5 Flash (Google)1",
+          "middle": "context window and robust tool-calling 1 capabilities. Contender Context Free Limit Verdict Gemini 1.5 Flash 1,000,000 15 RPM WINNER:Unbeatable context window. Can ingest massive JSON execution logs without truncation. Groq (Llama-3 70B) 8,192 30 RPMRejected:Context window is far too small for long-term session memory. Will crash during long chats. Cohere Command R 128,000 10 RPMRejected:Good cont",
+          "tail": "rs for Qdrant storage and retrieval. Contender Dimensions Free Limit Verdict Cohere (embed-english-v3) 1024 1000 RPM WINNER:Massive free de- veloper limit. Excellent se- mantic clustering for enterprise data dictionaries. Google (text-embedding-004) 768 15 RPMRejected:API calls share the same quota as the Gemini 1.5 Flash model (Supervisor). Us- ing it for embeddings would bottleneck the system. 3"
+        },
+        "warnings": [],
+        "risk_flags": []
+      },
+      "semantic_summary": "**Semantic Profile for Orchestration**\n\n**Modeling Use Cases:**\n1. **Multi-Agent Workflows:** Efficiently manage interactions between various AI agents to optimize performance and resource utilization.\n2. **Load Balancing:** Distribute tasks across multiple API providers to prevent rate limit issues and ensure continuous operation.\n3. **Data Integration:** Seamlessly combine data from different sources for comprehensive analysis and decision-making.\n\n**Risks:**\n1. **Rate Limiting:** Potential for hitting API rate limits, which can disrupt workflows and lead to failures in data processing.\n2. **Context Window Limitations:** Models with insufficient context windows may struggle with long-term memory tasks, leading to incomplete or erroneous outputs.\n3. **Dependency on External APIs:** Reliance on third-party services can introduce vulnerabilities related to availability and performance.\n\n**Readiness:**\n- **High:** The orchestration framework is well-structured, with clear guidelines for selecting APIs based on performance metrics.\n- **Robustness:** The architecture supports complex workflows and can handle large data volumes without significant degradation in performance.\n- **Scalability:** Designed to adapt to increasing demands by leveraging multiple providers effectively. \n\n**Conclusion:** The orchestration model is poised for effective implementation in multi-agent systems, with careful attention needed to manage risks associated with API dependencies and context limitations.",
+      "warnings": [],
+      "risk_flags": []
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 0,
+    "total_columns_csv": 0,
+    "total_documents": 1,
+    "top_risk_flags": [],
+    "warnings": []
+  },
+  "semantic_summary": "**Executive Summary for Multi-File Profiling Job**\n\n**Readiness:**  \nThe profiling job has processed a total of 1 document, but no CSV files were identified, resulting in 0 rows and 0 columns. This indicates that the dataset may not be suitable for immediate analysis or machine learning applications.\n\n**Likely ML Objective Fit:**  \nGiven the absence of structured data (CSV), the potential for machine learning objectives is currently limited. Further investigation into the content of the document is necessary to determine if it can be transformed into a usable format for ML purposes.\n\n**Blocking Risks:**  \nNo significant risk flags or warnings have been identified at this stage. However, the lack of data suggests a critical need for data acquisition or enhancement to ensure the project's success.\n\n**Actionable Recommendations:**  \n1. Assess the content of the single document to evaluate its relevance and potential for conversion into a structured format.\n2. Explore additional data sources to enrich the dataset and facilitate machine learning readiness.\n3. Monitor for any emerging risks as further profiling is conducted.",
+  "warnings": [],
+  "risk_flags": []
+}

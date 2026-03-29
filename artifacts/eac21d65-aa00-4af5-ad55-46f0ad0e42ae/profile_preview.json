@@ -1,0 +1,34 @@
+{
+  "job_id": "eac21d65-aa00-4af5-ad55-46f0ad0e42ae",
+  "status": "success",
+  "total_files": 3,
+  "file_statuses": [
+    {
+      "filename": "sample.csv",
+      "status": "success",
+      "file_kind": "csv",
+      "warnings_count": 0,
+      "risk_count": 0
+    },
+    {
+      "filename": "sample.txt",
+      "status": "success",
+      "file_kind": "txt",
+      "warnings_count": 0,
+      "risk_count": 0
+    },
+    {
+      "filename": "sample.pdf",
+      "status": "success",
+      "file_kind": "pdf",
+      "warnings_count": 0,
+      "risk_count": 0
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 6,
+    "total_columns_csv": 4,
+    "total_documents": 3,
+    "top_risk_flags": []
+  }
+}

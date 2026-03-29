@@ -1,0 +1,8 @@
+MODEL TRAINING NOTES
+1. DATA OVERVIEW
+This document describes the training corpus and labels.
+
+2. QUALITY NOTES
+Most entries are clean.
+Most entries are clean.
+Potential boilerplate appears in repeated footer text.

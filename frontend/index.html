@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profiling Agent Test Console</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <main class="layout">
+    <header class="hero">
+      <p class="eyebrow">Standalone Profiling Agent</p>
+      <h1>AI-Powered Data Profiling Console</h1>
+      <p class="sub">Drop CSV, PDF, and TXT files. Run profiling. Inspect rich artifacts instantly.</p>
+    </header>
+
+    <section class="panel uploader" id="dropZone">
+      <div>
+        <h2>Drop Files Here</h2>
+        <p>Supports multiple files at once: CSV, PDF, TXT.</p>
+      </div>
+      <label class="upload-btn">
+        Select Files
+        <input id="fileInput" type="file" multiple accept=".csv,.pdf,.txt" hidden />
+      </label>
+    </section>
+
+    <section class="panel queue">
+      <div class="queue-header">
+        <h2>File Queue</h2>
+        <button id="runBtn" class="run-btn" disabled>Run Profiling</button>
+      </div>
+      <div id="queueList" class="queue-list"></div>
+      <div id="globalStatus" class="global-status"></div>
+    </section>
+
+    <section class="panel dashboard" id="dashboard" hidden>
+      <h2>Metadata Dashboard</h2>
+      <div class="cards" id="summaryCards"></div>
+      <div class="charts">
+        <div class="chart-box">
+          <canvas id="statusChart"></canvas>
+        </div>
+        <div class="chart-box">
+          <canvas id="riskChart"></canvas>
+        </div>
+      </div>
+      <div class="tab-controls" id="tabControls"></div>
+      <div class="tab-content" id="tabContent"></div>
+    </section>
+
+    <section class="panel json-viewer" id="jsonPanel" hidden>
+      <div class="queue-header">
+        <h2>Raw Artifacts</h2>
+        <select id="jsonSelector">
+          <option value="profile">profile.json</option>
+          <option value="preview">profile_preview.json</option>
+          <option value="execution">execution_report.json</option>
+        </select>
+      </div>
+      <pre id="jsonOutput"></pre>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

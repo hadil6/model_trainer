@@ -1,0 +1,27 @@
+{
+  "job_id": "bf7bbae3-2b35-4c9f-b78f-cfa76e58bccb",
+  "status": "success",
+  "total_files": 2,
+  "file_statuses": [
+    {
+      "filename": "WA_Fn-UseC_-Telco-Customer-Churn.csv",
+      "status": "success",
+      "file_kind": "csv",
+      "warnings_count": 0,
+      "risk_count": 0
+    },
+    {
+      "filename": "research____Copy_.pdf",
+      "status": "success",
+      "file_kind": "pdf",
+      "warnings_count": 0,
+      "risk_count": 0
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 7043,
+    "total_columns_csv": 21,
+    "total_documents": 2,
+    "top_risk_flags": []
+  }
+}

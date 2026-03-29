@@ -1,0 +1,20 @@
+{
+  "job_id": "9f294e17-cd8d-43b9-b3eb-6184d24c52c3",
+  "status": "success",
+  "total_files": 1,
+  "file_statuses": [
+    {
+      "filename": "LLM_benchmark_.pdf",
+      "status": "success",
+      "file_kind": "pdf",
+      "warnings_count": 0,
+      "risk_count": 0
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 0,
+    "total_columns_csv": 0,
+    "total_documents": 1,
+    "top_risk_flags": []
+  }
+}
