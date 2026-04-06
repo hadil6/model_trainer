@@ -23,7 +23,9 @@ from app.schemas.artifacts import (
     JobMetadata,
     ProfileArtifact,
     ProfilePreviewArtifact,
+    ProfilingOutput,
 )
+from app.domain.services.qa_generator import QAGeneratorService
 from app.utils.file_utils import detect_file_type
 
 logger = logging.getLogger(__name__)
@@ -36,6 +38,7 @@ class ProfilingAgentService:
         self.pdf_profiler = PdfProfiler()
         self.txt_profiler = TxtProfiler()
         self.llm_client = LLMClient(self.settings)
+        self.qa_generator = QAGeneratorService(self.llm_client)
 
     def _profile_single(self, filename: str, content: bytes) -> tuple[dict[str, Any], str | None]:
         file_kind = detect_file_type(filename)
@@ -250,18 +253,47 @@ class ProfilingAgentService:
             },
         )
 
+        # ── NEW: Generate Q&A pairs and clean data ──
+        qa_pairs, cleaned_meta = self.qa_generator.generate_qa_dataset(
+            [fp.model_dump() for fp in file_profiles],
+            profile_artifact.model_dump(),
+        )
+
+        cleaning_summary = (
+            f"Cleaned {cleaned_meta.original_row_count} rows → {cleaned_meta.cleaned_row_count} rows. "
+            f"Removed {cleaned_meta.rows_removed} rows ({cleaned_meta.removal_reason_counts}). "
+            f"Generated {len(qa_pairs)} Q&A pairs."
+        )
+
+        # Build ProfilingOutput
+        profiling_output = ProfilingOutput(
+            job_id=job_id,
+            status=status,
+            profile_artifact=profile_artifact,
+            cleaned_data_metadata=cleaned_meta,
+            qa_pairs=qa_pairs,
+            total_qa_pairs_generated=len(qa_pairs),
+            data_cleaning_summary=cleaning_summary,
+        )
+
+        # Persist artifacts
         artifact_payloads = {
             "profile.json": profile_artifact.model_dump(mode="json"),
             "profile_preview.json": profile_preview.model_dump(mode="json"),
             "execution_report.json": execution_report.model_dump(mode="json"),
+            "profiling_output.json": profiling_output.model_dump(mode="json"),
         }
         artifact_paths = self._persist_artifacts(job_id, artifact_payloads)
 
-        logger.info("profiling_completed job_id=%s status=%s files=%d", job_id, status, len(files))
+        logger.info(
+            "profiling_completed job_id=%s status=%s files=%d qa_pairs=%d",
+            job_id, status, len(files), len(qa_pairs),
+        )
 
         return {
             "job_id": job_id,
             "status": status,
+            "profiling_output": profiling_output.model_dump(mode="json"),
             "artifacts": artifact_payloads,
             "artifact_paths": artifact_paths,
         }

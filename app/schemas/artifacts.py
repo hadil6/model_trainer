@@ -74,3 +74,33 @@ class ExecutionReportArtifact(StrictBaseModel):
     total_duration_ms: float
     file_executions: list[FileExecution]
     llm: dict[str, Any]
+
+
+class QAPair(StrictBaseModel):
+    """Single Q&A pair extracted/generated from cleaned data."""
+    question: str
+    answer: str
+    source_file: str
+    confidence: float = Field(ge=0.0, le=1.0, default=1.0)
+
+
+class CleanedDataMetadata(StrictBaseModel):
+    """Metadata about the cleaned dataset."""
+    original_row_count: int
+    cleaned_row_count: int
+    rows_removed: int
+    removal_reason_counts: dict[str, int] = Field(default_factory=dict)
+    null_values_filled: int
+    duplicates_removed: int
+    quality_improvement_score: float = Field(ge=0.0, le=1.0)
+
+
+class ProfilingOutput(StrictBaseModel):
+    """Enhanced profiling output with cleaning + Q&A generation."""
+    job_id: str
+    status: str
+    profile_artifact: ProfileArtifact
+    cleaned_data_metadata: CleanedDataMetadata
+    qa_pairs: list[QAPair]
+    total_qa_pairs_generated: int
+    data_cleaning_summary: str
