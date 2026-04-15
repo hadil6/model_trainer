@@ -1,0 +1,31 @@
+{
+  "job_id": "91d943c5-5888-4df3-9470-023bac44bf6f",
+  "started_at": "2026-04-01T08:56:09.677702Z",
+  "finished_at": "2026-04-01T08:56:18.085133Z",
+  "status": "success",
+  "total_duration_ms": 8407.43,
+  "file_executions": [
+    {
+      "filename": "job_salary_prediction_dataset.csv",
+      "status": "success",
+      "retries": 2,
+      "duration_ms": 8407.41,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "fallback",
+      "retries": 2,
+      "error": "[Errno -2] Name or service not known"
+    },
+    "per_file": [
+      {
+        "filename": "job_salary_prediction_dataset.csv",
+        "provider": "fallback",
+        "retries": 2,
+        "error": "[Errno -2] Name or service not known"
+      }
+    ]
+  }
+}

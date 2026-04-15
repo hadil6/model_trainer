@@ -1,0 +1,23 @@
+{
+  "job_id": "04d7a8e2-03cf-4b9b-b1fc-86563d8dcf5f",
+  "started_at": "2026-04-09T13:28:50.595952Z",
+  "finished_at": "2026-04-09T13:28:52.372982Z",
+  "status": "success",
+  "total_duration_ms": 1777.03,
+  "file_executions": [
+    {
+      "filename": "rapport_deep_agent_claude_final.pdf",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 1764.36,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "groq",
+      "retries": 0,
+      "error": null
+    }
+  }
+}

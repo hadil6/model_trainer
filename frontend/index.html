@@ -3,70 +3,229 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Profiling Agent Test Console</title>
+  <title>Fine-Tuning Pipeline</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/static/styles.css" />
-  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="/static/styles.css?v=12" />
 </head>
 <body>
   <div class="bg-grid"></div>
   <main class="layout">
+
+    <!-- HERO -->
     <header class="hero">
-      <p class="eyebrow">Standalone Profiling Agent</p>
-      <h1>AI-Powered Data Profiling Console</h1>
-      <p class="sub">Drop CSV, PDF, and TXT files. Run profiling. Inspect rich artifacts instantly.</p>
+      <p class="eyebrow">Automated Fine-Tuning Pipeline</p>
+      <h1>From Dataset to Model — One Click</h1>
+      <p class="sub">Upload your data, describe your task. The pipeline profiles, cleans, generates Q&amp;A pairs, checks feasibility, and selects the best model automatically.</p>
     </header>
 
-    <section class="panel uploader" id="dropZone">
-      <div>
-        <h2>Drop Files Here</h2>
-        <p>Supports multiple files at once: CSV, PDF, TXT.</p>
+    <!-- UPLOAD + PROMPT -->
+    <section class="panel" id="inputSection">
+      <div class="input-grid">
+        <div>
+          <h2>1 · Drop Your Dataset</h2>
+          <div class="drop-zone" id="dropZone">
+            <div class="drop-icon">📂</div>
+            <p>CSV, Excel, PDF or TXT — drag &amp; drop or click to select</p>
+            <label class="upload-btn">
+              Select Files
+              <input id="fileInput" type="file" multiple accept=".csv,.pdf,.txt,.xlsx,.xls,.xlsm" hidden />
+            </label>
+          </div>
+          <div id="queueList" class="queue-list"></div>
+        </div>
+        <div>
+          <h2>2 · Describe Your Task</h2>
+          <textarea id="userPrompt" rows="3"
+            placeholder="Example: Classify customer reviews as positive or negative using the 'review_text' column…"></textarea>
+
+          <div class="intake-form">
+            <div class="intake-row">
+              <label for="taskType">Task type</label>
+              <select id="taskType">
+                <option value="">— auto-detect —</option>
+                <option value="text-classification">Text Classification</option>
+                <option value="question-answering">Question Answering</option>
+                <option value="summarization">Summarization</option>
+                <option value="named-entity-recognition">Named Entity Recognition</option>
+                <option value="sentiment-analysis">Sentiment Analysis</option>
+                <option value="translation">Translation</option>
+                <option value="code-generation">Code Generation</option>
+                <option value="instruction-following">Instruction Following</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="intake-row">
+              <label for="domainField">Domain</label>
+              <select id="domainField">
+                <option value="">— auto-detect —</option>
+                <option value="medical">Medical / Healthcare</option>
+                <option value="legal">Legal</option>
+                <option value="finance">Finance / Banking</option>
+                <option value="e-commerce">E-commerce / Retail</option>
+                <option value="education">Education</option>
+                <option value="technical">Technical / Engineering</option>
+                <option value="news">News / Journalism</option>
+                <option value="customer-support">Customer Support</option>
+                <option value="scientific">Scientific Research</option>
+                <option value="general">General</option>
+              </select>
+            </div>
+            <div class="intake-row">
+              <label for="outputLang">Q&amp;A output language</label>
+              <select id="outputLang">
+                <option value="">— auto-detect from data —</option>
+                <option value="fr">French</option>
+                <option value="en">English</option>
+                <option value="ar">Arabic</option>
+              </select>
+            </div>
+            <div class="intake-row" id="targetColumnRow">
+              <label for="targetColumn">Target column <span class="dim">(CSV only)</span></label>
+              <input id="targetColumn" type="text" placeholder="e.g. label, sentiment, category" />
+            </div>
+            <div class="intake-row">
+              <label for="responseTone">Response tone</label>
+              <select id="responseTone">
+                <option value="conversational">Conversational</option>
+                <option value="formal">Formal</option>
+                <option value="technical">Technical</option>
+                <option value="casual">Casual</option>
+              </select>
+            </div>
+            <div class="intake-row">
+              <label for="responseLength">Response length</label>
+              <select id="responseLength">
+                <option value="detailed">Detailed</option>
+                <option value="concise">Concise</option>
+                <option value="medium">Medium</option>
+              </select>
+            </div>
+          </div>
+
+          <button id="runBtn" class="run-btn" disabled>&#9654; Analyze Data (Profile + Q&amp;A)</button>
+          <div id="globalStatus" class="status-bar"></div>
+        </div>
       </div>
-      <label class="upload-btn">
-        Select Files
-        <input id="fileInput" type="file" multiple accept=".csv,.pdf,.txt" hidden />
-      </label>
     </section>
 
-    <section class="panel queue">
-      <div class="queue-header">
-        <h2>File Queue</h2>
-        <button id="runBtn" class="run-btn" disabled>Run Profiling</button>
+    <!-- PIPELINE STEPPER -->
+    <section class="panel stepper-panel" id="stepperPanel" hidden>
+      <div class="stepper">
+        <div class="step" id="step1">
+          <div class="step-dot">1</div>
+          <div class="step-label">Profile</div>
+        </div>
+        <div class="step-line"></div>
+        <div class="step" id="step2">
+          <div class="step-dot">2</div>
+          <div class="step-label">Clean</div>
+        </div>
+        <div class="step-line"></div>
+        <div class="step" id="step3">
+          <div class="step-dot">3</div>
+          <div class="step-label">Generate Q&amp;A</div>
+        </div>
+        <div class="step-line"></div>
+        <div class="step" id="step4">
+          <div class="step-dot">4</div>
+          <div class="step-label">Feasibility</div>
+        </div>
       </div>
-      <div id="queueList" class="queue-list"></div>
-      <div id="globalStatus" class="global-status"></div>
     </section>
 
-    <section class="panel dashboard" id="dashboard" hidden>
-      <h2>Metadata Dashboard</h2>
-      <div class="cards" id="summaryCards"></div>
-      <div class="charts">
-        <div class="chart-box">
-          <canvas id="statusChart"></canvas>
-        </div>
-        <div class="chart-box">
-          <canvas id="riskChart"></canvas>
+    <!-- COHERENCE WARNING -->
+    <section class="panel" id="coherenceWarningSection" hidden
+             style="border-color:#c0392b;background:#fdf2f2">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px">
+        <span style="font-size:2rem">&#128683;</span>
+        <div>
+          <p class="eyebrow" style="color:#7b1a1a;margin:0">Dataset Coherence — BLOCKED</p>
+          <h3 id="coherenceTitle" style="margin:4px 0 0;color:#7b1a1a"></h3>
         </div>
       </div>
+      <p id="coherenceReason" style="font-size:.9rem;margin:0 0 10px"></p>
+      <div id="coherenceDomains" style="font-size:.85rem;margin-bottom:10px"></div>
+      <p style="font-size:.83rem;color:#7b1a1a;margin:0">
+        <strong>What to do:</strong> Upload files that belong to the <em>same domain</em>.
+        Mixing unrelated topics causes the model to learn contradictory patterns and degrades fine-tuning quality.
+      </p>
+    </section>
+
+    <!-- ORCHESTRATOR TRIGGER -->
+    <section class="panel" id="orchTriggerSection" hidden>
+      <div class="orch-trigger-box">
+        <div>
+          <p class="eyebrow">Phase 4 — Orchestrator</p>
+          <h3 style="margin:4px 0 6px">Ready to check feasibility?</h3>
+          <p class="dim" style="font-size:.88rem">The Orchestrator will analyze your dataset quality and task description to determine if fine-tuning is feasible.</p>
+        </div>
+        <button id="orchBtn" class="orch-btn">&#9654; Run Feasibility Check</button>
+      </div>
+      <div id="orchStatus" class="status-bar" style="margin-top:10px"></div>
+    </section>
+
+    <!-- PROFILING RESULTS -->
+    <section class="panel" id="profilingSection" hidden>
+      <p class="eyebrow">Phase 1 &amp; 2 — Profile + Clean</p>
+      <h2>Dataset Analysis</h2>
+      <div class="cards" id="profilingCards"></div>
       <div class="tab-controls" id="tabControls"></div>
       <div class="tab-content" id="tabContent"></div>
     </section>
 
-    <section class="panel json-viewer" id="jsonPanel" hidden>
-      <div class="queue-header">
-        <h2>Raw Artifacts</h2>
-        <select id="jsonSelector">
-          <option value="profile">profile.json</option>
-          <option value="preview">profile_preview.json</option>
-          <option value="execution">execution_report.json</option>
-        </select>
+    <!-- Q&A DATASET -->
+    <section class="panel" id="qaSection" hidden>
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Phase 3 — Generate Q&amp;A</p>
+          <h2>Fine-Tuning Dataset</h2>
+        </div>
+        <span id="qaCounter" class="qa-badge"></span>
       </div>
-      <pre id="jsonOutput"></pre>
+      <div id="cleaningStats"></div>
+      <div id="qaContainer" class="qa-container"></div>
     </section>
-  </main>
 
-  <script src="/static/app.js"></script>
+    <!-- DATASET SUFFICIENCY REPORT -->
+    <section class="panel" id="sufficiencySection" hidden>
+      <p class="eyebrow">Dataset Quality</p>
+      <h2>Sufficiency Report</h2>
+      <div class="cards" id="sufficiencyCards"></div>
+      <div id="sufficiencyDetails"></div>
+    </section>
+
+    <!-- VOLUME WARNING -->
+    <section class="panel" id="volumeWarningSection" hidden style="border-color:#bc7a0c;background:#fef9ee">
+      <p class="eyebrow" style="color:#6a4400">Dataset Volume</p>
+      <h3 id="volumeWarningTitle" style="margin:4px 0 6px;color:#6a4400"></h3>
+      <p id="volumeWarningMsg" class="dim" style="font-size:.88rem;margin:0"></p>
+    </section>
+
+    <!-- FEASIBILITY -->
+    <section class="panel" id="feasibilitySection" hidden>
+      <p class="eyebrow">Phase 4 — Orchestrator</p>
+      <h2>Feasibility Analysis</h2>
+      <div class="cards" id="orchCards"></div>
+      <div class="feasibility-banner" id="feasibilityBanner"></div>
+      <div class="orch-grid" id="orchDetails"></div>
+    </section>
+
+    <!-- RAW JSON -->
+    <section class="panel" id="jsonSection" hidden>
+      <div class="section-header">
+        <h2>Raw Pipeline Output</h2>
+        <select id="jsonSelector">
+          <option value="full">Full Response</option>
+          <option value="profiling">Profiling Summary</option>
+          <option value="feasibility">Feasibility</option>
+          </select>
+      </div>
+      <pre id="jsonOutput" class="json-pre"></pre>
+    </section>
+
+  </main>
+  <script src="/static/app.js?v=12"></script>
 </body>
 </html>

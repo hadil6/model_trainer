@@ -88,7 +88,9 @@ class FeasibilityReport(StrictBaseModel):
 
 
 class OrchestratorOutput(StrictBaseModel):
-    """Final orchestrator artifact consumed by downstream agents."""
+    """Final orchestrator artifact consumed by downstream agents.
+
+    """
 
     job_id: str
     timestamp: str
@@ -97,3 +99,4 @@ class OrchestratorOutput(StrictBaseModel):
     constraints: Constraints
     routing: Routing
     feasibility: FeasibilityReport
+    profiling_summary: dict | None = None

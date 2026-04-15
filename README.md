@@ -6,7 +6,7 @@ Production-style standalone Profiling Agent for multi-file ingestion (`CSV`, `PD
 - Polars-first CSV profiling
 - Robust PDF text extraction with fallback
 - Encoding-safe TXT ingestion + normalization
-- OpenRouter semantic summaries with timeout/retry/fallback
+- Azure AI Foundry semantic summaries with timeout/retry/fallback
 - Strict schema-validated artifacts
 - Modern drag-and-drop testing UI
 - Unit + integration tests
@@ -30,7 +30,7 @@ Production-style standalone Profiling Agent for multi-file ingestion (`CSV`, `PD
 - `app/api/routes/profiling.py`: upload API
 - `app/domain/profilers/`: `CsvProfiler`, `PdfProfiler`, `TxtProfiler`
 - `app/domain/services/profiling_agent.py`: orchestration + aggregation + persistence
-- `app/domain/services/llm_client.py`: OpenRouter call, timeout, retries, graceful fallback
+- `app/domain/services/llm_client.py`: Azure AI Foundry call, timeout, retries, graceful fallback
 - `app/schemas/artifacts.py`: strict artifact schemas (`extra="forbid"`)
 - `frontend/`: browser-based test console
 
@@ -73,7 +73,10 @@ README.md
 Copy `.env.example` to `.env` and set at least:
 
 ```bash
-OPENROUTER_API_KEY=your_key_here
+AZURE_API_KEY=your_key_here
+AZURE_ENDPOINT=https://<your-resource>.<region>.services.ai.azure.com/models
+AZURE_MODEL=grok-4.1-fast-reasoning
+AZURE_API_VERSION=2024-05-01-preview
 ```
 
 All runtime behavior is configurable via env vars:
@@ -81,7 +84,7 @@ All runtime behavior is configurable via env vars:
 - `APP_NAME`, `APP_ENV`, `APP_HOST`, `APP_PORT`
 - `ARTIFACTS_DIR`
 - `MAX_UPLOAD_MB`, `SAMPLE_SEED`
-- `OPENROUTER_API_KEY`, `OPENROUTER_BASE_URL`, `OPENROUTER_MODEL`
+- `AZURE_API_KEY`, `AZURE_ENDPOINT`, `AZURE_MODEL`, `AZURE_API_VERSION`
 - `LLM_TIMEOUT_SECONDS`, `LLM_MAX_RETRIES`
 - `REQUEST_TIMEOUT_SECONDS`
 

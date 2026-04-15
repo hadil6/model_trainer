@@ -1,0 +1,637 @@
+{
+  "job_id": "18b372b6-57fb-40ec-92cd-ec3c407ef8cd",
+  "status": "success",
+  "profile_artifact": {
+    "job_metadata": {
+      "job_id": "18b372b6-57fb-40ec-92cd-ec3c407ef8cd",
+      "created_at": "2026-04-12T12:56:07.338681Z",
+      "total_files": 1,
+      "status": "success"
+    },
+    "per_file": [
+      {
+        "metadata": {
+          "filename": "rapport_deep_agent_claude_final.pdf",
+          "file_kind": "pdf",
+          "size_bytes": 25173,
+          "status": "success",
+          "duration_ms": 0.0
+        },
+        "profile": {
+          "file_kind": "pdf",
+          "metadata": {
+            "filename": "rapport_deep_agent_claude_final.pdf",
+            "size_bytes": 25173,
+            "page_count": 12,
+            "character_count": 14034,
+            "word_count": 2039,
+            "line_count": 329,
+            "detected_language": "fr",
+            "has_images": false,
+            "total_images": 0,
+            "pages_with_images": [],
+            "has_tables": true,
+            "pages_with_tables": [
+              5
+            ],
+            "content_structure": "tabular",
+            "text_extraction_ratio": 0.5587,
+            "ocr_used": false
+          },
+          "quality_checks": {
+            "garbled_ratio": 0.0,
+            "boilerplate_ratio": 0.0578,
+            "suspected_noise": [],
+            "training_readiness": {
+              "language": "fr",
+              "sentence_count": 91,
+              "avg_sentence_length": 22.41,
+              "lexical_diversity": 0.552,
+              "short_sentence_ratio": 0.033,
+              "long_sentence_ratio": 0.044,
+              "training_suitability": 1.0,
+              "suitability_warnings": []
+            },
+            "structure_hints": [
+              "contains_heading_like_structure"
+            ]
+          },
+          "samples": {
+            "head": "RAPPORT TECHNIQUE Deep Agents & Fonctionnement de Claude Architecture, Processus Interne et Boucle Agentique Date : 02 April 2026 Sources : Anthropic Research & Engineering anthropic.com/research \u2014 anthropic.com/engineering Deep Agents & Fonctionnement de Claude \u2014 Rapport Technique Page 2 Table des mati\u00e8res 1 Qu'est-ce qu'un Deep Agent ? 2 Les quatre piliers fondamentaux 3 Comment Claude fonctionn",
+            "middle": "t 2) Detecter la langue et la tache 3) Chercher modele <= 4GB VRAM Je commence par le profiling.' }, { type: 'tool_use', name: 'profile_dataset', input: {file_path: 'dataset.csv'} } ] # Claude ecrit son plan ET appelle l'outil # dans la meme reponse API Deep Agents & Fonctionnement de Claude \u2014 Rapport Technique Page 7 3.4 La m\u00e9moire externe Pour les t\u00e2ches longues (plusieurs heures, plusieurs sess",
+            "tail": "form.claude.com/docs/en/agents-and-tools/agent-skills/overview Deep Agents & Fonctionnement de Claude \u2014 Rapport Technique Page 12 Ce rapport est bas\u00e9 exclusivement sur les publications officielles d'Anthropic. Toutes les donn\u00e9es chiffr\u00e9es proviennent de mesures r\u00e9elles sur l'utilisation de Claude Code en production, telles que publi\u00e9es dans les rapports de recherche d'Anthropic entre 2024 et 2026."
+          },
+          "full_text": "RAPPORT TECHNIQUE\nDeep Agents\n& Fonctionnement de Claude\nArchitecture, Processus Interne et Boucle Agentique\nDate : 02 April 2026\nSources : Anthropic Research & Engineering\nanthropic.com/research \u2014 anthropic.com/engineering\n\nTable des mati\u00e8res\nQu'est-ce qu'un Deep Agent ?\nLes quatre piliers fondamentaux\nComment Claude fonctionne techniquement\n3.1\nLa fen\u00eatre de contexte\n3.2\nLa boucle agentique\n3.3\nLe m\u00e9canisme de planification\n3.4\nLa m\u00e9moire externe\n3.5\nLa self-reflection\nDonn\u00e9es mesur\u00e9es sur l'autonomie de Claude\nArchitecture classique vs Pure Agentic\nSources et r\u00e9f\u00e9rences\n\n1. Qu'est-ce qu'un Deep Agent ?\nUn Deep Agent est un concept architectural \u2014 pas une biblioth\u00e8que ni un framework sp\u00e9cifique. Il\nd\u00e9signe un syst\u00e8me d'intelligence artificielle capable d'accomplir des t\u00e2ches complexes et\nmulti-\u00e9tapes de fa\u00e7on autonome, en planifiant, ex\u00e9cutant, m\u00e9morisant et s'auto-corrigeant en\nboucle continue.\n\"Les agents sont des systemes ou les LLMs dirigent dynamiquement leurs propres\nprocessus et l'utilisation des outils, en maintenant le controle sur la facon dont ils\naccomplissent les taches.\"\n\u2014 Anthropic, Building Effective Agents (2024)\nLa distinction essentielle qu'Anthropic \u00e9tablit est la suivante : un workflow est un systeme ou les\netapes sont predefinies dans le code (A \u2192 B \u2192 C toujours dans cet ordre). Un agent, en\nrevanche, est un systeme ou le LLM decide lui-meme de l'ordre des operations selon ce qu'il\ndecouvre en cours de tache.\nWorkflow classique\nOrdre pred\u00e9fini dans le code\nChaque \u00e9tape est fixe et obligatoire\nSi une \u00e9tape \u00e9choue : tout s'arr\u00eate\nAucune adaptabilit\u00e9\nD\u00e9cisions prises par le d\u00e9veloppeur\nDeep Agent\nOrdre d\u00e9cid\u00e9 par le LLM en temps r\u00e9el\nEtapes adapt\u00e9es selon les d\u00e9couvertes\nSi erreur : replanning automatique\nHaute adaptabilit\u00e9\nD\u00e9cisions prises par l'agent lui-m\u00eame\n\n2. Les quatre piliers fondamentaux\nQuelle que soit la technologie utilis\u00e9e (LangChain, SDK Anthropic, LangGraph), tout Deep Agent\nrepose sur les m\u00eames quatre piliers. Ces piliers ne sont pas des modules s\u00e9par\u00e9s \u2014 ce sont des\npropri\u00e9t\u00e9s \u00e9mergentes du LLM plac\u00e9 dans la bonne architecture.\nPilier 1 \u2014 Planification dynamique\nAvant d'agir, l'agent d\u00e9compose la t\u00e2che en sous-\u00e9tapes. Ce plan n'est pas fig\u00e9 : il\n\u00e9volue si l'agent d\u00e9couvre quelque chose d'inattendu. Anthropic l'impl\u00e9mente via un outil\nwrite_todos dans Claude Code. La planification n'est pas un agent s\u00e9par\u00e9 \u2014 c'est la\npremi\u00e8re pens\u00e9e du LLM avant d'appeler le moindre outil.\nSource : anthropic.com/research/building-effective-agents\nPilier 2 \u2014 Sous-agents sp\u00e9cialis\u00e9s\nPour les t\u00e2ches tr\u00e8s longues ou complexes, l'agent principal cr\u00e9e des sous-agents.\nChaque sous-agent travaille dans son propre contexte isol\u00e9 et retourne uniquement un\nr\u00e9sum\u00e9 compact (1 000 \u00e0 2 000 tokens) \u00e0 l'orchestrateur. Cela \u00e9vite de 'polluer' le\ncontexte principal avec des milliers de lignes de logs.\nSource : anthropic.com/engineering/effective-context-engineering\nPilier 3 \u2014 M\u00e9moire externe persistante\nLe LLM n'a pas de m\u00e9moire entre les sessions par d\u00e9faut. L'agent compense en\n\u00e9crivant ses d\u00e9couvertes dans des fichiers externes (CHANGELOG.md, notes.json). \u00c0\nla prochaine session, il relit ces fichiers. Les approches \u00e9chou\u00e9es sont not\u00e9es pour ne\npas \u00eatre reessay\u00e9es inutilement.\nSource : anthropic.com/research/long-running-Claude\nPilier 4 \u2014 Self-reflection et auto-correction\nAvant de livrer un r\u00e9sultat, l'agent s'arr\u00eate et critique son propre travail. Il v\u00e9rifie si toutes\nles parties de la t\u00e2che sont couvertes, si les sources sont fiables, si le r\u00e9sultat est\ncoh\u00e9rent. Si une v\u00e9rification \u00e9choue, il replannifie et recommence \u2014 sans intervention\nhumaine.\nSource : anthropic.com/research/building-effective-agents\n\n3. Comment Claude fonctionne techniquement\nCette section d\u00e9crit le m\u00e9canisme interne exact d'un Claude agent. Contrairement \u00e0 ce qu'on\npourrait imaginer, l'architecture est remarquablement simple : une seule boucle while c\u00f4t\u00e9 Python,\net un LLM qui alterne entre deux types de r\u00e9ponses.\n3.1 La fen\u00eatre de contexte\nTout ce que Claude 'voit' \u00e0 un instant T est contenu dans sa fen\u00eatre de contexte. C'est son\nunique m\u00e9moire active. Elle contient, dans l'ordre : le system prompt (instructions et m\u00e9thode), la\nd\u00e9finition de tous les outils disponibles, et l'historique complet des messages et des r\u00e9sultats\nd'outils. Claude lit tout cela d'un coup avant de d\u00e9cider quoi faire. Les mod\u00e8les Claude Sonnet 4.6\net Opus 4.6 supportent jusqu'\u00e0 1 million de tokens dans leur fen\u00eatre de contexte.\n# Contenu de la fenetre de contexte a un instant T\n| SYSTEM PROMPT (methode fine-tuning) |\n| DEFINITIONS DES OUTILS |\n| - profile_dataset() |\n| - search_models() |\n| - launch_training() |\n| HISTORIQUE MESSAGES |\n| [user]: dataset.csv + tache |\n| [assistant]: tool_use profile_data...|\n| [tool_result]: {rows:1500, lang:fr} |\n| [assistant]: ... |\nLimite : 200 000 tokens standard\n1 000 000 tokens (Sonnet/Opus 4.6)\n3.2 La boucle agentique\nLe c\u0153ur d'un Claude agent est une boucle while en Python. \u00c0 chaque it\u00e9ration, Claude re\u00e7oit tout\nle contexte et g\u00e9n\u00e8re l'un de deux types de r\u00e9ponses : soit un texte direct (end_turn), soit un appel\nd'outil (tool_use). Si c'est un appel d'outil, le code Python ex\u00e9cute la vraie fonction et retourne le\nr\u00e9sultat dans l'historique. La boucle continue jusqu'\u00e0 ce que Claude retourne end_turn.\n# La boucle agentique \u2014 identique a Claude Code\nmessages = [{role: user, content: user_message}]\nwhile True:\nresponse = client.messages.create(\n\nmodel = 'claude-sonnet-4-6',\nsystem = SYSTEM_PROMPT, # la methode\ntools = ALL_TOOLS, # les fonctions Python\nmessages = messages # historique complet\nif response.stop_reason == 'end_turn':\nreturn response # Claude a fini\nif response.stop_reason == 'tool_use':\nresults = execute_tools(response.content)\nmessages.append({role: assistant, ...})\nmessages.append({role: user, ...results})\n# \u2192 reboucle avec contexte enrichi\n3.3 Le m\u00e9canisme de planification\nLa planification n'est pas un agent s\u00e9par\u00e9 ni un module sp\u00e9cial. C'est le Transformer lui-m\u00eame qui\ng\u00e9n\u00e8re du texte de planification avant d'appeler un outil. Dans la m\u00eame r\u00e9ponse API, Claude peut\n\u00e9crire son plan en texte (type: text) puis imm\u00e9diatement appeler un outil (type: tool_use). Le\nsystem prompt bien r\u00e9dig\u00e9 guide Claude pour qu'il planifie syst\u00e9matiquement avant d'agir.\n# Une seule reponse de Claude peut contenir :\nresponse.content = [\ntype: 'text',\ntext: 'Mon plan : 1) Profiler le dataset\n2) Detecter la langue et la tache\n3) Chercher modele <= 4GB VRAM\nJe commence par le profiling.'\ntype: 'tool_use',\nname: 'profile_dataset',\ninput: {file_path: 'dataset.csv'}\n# Claude ecrit son plan ET appelle l'outil\n# dans la meme reponse API\n\n3.4 La m\u00e9moire externe\nPour les t\u00e2ches longues (plusieurs heures, plusieurs sessions), Claude utilise des fichiers externes\ncomme m\u00e9moire persistante. Anthropic utilise cette approche dans Claude Code avec les fichiers\nCLAUDE.md (instructions persistantes) et CHANGELOG.md (notes de progression). Ces fichiers\npermettent \u00e0 l'agent de reprendre une t\u00e2che exactement l\u00e0 o\u00f9 il s'\u00e9tait arr\u00eat\u00e9, sans recommencer\ndepuis le d\u00e9but.\nStructure de la m\u00e9moire externe\nCLAUDE.md \u2014 Instructions permanentes : objectif du projet, r\u00e8gles, contraintes hardware,\nd\u00e9cisions d\u00e9j\u00e0 prises.\nCHANGELOG.md \u2014 M\u00e9moire de session : \u00e9tapes compl\u00e9t\u00e9es, approches \u00e9chou\u00e9es\n(important !), \u00e9tat actuel, prochaines actions.\nartifacts/{job_id}/ \u2014 Fichiers produits : donn\u00e9es nettoy\u00e9es, mod\u00e8le fine-tun\u00e9, rapport\nd'\u00e9valuation.\nSource : anthropic.com/research/long-running-Claude\n3.5 La self-reflection\nAvant de livrer un r\u00e9sultat ou de passer \u00e0 l'\u00e9tape suivante, l'agent s'auto-\u00e9value. Il g\u00e9n\u00e8re\nmentalement une liste de v\u00e9rifications et, si l'une d'elles \u00e9choue, il replannifie au lieu de continuer\navec un r\u00e9sultat incorrect. C'est ce m\u00e9canisme qui diff\u00e9rencie un agent fiable d'un agent qui\nhallucine sans s'en apercevoir.\n# Questions de self-reflection que Claude se pose\nCHECK: Toutes les parties de la tache sont couvertes ?\n\u2192 Cat. D manquante \u2192 ajoute etape au plan\nCHECK: Sources et donn\u00e9es sont fiables ?\n\u2192 Source douteuse detectee \u2192 la remplace\nCHECK: Resultat respecte les contraintes (VRAM 4GB) ?\n\u2192 Modele trop grand \u2192 recommence la selection\n# Si toutes les verifications passent :\n\u2192 Claude continue ou livre le resultat final\n\n4. Donn\u00e9es mesur\u00e9es sur l'autonomie de Claude\nCes chiffres sont issus des publications officielles de recherche d'Anthropic et refl\u00e8tent les\nmesures r\u00e9elles sur l'utilisation de Claude Code en production.\n45+ min\ndur\u00e9e max des\nsessions autonomes\nde Claude Code (jan.\n2026)\n2 000\nsessions pour\nconstruire un\ncompilateur C capable\nde compiler Linux\nx2\naugmentation de dur\u00e9e\ndes sessions entre oct.\n2025 et jan. 2026\n40%+\nsessions en\nauto-approve pour les\nutilisateurs\nexperiment\u00e9s\n\"Entre octobre 2025 et janvier 2026, la duree des sessions au 99,9e percentile a\npresque double, passant de moins de 25 minutes a plus de 45 minutes. Cette\naugmentation est reguliere entre les versions de modeles, suggerant que c'est\nl'experience utilisateur \u2014 et non uniquement la puissance du modele \u2014 qui drive\nl'autonomie croissante.\"\n\u2014 Anthropic Research, Measuring Agent Autonomy (fevrier 2026)\nLe projet du compilateur C est particuli\u00e8rement r\u00e9v\u00e9lateur. Anthropic a d\u00e9montr\u00e9 que Claude peut\ntravailler sur environ 2 000 sessions autonomes pour construire un compilateur C capable de\ncompiler le noyau Linux. Cela illustre concr\u00e8tement ce que signifie un Deep Agent en production :\ndes t\u00e2ches qui durent des jours, avec une m\u00e9moire persistante entre les sessions et une capacit\u00e9\nd'auto-correction qui garantit la qualit\u00e9 du r\u00e9sultat final.\n\n5. Architecture classique vs Pure Agentic\nIl existe une distinction fondamentale entre deux approches architecturales que l'on confond\nsouvent. Le tableau ci-dessous r\u00e9sume les diff\u00e9rences cl\u00e9s pour permettre de choisir la bonne\napproche selon le projet.\nCrit\u00e8re\nMulti-agents classique\nPure Agentic\nStructure\nLineaire : A \u2192 B \u2192 C fixe\nDynamique avec\nreplanning\nNombre de LLM\nN appels LLM s\u00e9par\u00e9s\n1 seul LLM en boucle\nQui decide\nl'ordre ?\nLe developpeur (code\nrigide)\nLe LLM lui-meme\nM\u00e9moire entre\n\u00e9tapes\nFichiers JSON manuels\nContexte partag\u00e9\nautomatique\nGestion d'erreur\nPipeline bloqu\u00e9 si \u00e9chec\nReplanning automatique\nVraiment agentic\nNon \u2014 c'est un workflow\nOui \u2014 decisions\nautonomes\nCo\u00fbt API\n\u00c9lev\u00e9 (N appels LLM)\nMoyen (1 LLM\nmulti-tours)\nComplexit\u00e9 code\nN fichiers agents s\u00e9par\u00e9s\n1 boucle + N fonctions\nPython\nQuand utiliser l'architecture multi-agents classique\nCas d'usage adapt\u00e9s au multi-agents classique\nT\u00e2ches massivement parall\u00e8les : N fichiers \u00e0 traiter simultan\u00e9ment, chaque agent prend un\nfichier ind\u00e9pendamment.\n\u00c9tapes totalement ind\u00e9pendantes : aucune d\u00e9pendance entre les r\u00e9sultats des \u00e9tapes.\nContexte tr\u00e8s limit\u00e9 : chaque \u00e9tape produit trop de donn\u00e9es pour tenir dans un seul contexte.\nQuand utiliser l'architecture pure agentic\nCas d'usage adapt\u00e9s \u00e0 la pure agentic\n\nT\u00e2ches s\u00e9quentielles avec d\u00e9pendances : le mod\u00e8le s\u00e9lectionn\u00e9 d\u00e9pend du profil du dataset,\nle format d\u00e9pend du mod\u00e8le, etc.\nD\u00e9cisions impr\u00e9visibles : l'agent doit adapter son chemin selon ce qu'il d\u00e9couvre en cours de\nroute.\nGestion d'erreurs complexe : si le profiling r\u00e9v\u00e8le un probl\u00e8me, l'agent doit r\u00e9agir de fa\u00e7on\nautonome.\nException notable : les sous-t\u00e2ches longues (comme un entra\u00eenement de mod\u00e8le de plusieurs\nheures) justifient un sous-agent d\u00e9di\u00e9 avec son propre contexte isol\u00e9.\n\n6. Sources et r\u00e9f\u00e9rences officielles\nToutes les informations contenues dans ce rapport sont issues des publications officielles\nd'Anthropic. Voici les r\u00e9f\u00e9rences compl\u00e8tes class\u00e9es par pertinence.\n[1]\nBuilding Effective Agents\nDocument de r\u00e9f\u00e9rence sur l'architecture des agents, la distinction workflow vs agent, et les\nbonnes pratiques.\nanthropic.com/research/building-effective-agents\n[2]\nEffective Context Engineering for AI Agents\nGestion du contexte, compaction, sous-agents et m\u00e9moire externe. Donn\u00e9es sur les r\u00e9sum\u00e9s\ncompacts (1 000-2 000 tokens).\nanthropic.com/engineering/effective-context-engineering-for-ai-agents\n[3]\nLong-running Claude for Scientific Computing\nProjet compilateur C (2 000 sessions), CLAUDE.md, CHANGELOG.md et architecture de m\u00e9moire\npersistante.\nanthropic.com/research/long-running-Claude\n[4]\nMeasuring Agent Autonomy\nDonn\u00e9es mesur\u00e9es sur l'autonomie croissante de Claude Code entre octobre 2025 et janvier 2026.\nanthropic.com/research/measuring-agent-autonomy\n[5]\nBuilding Agents with the Claude Agent SDK\nComment construire des agents avec Claude comme moteur central. Architecture de la boucle\nagentique.\nanthropic.com/engineering/building-agents-with-the-claude-agent-sdk\n[6]\nWriting Effective Tools for AI Agents\nComment concevoir des outils ergonomiques pour les agents Claude. Bonnes pratiques de tool\ndesign.\nanthropic.com/engineering/writing-tools-for-agents\n[7]\nAgent Skills \u2014 Overview\nSyst\u00e8me de comp\u00e9tences dynamiques que Claude charge selon la t\u00e2che. Approche Skills-based.\nplatform.claude.com/docs/en/agents-and-tools/agent-skills/overview\n\nCe rapport est bas\u00e9 exclusivement sur les publications officielles d'Anthropic. Toutes les donn\u00e9es\nchiffr\u00e9es proviennent de mesures r\u00e9elles sur l'utilisation de Claude Code en production, telles que\npubli\u00e9es dans les rapports de recherche d'Anthropic entre 2024 et 2026.",
+          "warnings": [],
+          "risk_flags": [],
+          "cleaning": {
+            "original_chars": 14065,
+            "cleaned_chars": 13201,
+            "removed_chars": 864,
+            "cleanup_ratio": 0.0614
+          }
+        },
+        "semantic_summary": "### **Semantic Profile: Orchestration (Deep Agents in AI Systems)**\n\n#### **Core Definition**\n**Orchestration** in AI refers to the dynamic, autonomous execution of multi-step tasks via **Deep Agents**\u2014LLM-driven systems that:\n- **Plan** (decompose tasks adaptively),\n- **Execute** (adjusts steps in real-time),\n- **Reflect** (self-corrects via feedback loops),\n- **Persist** (uses external memory for long-term tasks).\n\n**Key Distinction**:\n- **Workflow**: Static, predefined steps (A\u2192B\u2192C).\n- **Deep Agent**: Dynamic, adaptive, and self-governing.\n\n---\n\n### **Modeling Use Cases**\n1. **Autonomous Task Automation**\n   - *Example*: AI agents managing complex workflows (e.g., research synthesis, software debugging) without human intervention.\n   - *Tools*: LangChain, Anthropic SDK, LangGraph.\n\n2. **Adaptive Decision-Making**\n   - *Example*: Agents adjusting strategies mid-task (e.g., retrying failed API calls, pivoting to alternative data sources).\n\n3. **Long-Term Memory & Context**\n   - *Example*: Agents handling multi-hour tasks (e.g., legal document analysis) with external memory (e.g., vector DBs, filesystems).\n\n4. **Self-Correction & Reflection**\n   - *Example*: Agents auditing their own outputs (e.g., Claude\u2019s self-reflection) to mitigate errors.\n\n5. **Hybrid Architectures**\n   - *Example*: Combining traditional workflows (e.g., data pipelines) with agentic autonomy for edge cases.\n\n---\n\n### **Risks & Challenges**\n| **Risk**               | **Impact**                          | **Mitigation**                                  |\n|-------------------------|-------------------------------------|-------------------------------------------------|\n| **Over-Automation**     | Loss of human oversight in critical tasks. | Implement guardrails (e.g., approval gates).    |\n| **Plan Hallucinations** | Agents generating invalid sub-tasks. | Validate plans against ground truth (e.g., tool outputs). |\n| **Memory Overload**     | External memory bloat for long tasks. | Use incremental persistence (e.g., chunking).   |\n| **Tool Dependency**     | Failures if tools/APIs are unavailable. | Redundant tooling or fallback logic.            |\n| **Explainability**     | Black-box decision-making.          | Log reasoning steps (e.g., Claude\u2019s reflection logs). |\n\n---\n\n### **Readiness Assessment**\n#### **Technical Readiness**\n- **Data**: Requires structured logs (e.g., task traces, tool outputs) and unstructured context (e.g., documents).\n- **Infrastructure**:\n  - **LLM**: Claude 3.5+ (or equivalent) with \u22654GB VRAM for agentic loops.\n  - **Tools**: SDKs (Anthropic, LangChain) for orchestration primitives.\n  - **Storage**: External memory (e.g., PostgreSQL, S3) for persistence.\n- **Validation**: A/B test agent vs. workflow performance on real tasks (e.g., accuracy, speed).\n\n#### **Organizational Readiness**\n- **Skills**: Teams need expertise in:\n  - LLM prompting (e.g., plan decomposition).\n  - Tool integration (e.g., APIs, databases).\n  - Observability (e.g., monitoring agent logs).\n- **Governance**: Define:\n  - Task boundaries (e.g., \"agents cannot modify production DBs\").\n  - Audit trails (e.g., who approved an agent\u2019s action?).\n\n#### **Quick Wins**\n1. **Pilot**: Deploy an agent for a single, well-defined task (e.g., \"summarize 10 PDFs\").\n2. **Monitor**: Track:\n   - Success rate (e.g., % tasks completed without human intervention).\n   - Latency (e.g., time to first valid sub-task).\n3. **Iterate**: Refine based on failures (e.g., add retries for tool errors).\n\n---\n### **Actionable Next Steps**\n1. **Profile Data**:\n   - Extract task logs (e.g., `dataset.csv`) to identify patterns in agent failures/successes.\n   - Use `profile_dataset` tool to analyze:\n     - Task complexity (e.g., # of sub-steps).\n     - Tool usage frequency (e.g., API calls vs. LLM reasoning).\n2. **Build MVP**:\n   - Start with a **single-pillar agent** (e.g., planification) before adding memory/reflection.\n3. **Benchmark**:\n   - Compare agent vs. workflow on a controlled dataset (e.g., \"debug this code snippet\").\n4. **Scale**:\n   - Gradually introduce external memory and self-reflection as confidence grows.\n\n---\n**Key Metric to Track**: *Autonomy Rate* = (# tasks completed fully autonomously) / (total tasks). Aim for >80% on pilot tasks.",
+        "warnings": [],
+        "risk_flags": []
+      }
+    ],
+    "merged_summary": {
+      "total_rows_csv": 0,
+      "total_columns_csv": 0,
+      "total_documents": 1,
+      "top_risk_flags": [],
+      "warnings": []
+    },
+    "semantic_summary": "**Executive Semantic Summary \u2013 Data Profiling Job**\n\n**Key Findings:**\n- **Single Document Processed:** Only **1 file** (likely a non-CSV format) was analyzed, with no CSV files detected.\n- **No Data Loaded:** No rows (`0`) or columns (`0`) were extracted from the analyzed files.\n- **No Risks/Warnings:** No risk flags or warnings identified\u2014indicating either:\n  - A **non-standard file type** (e.g., PDF, Excel, JSON) not parsed by the tool.\n  - **Empty or invalid input** (e.g., corrupted/missing files).\n  - **Intentional exclusion** of CSV data (e.g., profiling focused on other formats).\n\n**Actionable Recommendations:**\n1. **Verify File Types:** Confirm if the intended files were provided (e.g., check for PDFs, Excel, or JSON). If CSV was expected, reprocess with explicit file filtering.\n2. **Check Input Validity:** Validate file integrity (e.g., open/read manually) or clarify requirements with stakeholders.\n3. **Expand Scope:** If profiling other formats (e.g., JSON/Excel), adjust tools or parameters to capture metadata (e.g., schema, nulls, duplicates).\n4. **Document Gaps:** Note the absence of data in reports to avoid misinterpretation of \"empty\" results.\n\n**Next Steps:**\n- **Clarify Objectives:** Align on expected file types and profiling goals.\n- **Re-run with Filters:** If CSV was intended, reprocess with explicit CSV-only selection.\n- **Escalate if Needed:** If files are intentionally non-CSV, document the scope limitation and proceed with alternative profiling methods.\n\n**Status:** *Incomplete/Unclear*\u2014Requires clarification on file types or reprocessing.",
+    "warnings": [],
+    "risk_flags": []
+  },
+  "cleaned_data_metadata": {
+    "original_row_count": 13201,
+    "cleaned_row_count": 13201,
+    "rows_removed": 0,
+    "removal_reason_counts": {},
+    "null_values_filled": 0,
+    "duplicates_removed": 0,
+    "quality_improvement_score": 1.0
+  },
+  "qa_pairs": [
+    {
+      "question": "Quelle est la d\u00e9finition pr\u00e9cise d'un agent profond (deep agent) selon Anthropic dans ce texte ?",
+      "answer": "Un deep agent est un syst\u00e8me d'IA autonome qui ex\u00e9cute des t\u00e2ches complexes en planifiant, m\u00e9morisant et s'auto-corrigeant en boucle continue, avec un LLM contr\u00f4lant dynamiquement ses processus et outils.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 2)",
+      "confidence": 1.0
+    },
+    {
+      "question": "Quelle est la diff\u00e9rence fondamentale entre un workflow classique et un deep agent en termes de flexibilit\u00e9 ?",
+      "answer": "Le workflow classique suit un ordre pr\u00e9d\u00e9fini et fixe, tandis que le deep agent adapte dynamiquement ses \u00e9tapes en fonction des d\u00e9couvertes en cours d'ex\u00e9cution, offrant une haute adaptabilit\u00e9.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 2)",
+      "confidence": 1.0
+    },
+    {
+      "question": "Pourquoi un deep agent peut-il continuer \u00e0 fonctionner m\u00eame apr\u00e8s une erreur, contrairement \u00e0 un workflow classique ?",
+      "answer": "Le deep agent r\u00e9\u00e9value et replane ses actions automatiquement apr\u00e8s une erreur, alors qu\u2019un workflow classique s\u2019arr\u00eate d\u00e9finitivement si une \u00e9tape \u00e9choue.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 2)",
+      "confidence": 1.0
+    },
+    {
+      "question": "Qui prend les d\u00e9cisions dans un deep agent : le d\u00e9veloppeur ou le LLM ? Justifiez bri\u00e8vement.",
+      "answer": "Les d\u00e9cisions sont prises par le LLM lui-m\u00eame, car il g\u00e8re dynamiquement l\u2019ordre des op\u00e9rations et l\u2019utilisation des outils en temps r\u00e9el, contrairement \u00e0 un workflow o\u00f9 le d\u00e9veloppeur les pr\u00e9d\u00e9termine.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 2)",
+      "confidence": 1.0
+    },
+    {
+      "question": "Quels sont les deux m\u00e9canismes cl\u00e9s qui permettent \u00e0 un deep agent d\u2019\u00eatre autonome selon le texte ?",
+      "answer": "L\u2019autonomie repose sur la capacit\u00e9 du LLM \u00e0 planifier en temps r\u00e9el et \u00e0 s\u2019auto-corriger via un replanning automatique apr\u00e8s une erreur ou une d\u00e9couverte interm\u00e9diaire.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 2)",
+      "confidence": 1.0
+    },
+    {
+      "question": "Pourquoi un deep agent est-il consid\u00e9r\u00e9 comme plus r\u00e9silient qu\u2019un workflow classique ?",
+      "answer": "Sa r\u00e9silience vient de sa capacit\u00e9 \u00e0 ajuster ses \u00e9tapes en fonction des r\u00e9sultats interm\u00e9diaires et \u00e0 se replaner apr\u00e8s une erreur, \u00e9vitant ainsi une rupture totale du processus.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 2)",
+      "confidence": 1.0
+    },
+    {
+      "question": "Citez un exemple concret illustrant la diff\u00e9rence entre un workflow et un deep agent dans la gestion d\u2019une t\u00e2che complexe.",
+      "answer": "Un workflow suit une s\u00e9quence fixe (ex : A \u2192 B \u2192 C), alors qu\u2019un deep agent peut, par exemple, sauter l\u2019\u00e9tape B si A r\u00e9v\u00e8le une solution alternative ou r\u00e9essayer C apr\u00e8s une erreur sur B.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 2)",
+      "confidence": 0.9
+    },
+    {
+      "question": "Quelle est la principale limite d\u2019un workflow classique selon le texte, et comment un deep agent la contourne-t-il ?",
+      "answer": "Sa limite est l\u2019absence d\u2019adaptabilit\u00e9 : il ne peut pas modifier son ordre d\u2019ex\u00e9cution. Le deep agent la contourne en utilisant le LLM pour d\u00e9cider dynamiquement des prochaines actions.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 2)",
+      "confidence": 1.0
+    },
+    {
+      "question": "Quelle est la principale diff\u00e9rence entre un workflow classique et un Deep Agent en termes de gestion des erreurs ?",
+      "answer": "Dans un workflow classique, une erreur bloque imm\u00e9diatement toute ex\u00e9cution, tandis qu\u2019un Deep Agent replane automatiquement ses \u00e9tapes pour contourner l\u2019obstacle sans interruption totale.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 3)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Comment un Deep Agent prend-il ses d\u00e9cisions par rapport \u00e0 un workflow traditionnel ?",
+      "answer": "Contrairement aux workflows o\u00f9 les d\u00e9cisions sont pr\u00e9d\u00e9finies par le d\u00e9veloppeur, un Deep Agent les prend en temps r\u00e9el via son LLM, en s\u2019adaptant aux d\u00e9couvertes et contextes \u00e9mergents.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 3)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quels sont les quatre piliers fondamentaux d\u2019un Deep Agent, et pourquoi ne sont-ils pas des modules ind\u00e9pendants ?",
+      "answer": "Les quatre piliers sont : la planification dynamique, les sous-agents sp\u00e9cialis\u00e9s, la gestion des outils et la boucle de feedback. Ils \u00e9mergent de l\u2019architecture globale du LLM et ne sont pas isol\u00e9s, mais interconnect\u00e9s dans son fonctionnement.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 3)",
+      "confidence": 0.98
+    },
+    {
+      "question": "Comment la planification dynamique fonctionne-t-elle dans un Deep Agent selon Anthropic ?",
+      "answer": "Avant d\u2019agir, le LLM d\u00e9compose la t\u00e2che en sous-\u00e9tapes via un outil comme *write_todos* dans Claude Code, et ajuste ce plan en continu si de nouvelles informations rendent l\u2019objectif initial obsol\u00e8te ou complexe.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 3)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Pourquoi un Deep Agent cr\u00e9e-t-il des sous-agents sp\u00e9cialis\u00e9s, et dans quels cas ?",
+      "answer": "Les sous-agents sont d\u00e9ploy\u00e9s pour d\u00e9composer des t\u00e2ches trop longues ou complexes, permettant au LLM principal de se concentrer sur la coordination plut\u00f4t que sur des d\u00e9tails techniques ou chronophages.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 3)",
+      "confidence": 0.97
+    },
+    {
+      "question": "Quelle technologie ou outil sp\u00e9cifique Anthropic utilise-t-il pour impl\u00e9menter la planification dynamique dans Claude ?",
+      "answer": "Anthropic utilise l\u2019outil int\u00e9gr\u00e9 *write_todos* dans Claude Code pour que le LLM g\u00e9n\u00e8re et ajuste dynamiquement ses plans avant d\u2019ex\u00e9cuter toute action ou appel d\u2019outil.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 3)",
+      "confidence": 0.99
+    },
+    {
+      "question": "En quoi la planification dynamique d\u2019un Deep Agent diff\u00e8re-t-elle d\u2019un agent traditionnel utilisant des r\u00e8gles fixes ?",
+      "answer": "Un agent traditionnel suit un ordre statique et pr\u00e9programm\u00e9, tandis que la planification dynamique du Deep Agent est r\u00e9active : elle s\u2019adapte en temps r\u00e9el aux impr\u00e9vus via une boucle de feedback continue du LLM.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 3)",
+      "confidence": 0.98
+    },
+    {
+      "question": "Si un Deep Agent doit g\u00e9rer une t\u00e2che complexe, comment les sous-agents am\u00e9liorent-ils son efficacit\u00e9 ?",
+      "answer": "Les sous-agents sp\u00e9cialis\u00e9s se chargent de composantes techniques ou chronophages (ex : recherche, calculs), lib\u00e9rant le LLM principal pour superviser la strat\u00e9gie globale et coordonner les r\u00e9sultats sans surcharge.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 3)",
+      "confidence": 0.97
+    },
+    {
+      "question": "Pourquoi les agents principaux cr\u00e9ent-ils des sous-agents sp\u00e9cialis\u00e9s dans des t\u00e2ches complexes ou longues ?",
+      "answer": "Pour \u00e9viter de surcharger le contexte principal avec des logs volumineux et isoler chaque sous-agent dans son propre environnement de travail, limitant ainsi la pollution contextuelle.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 4)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quelle est la taille maximale recommand\u00e9e pour un r\u00e9sum\u00e9 produit par un sous-agent avant de le renvoyer \u00e0 l'orchestrateur ?",
+      "answer": "Le r\u00e9sum\u00e9 doit comporter entre 1 000 et 2 000 tokens pour rester concis et exploitable sans alourdir le contexte principal.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 4)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Comment un agent g\u00e8re-t-il l'absence de m\u00e9moire intrins\u00e8que des LLM entre les sessions ?",
+      "answer": "Il utilise une m\u00e9moire externe persistante en enregistrant ses d\u00e9couvertes dans des fichiers comme *CHANGELOG.md* ou *notes.json*, qu\u2019il relit lors des sessions ult\u00e9rieures.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 4)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quels types de fichiers externes sont typiquement utilis\u00e9s pour stocker les informations persistantes d\u2019un agent ?",
+      "answer": "Les fichiers *CHANGELOG.md* (pour les logs structur\u00e9s) et *notes.json* (pour des donn\u00e9es semi-structur\u00e9es) sont couramment employ\u00e9s pour cette finalit\u00e9.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 4)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Pourquoi un agent note-t-il les approches \u00e9chou\u00e9es dans ses fichiers externes ?",
+      "answer": "Pour \u00e9viter de r\u00e9p\u00e9ter les m\u00eames erreurs lors de sessions futures, optimisant ainsi l\u2019efficacit\u00e9 et le temps de traitement des t\u00e2ches.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 4)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quels sont les deux principaux m\u00e9canismes de v\u00e9rification mis en place par un agent avant de fournir un r\u00e9sultat final ?",
+      "answer": "Il v\u00e9rifie la **coh\u00e9rence** du r\u00e9sultat et la **fiabilit\u00e9** des sources utilis\u00e9es, en plus de s\u2019assurer que toutes les parties de la t\u00e2che sont couvertes.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 4)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Comment un agent proc\u00e8de-t-il en cas d\u2019\u00e9chec d\u2019une v\u00e9rification interne avant de livrer un r\u00e9sultat ?",
+      "answer": "Il **replanifie** automatiquement la t\u00e2che et **recommence** le processus sans intervention humaine, jusqu\u2019\u00e0 obtenir un r\u00e9sultat valid\u00e9.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 4)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quelle est la diff\u00e9rence cl\u00e9 entre le contexte d\u2019un sous-agent et celui de l\u2019agent principal dans une architecture modulaire ?",
+      "answer": "Le contexte du sous-agent est **isol\u00e9** et d\u00e9di\u00e9 \u00e0 une sous-t\u00e2che, tandis que le contexte principal reste **global** et \u00e9vite d\u2019\u00eatre encombr\u00e9 par les logs d\u00e9taill\u00e9s.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 4)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quelle est la principale caract\u00e9ristique de l'architecture interne d'un agent Claude en termes de simplicit\u00e9 technique ?",
+      "answer": "L'architecture repose sur une boucle `while` unique en Python et un LLM alternant entre deux types de r\u00e9ponses, ce qui la rend remarquablement simple.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 5)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quels sont les deux types de r\u00e9ponses que le LLM de Claude peut produire selon le texte ?",
+      "answer": "Le texte mentionne explicitement que le LLM alterne entre deux types de r\u00e9ponses, mais ne les d\u00e9taille pas ici. Cependant, dans le contexte des agents, cela inclut g\u00e9n\u00e9ralement des r\u00e9ponses textuelles et des appels \u00e0 des outils.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 5)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Comment Claude g\u00e8re-t-il la replanification automatique en cas d'\u00e9chec d'une t\u00e2che ?",
+      "answer": "Si une v\u00e9rification \u00e9choue, Claude replannifie et recommence le processus sans n\u00e9cessiter d'intervention humaine, comme le pr\u00e9cise la source d'Anthropic.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 5)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quels \u00e9l\u00e9ments composent la fen\u00eatre de contexte active de Claude \u00e0 un instant donn\u00e9 ?",
+      "answer": "Elle contient le *system prompt* (instructions et m\u00e9thode), la d\u00e9finition des outils disponibles, ainsi que l'historique complet des messages et r\u00e9sultats d'outils, lus en s\u00e9quence.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 5)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quelle est la capacit\u00e9 maximale de la fen\u00eatre de contexte pour les mod\u00e8les Claude Sonnet 4.6 et Opus 4.6 ?",
+      "answer": "Les mod\u00e8les Claude Sonnet 4.6 et Opus 4.6 supportent jusqu'\u00e0 **1 million de tokens** dans leur fen\u00eatre de contexte, selon le texte.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 5)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Pourquoi la fen\u00eatre de contexte est-elle consid\u00e9r\u00e9e comme la seule m\u00e9moire active de Claude ?",
+      "answer": "Car elle regroupe *toutes les informations* n\u00e9cessaires (prompt, outils, historique) que Claude utilise pour prendre une d\u00e9cision \u00e0 un instant T, sans recourir \u00e0 d'autres m\u00e9canismes de stockage.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 5)",
+      "confidence": 0.95
+    },
+    {
+      "question": "Comment Claude lit-il les donn\u00e9es dans sa fen\u00eatre de contexte avant d'agir ?",
+      "answer": "Il lit *l'int\u00e9gralit\u00e9 du contenu* de la fen\u00eatre de contexte d'un seul coup, dans l'ordre d\u00e9fini (prompt \u2192 outils \u2192 historique), avant de g\u00e9n\u00e9rer une r\u00e9ponse ou un appel \u00e0 un outil.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 5)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quelles sont les capacit\u00e9s maximales de fen\u00eatre de contexte pour les mod\u00e8les Claude Sonnet 4.6 et Opus 4.6 ?",
+      "answer": "Les mod\u00e8les Claude Sonnet 4.6 et Opus 4.6 supportent une fen\u00eatre de contexte pouvant atteindre **1 million de tokens**, contre 200 000 tokens pour les versions standard.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 6)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quels \u00e9l\u00e9ments composent le contenu de la fen\u00eatre de contexte \u00e0 un instant donn\u00e9 dans Claude ?",
+      "answer": "Le contenu inclut le **SYSTEM PROMPT**, les **d\u00e9finitions des outils disponibles** (comme `profile_dataset()` ou `search_models()`), ainsi que l\u2019**historique des messages** \u00e9chang\u00e9s entre l\u2019utilisateur et l\u2019assistant.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 6)",
+      "confidence": 0.98
+    },
+    {
+      "question": "Comment fonctionne la boucle agentique dans Claude, et quels types de r\u00e9ponses peut-elle g\u00e9n\u00e9rer ?",
+      "answer": "La boucle agentique est une **boucle `while` en Python** qui, \u00e0 chaque it\u00e9ration, analyse le contexte et g\u00e9n\u00e8re soit une r\u00e9ponse textuelle directe (`end_turn`) pour clore la conversation, soit un **appel d\u2019outil** (`tool_use`) pour ex\u00e9cuter une fonction externe et int\u00e9grer son r\u00e9sultat dans l\u2019historique.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 6)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Que se passe-t-il si Claude d\u00e9clenche un appel d\u2019outil (`tool_use`) dans sa boucle agentique ?",
+      "answer": "L\u2019assistant ex\u00e9cute **la fonction Python correspondante** (ex: `profile_dataset()`), r\u00e9cup\u00e8re le r\u00e9sultat (comme `{rows:1500, lang:fr}`), et **ajoute ce r\u00e9sultat \u00e0 l\u2019historique** pour enrichir le contexte avant la prochaine it\u00e9ration.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 6)",
+      "confidence": 0.97
+    },
+    {
+      "question": "Pourquoi la limite de 200 000 tokens standard est-elle mentionn\u00e9e dans le contexte des mod\u00e8les Claude ?",
+      "answer": "Cette limite sert de **r\u00e9f\u00e9rence pour comparer** les capacit\u00e9s des versions Sonnet/Opus 4.6, qui **d\u00e9passent largement ce seuil** (1 million de tokens) pour traiter des contextes plus vastes ou complexes sans perte d\u2019information.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 6)",
+      "confidence": 0.95
+    },
+    {
+      "question": "Quels outils sont explicitement list\u00e9s dans les d\u00e9finitions disponibles pour Claude dans cet extrait ?",
+      "answer": "Les outils d\u00e9finis incluent **`profile_dataset()`** (pour analyser un dataset), **`search_models()`** (pour rechercher des mod\u00e8les), et **`launch_training()`** (pour lancer un entra\u00eenement), bien que leur impl\u00e9mentation exacte ne soit pas d\u00e9taill\u00e9e ici.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 6)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Comment l\u2019historique des messages influence-t-il le comportement de Claude dans sa boucle agentique ?",
+      "answer": "L\u2019historique **alimente le contexte global** de Claude \u00e0 chaque it\u00e9ration, permettant \u00e0 l\u2019agent de **maintenir la coh\u00e9rence** des \u00e9changes (ex: r\u00e9utiliser des r\u00e9sultats d\u2019outils comme `{rows:1500, lang:fr}`) et d\u2019adapter ses r\u00e9ponses en fonction des interactions pr\u00e9c\u00e9dentes.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 6)",
+      "confidence": 0.98
+    },
+    {
+      "question": "Quelle est la condition d\u2019arr\u00eat explicite de la boucle agentique dans Claude ?",
+      "answer": "La boucle s\u2019arr\u00eate **quand Claude g\u00e9n\u00e8re explicitement un signal `end_turn`**, marquant la fin de son traitement pour cette t\u00e2che ou conversation, sans n\u00e9cessiter d\u2019appel d\u2019outil suppl\u00e9mentaire.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 6)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quelle est la diff\u00e9rence entre un `type: text` et un `type: tool_use` dans la r\u00e9ponse de Claude lors de la planification ?",
+      "answer": "Le `type: text` contient le plan \u00e9crit par Claude, tandis que le `type: tool_use` d\u00e9clenche l'ex\u00e9cution d'un outil apr\u00e8s la formulation du plan.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 7)",
+      "confidence": 0.98
+    },
+    {
+      "question": "Pourquoi le *system prompt* est-il crucial dans ce processus de planification agentique ?",
+      "answer": "Il guide Claude pour qu'il g\u00e9n\u00e8re syst\u00e9matiquement un plan en texte avant d'ex\u00e9cuter toute action via un outil, assurant une logique coh\u00e9rente.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 7)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Comment la boucle agentique g\u00e8re-t-elle les appels d'outils dans le code Python fourni ?",
+      "answer": "Elle ex\u00e9cute la fonction Python demand\u00e9e via `execute_tools()`, ajoute les r\u00e9sultats \u00e0 l'historique sous forme de message utilisateur, puis reboucle avec le contexte enrichi.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 7)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quelle condition dans la r\u00e9ponse de Claude d\u00e9clenche la fin de la boucle agentique ?",
+      "answer": "La condition `response.stop_reason == 'end_turn'` signale \u00e0 Claude qu'il a termin\u00e9 sa r\u00e9ponse, mettant fin \u00e0 la boucle.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 7)",
+      "confidence": 1.0
+    },
+    {
+      "question": "Comment le contexte historique (`messages`) est-il mis \u00e0 jour apr\u00e8s l'ex\u00e9cution d'un outil ?",
+      "answer": "On y ajoute un message assistant (avec le plan ou r\u00e9sultat) suivi d'un message utilisateur contenant les r\u00e9sultats des outils ex\u00e9cut\u00e9s.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 7)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Pourquoi la boucle `while True` continue-t-elle jusqu'\u00e0 ce que Claude retourne `end_turn` ?",
+      "answer": "Elle permet d'it\u00e9rer ind\u00e9finiment jusqu'\u00e0 ce que Claude termine sa r\u00e9ponse ou son traitement, en int\u00e9grant dynamiquement les r\u00e9sultats des outils.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 7)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Comment le syst\u00e8me prompt influence-t-il le comportement de Claude dans l'ex\u00e9cution de t\u00e2ches complexes ?",
+      "answer": "Le syst\u00e8me prompt guide Claude pour qu'il planifie syst\u00e9matiquement ses actions avant d'agir, en structurant sa r\u00e9ponse sous forme de plan d\u00e9taill\u00e9 et en d\u00e9clenchant automatiquement des outils pertinents d\u00e8s la premi\u00e8re r\u00e9ponse API.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 8)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quels outils ou m\u00e9canismes Claude utilise-t-il pour ex\u00e9cuter son plan dans une seule r\u00e9ponse API ?",
+      "answer": "Claude int\u00e8gre dans sa r\u00e9ponse API \u00e0 la fois un texte d\u00e9crivant son plan (ex: profilage du dataset, d\u00e9tection de langue) et un appel direct \u00e0 un outil via `type: 'tool_use'` avec ses param\u00e8tres d'entr\u00e9e, comme `profile_dataset` avec le chemin du fichier.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 8)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Pourquoi la m\u00e9moire externe est-elle cruciale pour les t\u00e2ches longues ou multi-sessions chez Claude ?",
+      "answer": "Elle permet \u00e0 Claude de sauvegarder son \u00e9tat (objectifs, r\u00e8gles, progr\u00e8s) dans des fichiers persistants comme `CLAUDE.md` (instructions) et `CHANGELOG.md` (notes de session), \u00e9vitant ainsi de recommencer depuis z\u00e9ro apr\u00e8s une interruption ou une pause.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 8)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quels types de donn\u00e9es sont stock\u00e9s dans les fichiers `CLAUDE.md` et `CHANGELOG.md` respectivement ?",
+      "answer": "`CLAUDE.md` contient les **instructions permanentes** (objectifs, contraintes mat\u00e9rielles, d\u00e9cisions prises), tandis que `CHANGELOG.md` enregistre les **\u00e9tapes accomplies, \u00e9checs, \u00e9tat actuel et prochaines actions** pour suivre l\u2019\u00e9volution pr\u00e9cise de la session.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 8)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Comment Claude Code utilise-t-il les fichiers externes pour am\u00e9liorer l'efficacit\u00e9 des agents ?",
+      "answer": "Claude Code exploite ces fichiers comme m\u00e9moire persistante : `CLAUDE.md` fixe les r\u00e8gles du projet, et `CHANGELOG.md` documente les it\u00e9rations, permettant \u00e0 l'agent de reprendre une t\u00e2che **sans perte de contexte**, m\u00eame apr\u00e8s des heures ou plusieurs sessions.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 8)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quels risques ou probl\u00e8mes pourrait-on rencontrer si Claude ne disposait pas de m\u00e9moire externe pour les t\u00e2ches longues ?",
+      "answer": "Sans m\u00e9moire externe, Claude devrait **recalculer chaque \u00e9tape depuis le d\u00e9but** \u00e0 chaque reprise, perdant les progr\u00e8s, les d\u00e9cisions valid\u00e9es et les contraintes mat\u00e9rielles d\u00e9j\u00e0 analys\u00e9es, ce qui ralentirait et complexifierait les t\u00e2ches it\u00e9ratives ou multi-\u00e9tapes.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 8)",
+      "confidence": 0.98
+    },
+    {
+      "question": "Pourquoi est-il important de documenter les approches \u00e9chou\u00e9es dans `CHANGELOG.md` ?",
+      "answer": "Cette documentation permet \u00e0 Claude (ou \u00e0 un humain) d\u2019**\u00e9viter les r\u00e9p\u00e9titions d\u2019erreurs**, d\u2019analyser les causes racines des \u00e9checs et d\u2019ajuster les strat\u00e9gies futures, optimisant ainsi l\u2019efficacit\u00e9 des prochaines it\u00e9rations sans gaspiller de ressources.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 8)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Comment structurerait-on un workflow technique pour une t\u00e2che n\u00e9cessitant plusieurs heures avec Claude, en utilisant ces fichiers externes ?",
+      "answer": "1) **Initialisation** : Cr\u00e9er `CLAUDE.md` avec objectifs, contraintes (ex: VRAM \u22644GB) et r\u00e8gles. 2) **Ex\u00e9cution** : Utiliser `CHANGELOG.md` pour noter chaque \u00e9tape, \u00e9checs et succ\u00e8s en temps r\u00e9el. 3) **Reprise** : Lire `CHANGELOG.md` pour continuer l\u00e0 o\u00f9 l\u2019agent s\u2019est arr\u00eat\u00e9, en s\u2019appuyant sur `CLAUDE.md` pour les d\u00e9cisions pr\u00e9\u00e9tablies.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 8)",
+      "confidence": 0.97
+    },
+    {
+      "question": "Quelle est la principale diff\u00e9rence entre un agent fiable et un agent qui hallucine selon le m\u00e9canisme d\u00e9crit dans le texte ?",
+      "answer": "Un agent fiable utilise un m\u00e9canisme de **self-reflection** pour v\u00e9rifier ses r\u00e9sultats et replanifier en cas d'erreur, contrairement \u00e0 un agent qui hallucine sans se corriger automatiquement.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 9)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quels types de v\u00e9rifications Claude effectue-t-il avant de livrer un r\u00e9sultat final ?",
+      "answer": "Claude v\u00e9rifie si **toutes les \u00e9tapes de la t\u00e2che sont couvertes**, si les **sources et donn\u00e9es sont fiables**, et si le **r\u00e9sultat respecte les contraintes techniques** (ex. VRAM).",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 9)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Que fait Claude s\u2019il d\u00e9tecte une source douteuse lors de ses v\u00e9rifications ?",
+      "answer": "Il **remplace imm\u00e9diatement la source douteuse** par une alternative valid\u00e9e avant de continuer ou livrer le r\u00e9sultat final.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 9)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Pourquoi Claude ne continue-t-il pas avec un r\u00e9sultat incorrect m\u00eame si une v\u00e9rification \u00e9choue ?",
+      "answer": "Il **replanifie automatiquement** la t\u00e2che pour corriger le probl\u00e8me identifi\u00e9, \u00e9vitant ainsi la propagation d\u2019erreurs ou d\u2019hallucinations.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 9)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quelle contrainte technique mentionn\u00e9e dans le texte pourrait forcer Claude \u00e0 recommencer une s\u00e9lection de mod\u00e8le ?",
+      "answer": "La **limite de VRAM (4 Go)** : si le mod\u00e8le s\u00e9lectionn\u00e9 d\u00e9passe cette capacit\u00e9, Claude ajuste sa s\u00e9lection pour respecter les ressources disponibles.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 9)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Comment le m\u00e9canisme de *self-reflection* am\u00e9liore-t-il la fiabilit\u00e9 des agents comme Claude par rapport aux mod\u00e8les classiques ?",
+      "answer": "Il introduit une **boucle de feedback interne** o\u00f9 l\u2019agent s\u2019auto-\u00e9value en temps r\u00e9el, corrige les lacunes (ex. \u00e9tapes manquantes, donn\u00e9es douteuses) et \u00e9vite les erreurs syst\u00e9matiques.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 9)",
+      "confidence": 0.98
+    },
+    {
+      "question": "Quels artefacts sont g\u00e9n\u00e9r\u00e9s dans le dossier *artifacts/{job_id}* apr\u00e8s une ex\u00e9cution r\u00e9ussie d\u2019un agent Claude ?",
+      "answer": "Les fichiers produits incluent **des donn\u00e9es nettoy\u00e9es**, un **mod\u00e8le fine-tuned**, et un **rapport d\u2019\u00e9valuation** des performances ou r\u00e9sultats obtenus.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 9)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Pourquoi le texte souligne-t-il l\u2019importance du *CHECK* sur la couverture des parties de la t\u00e2che (ex. \u2018Cat. D manquante\u2019) ?",
+      "answer": "Pour garantir que **aucune \u00e9tape critique n\u2019est oubli\u00e9e**, r\u00e9duisant ainsi les risques de r\u00e9sultats incomplets ou erron\u00e9s dans les r\u00e9ponses g\u00e9n\u00e9r\u00e9es par l\u2019agent.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 9)",
+      "confidence": 0.97
+    },
+    {
+      "question": "Pourquoi l'autonomie des mod\u00e8les comme Claude s'am\u00e9liore-t-elle principalement gr\u00e2ce \u00e0 l'exp\u00e9rience utilisateur plut\u00f4t qu'\u00e0 la puissance brute du mod\u00e8le ?",
+      "answer": "L'am\u00e9lioration r\u00e9guli\u00e8re de l'autonomie est li\u00e9e \u00e0 l'exp\u00e9rience utilisateur accumul\u00e9e, d\u00e9montrant que l'apprentissage contextuel et les interactions r\u00e9p\u00e9t\u00e9es optimisent davantage les performances que les gains purement techniques du mod\u00e8le lui-m\u00eame.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 11)",
+      "confidence": 0.95
+    },
+    {
+      "question": "Quelle t\u00e2che complexe a \u00e9t\u00e9 accomplie par Claude pour illustrer concr\u00e8tement un Deep Agent en production ?",
+      "answer": "Claude a construit un compilateur C capable de compiler le noyau Linux en environ 2 000 sessions autonomes, prouvant sa capacit\u00e9 \u00e0 g\u00e9rer des t\u00e2ches longues avec m\u00e9moire persistante et auto-correction.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 11)",
+      "confidence": 0.98
+    },
+    {
+      "question": "Quelle est la diff\u00e9rence principale entre une approche *Multi-agents classique* et *Pure Agentic* en termes de structure ?",
+      "answer": "La structure classique est lin\u00e9aire et fixe (A \u2192 B \u2192 C), tandis que l'approche *Pure Agentic* est dynamique avec replanning continu, adaptant les \u00e9tapes en temps r\u00e9el selon les besoins.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 11)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Dans le cas d'un *Pure Agentic*, combien d'appels \u00e0 des LLM sont n\u00e9cessaires pour ex\u00e9cuter une t\u00e2che, et pourquoi ?",
+      "answer": "Un seul LLM est utilis\u00e9 en boucle, car l'approche repose sur une boucle de replanning interne plut\u00f4t que sur des appels multiples \u00e0 diff\u00e9rents mod\u00e8les, optimisant ainsi l'efficacit\u00e9 et la coh\u00e9rence.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 11)",
+      "confidence": 0.97
+    },
+    {
+      "question": "Quels sont les deux crit\u00e8res cl\u00e9s qui distinguent une architecture *Multi-agents classique* d'une architecture *Pure Agentic* selon le texte ?",
+      "answer": "Les crit\u00e8res sont la **structure** (lin\u00e9aire vs dynamique) et le **nombre de LLM** (appels multiples vs boucle unique), avec une d\u00e9cision centralis\u00e9e dans le classique et un replanning autonome dans le *Pure Agentic*.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 11)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Pourquoi la capacit\u00e9 d'auto-correction est-elle cruciale pour un Deep Agent comme Claude dans un projet long terme comme la compilation du noyau Linux ?",
+      "answer": "L'auto-correction garantit la qualit\u00e9 et la coh\u00e9rence du r\u00e9sultat final malgr\u00e9 les erreurs interm\u00e9diaires, en permettant au mod\u00e8le de s'ajuster dynamiquement sur des jours de travail sans intervention humaine constante.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 11)",
+      "confidence": 0.96
+    },
+    {
+      "question": "Comment la m\u00e9moire persistante entre sessions am\u00e9liore-t-elle l'efficacit\u00e9 d'un Deep Agent dans des t\u00e2ches prolong\u00e9es ?",
+      "answer": "Elle permet au mod\u00e8le de conserver et r\u00e9utiliser des informations critiques entre sessions, \u00e9vitant les redondances et maintenant un contexte global coh\u00e9rent, essentiel pour des projets n\u00e9cessitant des jours de travail continu.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 11)",
+      "confidence": 0.98
+    },
+    {
+      "question": "Quelle est la principale diff\u00e9rence structurelle entre un syst\u00e8me multi-agents classique et une architecture pure agentic ?",
+      "answer": "La structure lin\u00e9aire fixe (A \u2192 B \u2192 C) avec des \u00e9tapes ind\u00e9pendantes caract\u00e9rise le multi-agents classique, tandis que la pure agentic utilise une boucle dynamique avec replanning automatis\u00e9, o\u00f9 un seul LLM g\u00e8re toute la s\u00e9quence.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 12)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Comment l'ordre des \u00e9tapes est-il d\u00e9termin\u00e9 dans chaque architecture, et qui en est responsable ?",
+      "answer": "Dans le multi-agents classique, c\u2019est le d\u00e9veloppeur via un code rigide qui fixe l\u2019ordre. En pure agentic, c\u2019est le LLM lui-m\u00eame qui d\u00e9cide dynamiquement de la s\u00e9quence lors de l\u2019ex\u00e9cution, sans intervention externe.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 12)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quels sont les deux m\u00e9canismes de gestion des erreurs propos\u00e9s et comment diff\u00e8rent-ils ?",
+      "answer": "Le multi-agents classique bloque le pipeline si une \u00e9tape \u00e9choue, n\u00e9cessitant une intervention manuelle. La pure agentic impl\u00e9mente un replanning automatique pour contourner les erreurs sans interruption, assurant une r\u00e9silience intrins\u00e8que.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 12)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Pourquoi la pure agentic est-elle consid\u00e9r\u00e9e comme 'vraiment agentic' alors que le multi-agents classique ne l'est pas ?",
+      "answer": "La pure agentic permet des d\u00e9cisions autonomes et adaptatives en temps r\u00e9el, car le LLM ajuste dynamiquement ses actions selon le contexte. Le multi-agents classique reste un workflow statique, sans capacit\u00e9 d\u00e9cisionnelle intrins\u00e8que.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 12)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quels sont les deux principaux cas d'usage o\u00f9 le multi-agents classique est optimal, et pourquoi ?",
+      "answer": "Il excelle pour les t\u00e2ches **massivement parall\u00e8les** (ex. traitement simultan\u00e9 de N fichiers ind\u00e9pendants) ou les \u00e9tapes **totalement ind\u00e9pendantes** sans d\u00e9pendances entre r\u00e9sultats, r\u00e9duisant ainsi la complexit\u00e9 de coordination.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 12)",
+      "confidence": 0.98
+    },
+    {
+      "question": "Dans quel sc\u00e9nario technique la pure agentic est-elle pr\u00e9f\u00e9rable, et quels exemples concrets le justifient ?",
+      "answer": "Elle est id\u00e9ale pour les t\u00e2ches **s\u00e9quentielles avec d\u00e9pendances** (ex. s\u00e9lection d\u2019un mod\u00e8le bas\u00e9e sur le profil du dataset, puis adaptation du format de sortie), o\u00f9 les choix d\u00e9pendent de r\u00e9sultats interm\u00e9diaires dynamiques, impossibles \u00e0 pr\u00e9voir \u00e0 l\u2019avance.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 12)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Comment les architectures compar\u00e9es impactent-elles le co\u00fbt API et la complexit\u00e9 du code, et quelles sont les implications pratiques ?",
+      "answer": "Le multi-agents classique g\u00e9n\u00e8re un **co\u00fbt \u00e9lev\u00e9** (N appels LLM) et n\u00e9cessite N fichiers agents s\u00e9par\u00e9s, augmentant la complexit\u00e9 de maintenance. La pure agentic r\u00e9duit le co\u00fbt (1 LLM multi-tours) et simplifie le code avec une boucle unique + fonctions r\u00e9utilisables, mais demande une gestion avanc\u00e9e du contexte partag\u00e9.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 12)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Pourquoi le multi-agents classique est-il limit\u00e9 en contexte, et comment la pure agentic contourne-t-elle ce probl\u00e8me ?",
+      "answer": "Le multi-agents classique \u00e9choue quand une \u00e9tape produit trop de donn\u00e9es pour tenir dans un seul contexte, fragmentant l\u2019information. La pure agentic partage automatiquement le contexte entre \u00e9tapes via une m\u00e9moire int\u00e9gr\u00e9e, \u00e9vitant ainsi les pertes d\u2019information et les limites de taille de prompt.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 12)",
+      "confidence": 0.98
+    },
+    {
+      "question": "Comment mesure-t-on l'autonomie croissante de Claude Code selon le rapport *Measuring Agent Autonomy* ?",
+      "answer": "L'autonomie est \u00e9valu\u00e9e via des donn\u00e9es quantitatives collect\u00e9es entre octobre 2025 et janvier 2026, analysant les capacit\u00e9s d'agents autonomes \u00e0 ex\u00e9cuter des t\u00e2ches sans intervention humaine r\u00e9p\u00e9t\u00e9e.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 14)",
+      "confidence": 0.98
+    },
+    {
+      "question": "Quelle est la structure de base d'un agent construit avec le *Claude Agent SDK* ?",
+      "answer": "L'architecture repose sur une boucle agentique centralis\u00e9e o\u00f9 Claude agit comme moteur, int\u00e9grant des outils dynamiques et une logique de traitement des t\u00e2ches en temps r\u00e9el.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 14)",
+      "confidence": 0.97
+    },
+    {
+      "question": "Quelles bonnes pratiques sont \u00e9voqu\u00e9es pour concevoir des outils efficaces pour les agents Claude dans *Writing Effective Tools for AI Agents* ?",
+      "answer": "Le document souligne l'importance d'une ergonomie optimis\u00e9e, d'une modularit\u00e9 des outils et d'une int\u00e9gration fluide avec les comp\u00e9tences dynamiques de Claude pour maximiser l'efficacit\u00e9 des agents.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 14)",
+      "confidence": 0.96
+    },
+    {
+      "question": "Comment fonctionne le syst\u00e8me de comp\u00e9tences (*Skills*) dans les agents Claude, selon *Agent Skills \u2014 Overview* ?",
+      "answer": "Claude charge dynamiquement des comp\u00e9tences sp\u00e9cifiques en fonction de la t\u00e2che assign\u00e9e, permettant une adaptation contextuelle et une ex\u00e9cution cibl\u00e9e des actions requises.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 14)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quelle est la source officielle cit\u00e9e pour approfondir l'ing\u00e9nierie de contexte efficace pour les agents AI comme Claude ?",
+      "answer": "Le rapport fait r\u00e9f\u00e9rence \u00e0 l'article *Effective Context Engineering for AI Agents* disponible sur le site [anthropic.com/engineering/effective-context-engineering-for-ai-agents](anthropic.com/engineering/effective-context-engineering-for-ai-agents).",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 14)",
+      "confidence": 0.98
+    },
+    {
+      "question": "Pourquoi l'architecture persistante est-elle cruciale dans le projet *Long-running Claude for Scientific Computing* ?",
+      "answer": "Elle permet de conserver l'\u00e9tat des sessions et des donn\u00e9es sur de longues p\u00e9riodes, \u00e9vitant ainsi la perte de contexte et am\u00e9liorant la continuit\u00e9 des calculs scientifiques complexes.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 14)",
+      "confidence": 0.97
+    },
+    {
+      "question": "Quelle est la source principale des donn\u00e9es utilis\u00e9es dans ce rapport sur les agents et les comp\u00e9tences de Claude ?",
+      "answer": "Les donn\u00e9es proviennent exclusivement des publications officielles d\u2019Anthropic, incluant les rapports de recherche entre 2024 et 2026 sur l\u2019utilisation de Claude Code en production.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 15)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quel est le nom du document officiel o\u00f9 l\u2019on peut trouver la documentation sur les *skills-based* pour les agents Claude ?",
+      "answer": "La documentation se trouve sur la plateforme **platform.claude.com**, dans la section d\u00e9di\u00e9e aux *agents-and-tools/agent-skills/overview*.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 15)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quelle est la p\u00e9riode exacte couverte par les mesures r\u00e9elles cit\u00e9es dans ce rapport ?",
+      "answer": "Les mesures r\u00e9elles proviennent des donn\u00e9es de production de Claude Code entre **2024 et 2026**, selon les rapports d\u2019Anthropic.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 15)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Pourquoi les donn\u00e9es chiffr\u00e9es du rapport sont-elles consid\u00e9r\u00e9es comme fiables ?",
+      "answer": "Elles sont bas\u00e9es sur des **mesures r\u00e9elles en production** de Claude Code, valid\u00e9es par les rapports de recherche officiels d\u2019Anthropic, garantissant leur cr\u00e9dibilit\u00e9 technique.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 15)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quelle est la m\u00e9thodologie sous-jacente \u00e0 l\u2019approche *skills-based* mentionn\u00e9e dans le texte ?",
+      "answer": "L\u2019approche repose sur une **segmentation des comp\u00e9tences** des agents Claude, structur\u00e9e pour optimiser leur interaction avec les outils et les t\u00e2ches techniques.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 15)",
+      "confidence": 0.95
+    },
+    {
+      "question": "Comment les comp\u00e9tences (*skills*) des agents Claude sont-elles document\u00e9es pour les d\u00e9veloppeurs ?",
+      "answer": "Elles sont d\u00e9taill\u00e9es dans la section **/agents-and-tools/agent-skills** de la documentation officielle, accessible via **platform.claude.com/docs**.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 15)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Quelle est la valeur de *richness* (richesse) attribu\u00e9e au segment #15 du rapport, et que signifie-t-elle ici ?",
+      "answer": "Le segment #15 a une *richness* de **0,26**, indiquant un contenu technique **peu dense en d\u00e9tails concrets**, mais suffisant pour une documentation de base.",
+      "source_file": "rapport_deep_agent_claude_final.pdf (seg 15)",
+      "confidence": 0.98
+    }
+  ],
+  "total_qa_pairs_generated": 89,
+  "data_cleaning_summary": "Generated 89 Q&A pairs across 1 files in 21 agent iterations."
+}

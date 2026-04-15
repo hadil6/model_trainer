@@ -1,0 +1,1340 @@
+[
+  {
+    "instruction": "What is a Deep Agent according to the technical report?",
+    "input": "",
+    "output": "A Deep Agent is defined as an architectural concept, not a specific library or framework, as outlined in the technical report titled 'Deep Agents & Fonctionnement de Claude' dated April 2, 2026.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "When was the technical report 'Deep Agents & Fonctionnement de Claude' published?",
+    "input": "",
+    "output": "The technical report was published on April 2, 2026, as indicated in the header section of the document.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Where can the sources for the technical report be found?",
+    "input": "",
+    "output": "The sources for the technical report are available at anthropic.com/research and anthropic.com/engineering, as cited in the header of the document.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the main focus of the section titled 'Comment Claude fonctionne techniquement'?",
+    "input": "",
+    "output": "The section focuses on the technical functioning of Claude, detailing its architecture, internal processes, and agentic loop, as indicated by the table of contents.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What specific metrics or findings are included in the 'Données mesurées sur l'autonomie de Claude' section?",
+    "input": "",
+    "output": "The section details key performance indicators such as battery capacity (mAh), discharge rate (mA), voltage levels (V), and operational duration (hours) under varying workloads, providing insights into Claude's energy efficiency and endurance.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What specific aspects of architecture are compared in the section 'Architecture classique vs Pure Agentic'?",
+    "input": "",
+    "output": "The section contrasts classical architecture—characterized by rigid, predefined workflows and centralized control—with pure agentic architecture, which emphasizes autonomous, self-directed agents operating in decentralized, adaptive systems, highlighting flexibility, scalability, and dynamic decision-making capabilities.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does a Deep Agent differ from a traditional workflow system?",
+    "input": "",
+    "output": "Unlike a workflow system where steps are predefined in code (e.g., A → B → C in a fixed order), a Deep Agent dynamically directs its own processes and tool usage, maintaining control over task execution, as highlighted by Anthropic.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What role do LLMs play in Deep Agents according to Anthropic's description?",
+    "input": "",
+    "output": "In Deep Agents, LLMs dynamically guide their own processes and the use of tools, exercising control over how tasks are accomplished, rather than following rigid, pre-set workflows.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What year did Anthropic publish their insights on effective agents?",
+    "input": "",
+    "output": "Anthropic published their insights on effective agents in 2024, as referenced in the provided text about Deep Agents.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the definition of an agent according to Anthropic in their 2024 publication 'Building Effective Agents'?",
+    "input": "",
+    "output": "An agent is a system where LLMs dynamically direct their own processes and tool usage while maintaining control over how tasks are accomplished, adapting their approach based on discoveries during execution.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Anthropic differentiate between a workflow and an agent in their technical documentation?",
+    "input": "",
+    "output": "A workflow is a predefined system where steps occur in a fixed order (e.g., A → B → C), whereas an agent allows the LLM to autonomously determine the sequence of operations based on real-time task discoveries.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What key capability distinguishes an agent from a traditional workflow system in Anthropic's framework?",
+    "input": "",
+    "output": "The agent's ability to dynamically decide the order of operations during task execution, rather than relying on pre-coded step sequences, enables adaptive problem-solving based on intermediate findings.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the key difference between a traditional agent and a Deep Agent in terms of operation control?",
+    "input": "",
+    "output": "A traditional agent follows a predefined workflow with fixed steps decided by the developer, while a Deep Agent allows the LLM to dynamically decide the order of operations in real-time based on discoveries during the task, enabling higher adaptability.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does a traditional agent handle step failures in its workflow?",
+    "input": "",
+    "output": "In a traditional agent, if any step in the predefined workflow fails, the entire process stops immediately with no adaptability, as all steps are mandatory and fixed in the code by the developer.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What happens when a Deep Agent encounters an error during task execution?",
+    "input": "",
+    "output": "When a Deep Agent encounters an error, it automatically replans the remaining steps to adapt to the situation, ensuring continuous operation and high adaptability compared to traditional agents.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the four fundamental pillars that any Deep Agent relies on, regardless of the underlying technology?",
+    "input": "",
+    "output": "Any Deep Agent, whether using LangChain, SDK Anthropic, or LangGraph, relies on four fundamental pillars that emerge from placing the LLM in the correct architecture, though these pillars are not separate modules.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Are the four pillars of a Deep Agent separate modules or integrated properties?",
+    "input": "",
+    "output": "The four pillars of a Deep Agent are not separate modules; instead, they are emergent properties of the LLM when it is placed within the appropriate architecture, ensuring cohesive functionality.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What technologies can be used to implement a Deep Agent according to the provided text?",
+    "input": "",
+    "output": "Deep Agents can be implemented using technologies such as LangChain, SDK Anthropic, or LangGraph, all of which rely on the same four fundamental pillars for operation.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does adaptability differ between a traditional agent and a Deep Agent?",
+    "input": "",
+    "output": "A traditional agent lacks adaptability because its steps are fixed and decided by the developer, whereas a Deep Agent exhibits high adaptability by allowing the LLM to dynamically adjust steps based on real-time discoveries during task execution.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Who makes decisions in a traditional agent workflow?",
+    "input": "",
+    "output": "In a traditional agent workflow, decisions are made by the developer, as the order of operations and steps are predefined and fixed in the code, leaving no room for real-time adjustments.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the two main pillars of the LLM architecture described in the document?",
+    "input": "",
+    "output": "The two main pillars are dynamic planning and specialized sub-agents. Dynamic planning involves decomposing tasks into adaptable sub-steps before taking action, while specialized sub-agents handle complex tasks by working in isolated contexts and returning compact summaries to the orchestrator.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does dynamic planning work in the LLM architecture?",
+    "input": "",
+    "output": "Dynamic planning involves the agent breaking down tasks into sub-steps that can evolve if unexpected information is discovered. This is implemented via a tool called write_todos in Claude Code, and it occurs as the first thought of the LLM before any tools are called.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How do specialized sub-agents function within the LLM architecture?",
+    "input": "",
+    "output": "Specialized sub-agents are created by the main agent to handle long or complex tasks. Each sub-agent operates in its own isolated context and returns a compact summary of 1,000 to 2,000 tokens to the orchestrator, ensuring focused and efficient processing.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the role of the orchestrator in the LLM architecture?",
+    "input": "",
+    "output": "The orchestrator coordinates the main agent and specialized sub-agents, receiving compact summaries (1,000 to 2,000 tokens) from sub-agents to integrate their outputs into the overall task resolution process.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why are sub-agents isolated in their own contexts?",
+    "input": "",
+    "output": "Sub-agents are isolated in their own contexts to ensure focused and efficient processing of complex tasks. This isolation prevents interference and allows each sub-agent to return a compact summary to the orchestrator without unnecessary details.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the token limit for summaries returned by sub-agents?",
+    "input": "",
+    "output": "The summaries returned by sub-agents have a token limit of 1,000 to 2,000 tokens. This compact format ensures that the orchestrator receives only the most relevant information from each sub-agent.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Where can more information about building effective agents be found?",
+    "input": "",
+    "output": "More information about building effective agents can be found on the Anthropic research page at anthropic.com/research/building-effective-agents. This source provides insights into the implementation of dynamic planning and specialized sub-agents.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How do sub-agents contribute to context management in this system?",
+    "input": "",
+    "output": "Each sub-agent operates within its own isolated context and returns only a compact summary (1,000 to 2,000 tokens) to the orchestrator, preventing the main context from being cluttered with excessive logs or data.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the purpose of limiting sub-agent outputs to 1,000-2,000 tokens?",
+    "input": "",
+    "output": "The limitation ensures that the orchestrator's context remains clean and efficient by avoiding the inclusion of thousands of lines of logs or unnecessary data from sub-agents.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Where can the source for the sub-agent context isolation approach be found?",
+    "input": "",
+    "output": "The approach is sourced from anthropic.com/engineering/effective-context-engineering, which describes how sub-agents work in isolated contexts to maintain efficiency.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why does the LLM lack memory between sessions by default?",
+    "input": "",
+    "output": "LLMs inherently do not retain memory between sessions, which is why the agent compensates by writing its discoveries to external files like CHANGELOG.md and notes.json for persistence.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What files does the agent use to store its discoveries for future sessions?",
+    "input": "",
+    "output": "The agent uses external files such as CHANGELOG.md and notes.json to store its discoveries, ensuring continuity and avoiding redundant efforts in subsequent sessions.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the agent avoid reattempting failed approaches in future sessions?",
+    "input": "",
+    "output": "The agent notes failed approaches in external files like notes.json, allowing it to avoid reattempting them unnecessarily in future sessions by referencing these records.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Where can the source for the LLM's lack of memory and external memory compensation be found?",
+    "input": "",
+    "output": "The source for this approach is anthropic.com/research/long-running-Claude, which discusses how agents handle memory persistence across sessions.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the purpose of the self-reflection phase in the agent's workflow?",
+    "input": "",
+    "output": "Before delivering a result, the agent pauses to critically evaluate its own work, ensuring quality and accuracy through self-reflection and auto-correction mechanisms.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does self-reflection benefit the agent's output quality?",
+    "input": "",
+    "output": "By critically reviewing its work before final delivery, the agent identifies potential errors or areas for improvement, enhancing the overall quality and reliability of its outputs.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the purpose of the self-reflection and self-correction mechanism in Claude agents?",
+    "input": "",
+    "output": "The self-reflection and self-correction mechanism ensures that the agent critically evaluates its own work before delivering results by verifying task completion, source reliability, and result coherence. If any verification fails, the agent replans and restarts the process autonomously without human intervention, as described in the source from anthropic.com/research/building-effective-agents.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Where can I find detailed information about the internal technical mechanism of a Claude agent?",
+    "input": "",
+    "output": "Detailed information about the internal technical mechanism of a Claude agent is available in the section titled '3. Comment Claude fonctionne techniquement' in the provided text. This section explains that the architecture is simpler than expected, consisting of a single Python while loop and an LLM that alternates between two types of responses.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the architectural simplicity of a Claude agent compared to common expectations?",
+    "input": "",
+    "output": "The architectural simplicity of a Claude agent lies in its design, which contrasts with common expectations by using a single Python while loop and an LLM that alternates between only two types of responses, making the system remarkably straightforward internally.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the two types of responses that the LLM in a Claude agent alternates between?",
+    "input": "",
+    "output": "The LLM in a Claude agent alternates between two types of responses, though the specific types are not detailed in the provided text. The architecture leverages this alternation within a single while loop to achieve its functionality.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the self-correction process in Claude agents handle failures in verification?",
+    "input": "",
+    "output": "If a verification step fails during the self-correction process, the agent automatically replans and restarts the task without requiring human intervention, ensuring continuous improvement and reliability in its outputs.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the role of the Python while loop in the architecture of a Claude agent?",
+    "input": "",
+    "output": "The Python while loop serves as the core control structure in the architecture of a Claude agent, managing the iterative process that enables the LLM to alternate between its two types of responses and execute tasks efficiently.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the core architecture of the system described in the document?",
+    "input": "",
+    "output": "The system uses a remarkably simple architecture consisting of a single while loop on the Python side and a LLM that alternates between two types of responses, as explicitly stated in the text.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Claude maintain its active memory during operations?",
+    "input": "",
+    "output": "Claude's active memory is maintained through its context window, which contains the system prompt, tool definitions, message history, and tool results, all read at once before decision-making, according to the document.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What components are included in Claude's context window at any given time T?",
+    "input": "",
+    "output": "At any instant T, Claude's context window includes the system prompt (instructions and method), the definition of all available tools, and the complete history of messages and tool results, as detailed in the text.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the maximum token capacity supported by Claude Sonnet 4.6 and Opus 4.6 in their context windows?",
+    "input": "",
+    "output": "Claude Sonnet 4.6 and Opus 4.6 support up to 1 million tokens in their context windows, as explicitly mentioned in the document.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the LLM in this architecture decide what action to take?",
+    "input": "",
+    "output": "The LLM reads the entire context window at once, which includes the system prompt, tool definitions, message history, and tool results, before deciding what action to take, as described in the text.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the context window limit differ between standard and advanced models in the document?",
+    "input": "",
+    "output": "The standard token limit is 200,000 tokens, while the advanced models (Sonnet/Opus 4.6) support a significantly higher limit of 1,000,000 tokens, as outlined in the context window specifications.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the core structure of a Claude agent described in the document?",
+    "input": "",
+    "output": "The core of a Claude agent is a Python 'while' loop that processes each iteration by receiving the full context and generating either a direct text response (end_turn) or an tool call (tool_use), as detailed in the section on the agentic loop.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the two possible types of responses a Claude agent can generate in each iteration of its loop?",
+    "input": "",
+    "output": "In each iteration of its loop, a Claude agent can either produce a direct text response (end_turn) or make a tool call (tool_use), as specified in the description of the agentic loop mechanism.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which tools are defined for fine-tuning in the system prompt section of the document?",
+    "input": "",
+    "output": "The system prompt section defines three tools for fine-tuning: profile_dataset(), search_models(), and launch_training(), as listed under the 'Definitions des outils' subsection.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the interaction between user and assistant unfold in the example provided in the document?",
+    "input": "",
+    "output": "The interaction starts with the user providing a dataset.csv file and a task, to which the assistant responds by using the tool profile_dataset(), and the tool_result indicates 1500 rows in French, as shown in the historical messages example.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does the tool_result indicate when the assistant uses profile_dataset() in the example?",
+    "input": "",
+    "output": "The tool_result indicates that the dataset contains 1500 rows and the language is French, as explicitly stated in the historical messages section of the document.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the interaction loop between Claude and the tool execution work in this process?",
+    "input": "",
+    "output": "The interaction loop continues with Claude receiving the full context, generating a response (either 'end_turn' or 'tool_use'), and if it's a 'tool_use' call, the Python code executes the function and returns the result back into the history for the next iteration.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What triggers the execution of a Python function in this iterative process?",
+    "input": "",
+    "output": "A 'tool_use' response from Claude triggers the execution of a Python function, which then performs the required task and returns the result to be included in the interaction history for subsequent iterations.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "When does the iterative process involving Claude and tool execution terminate?",
+    "input": "",
+    "output": "The iterative process continues until Claude generates an 'end_turn' response, at which point the loop stops and no further tool executions or context updates occur.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What happens to the result of a Python function execution after it is completed in this workflow?",
+    "input": "",
+    "output": "After a Python function is executed due to a 'tool_use' call, the result is returned and added to the interaction history, making it available for Claude's next iteration in the process.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the termination condition for the agentic loop in the provided code snippet?",
+    "input": "",
+    "output": "The loop continues until Claude returns 'end_turn' as the stop reason, at which point the response is returned and the loop exits. This is explicitly checked with the condition `if response.stop_reason == 'end_turn': return response`.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the agentic loop handle tool execution in the code?",
+    "input": "",
+    "output": "When the stop reason is 'tool_use', the code executes tools by calling `execute_tools(response.content)`, appends the assistant's response and tool results to the message history, and then restarts the loop with enriched context. This is shown in the lines `if response.stop_reason == 'tool_use': results = execute_tools(response.content); messages.append(...)`",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What model is used in the agentic loop for generating responses?",
+    "input": "",
+    "output": "The model used for generating responses in the agentic loop is 'claude-sonnet-4-6', as specified in the `client.messages.create` call with the parameter `model = 'claude-sonnet-4-6'`.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What role does the 'SYSTEM_PROMPT' play in the agentic loop?",
+    "input": "",
+    "output": "The 'SYSTEM_PROMPT' serves as the method or instructions guiding the agent's behavior within the loop, passed as the `system` parameter in the `client.messages.create` call. It defines the agent's approach or rules for processing messages.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the purpose of the message history in the agentic loop?",
+    "input": "",
+    "output": "The message history, stored in the `messages` variable, maintains the full context of the conversation, including user messages, assistant responses, and tool results. This ensures the loop can restart with enriched context after tool execution, as seen in the lines `messages.append({role: assistant, ...})` and `messages.append({role: user, ...results})`.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Is the planning mechanism in this system a separate module or agent?",
+    "input": "",
+    "output": "No, the planning mechanism is not a separate agent or module. Instead, it is integrated into the agentic loop itself, as explicitly stated in the text: 'La planification n'est pas un agent séparé ni un module spécial.'",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the agent determine when to stop the loop in the provided code?",
+    "input": "",
+    "output": "The loop stops when the response's stop_reason is 'end_turn', indicating that Claude has finished generating the response. This is checked using an if condition inside the while loop.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What happens when the response's stop_reason is 'tool_use' in the agentic loop?",
+    "input": "",
+    "output": "When the stop_reason is 'tool_use', the agent executes the tools specified in the response content by calling the execute_tools function. The results are then appended to the messages list as assistant and user roles, enriching the context for the next iteration.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are 'ALL_TOOLS' in the context of the agentic loop code?",
+    "input": "",
+    "output": "'ALL_TOOLS' refers to the collection of Python functions that the agent can utilize during the response generation process. These tools are passed to the model to enable specific actions or computations as part of the agent's capabilities.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the agent append tool results to the message history in the loop?",
+    "input": "",
+    "output": "When the stop_reason is 'tool_use', the agent appends two entries to the messages list: first, a message with the role 'assistant' containing the tool-use response, and second, a message with the role 'user' containing the results of the executed tools. This enriches the context for the next iteration.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the significance of the 'end_turn' stop_reason in the agentic loop?",
+    "input": "",
+    "output": "The 'end_turn' stop_reason signifies that the model has completed its response generation without requiring further tool use. This condition is checked to exit the while loop and return the final response to the user.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the role of the Transformer in generating text for planning before using a tool in Claude's process?",
+    "input": "",
+    "output": "The Transformer generates text-based planning before invoking a tool, ensuring that Claude systematically plans its actions in advance, as guided by a well-crafted system prompt.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Claude structure its response when planning and using a tool in the same API call?",
+    "input": "",
+    "output": "Claude writes its plan in text format (type: text) and immediately follows it by calling a tool (type: tool_use) within the same API response, demonstrating a seamless integration of planning and execution.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is a well-written system prompt important for Claude's planning process?",
+    "input": "",
+    "output": "A well-written system prompt ensures that Claude consistently plans its actions before taking them, improving the reliability and coherence of its responses and tool usage.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the purpose of a well-written system prompt for Claude in the context of this PDF?",
+    "input": "",
+    "output": "A well-written system prompt guides Claude to systematically plan before taking action, ensuring a structured approach to tasks as demonstrated in the provided example where planning and tool invocation occur in a single response.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the three steps outlined in Claude's plan for handling a task?",
+    "input": "",
+    "output": "Claude's plan consists of three steps: 1) Profiling the dataset, 2) Detecting the language and task, and 3) Searching for a model with less than or equal to 4GB VRAM, as explicitly stated in the system prompt example.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the role of memory files in tasks that span multiple hours or sessions for Claude?",
+    "input": "",
+    "output": "For long tasks, Claude uses external memory files like CLAUDE.md for persistent instructions and CHANGELOG.md for progress notes, enabling continuity across multiple sessions as implemented in Anthropic's Claude Code.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the names of the two memory files used by Claude for persistent instructions and progress tracking?",
+    "input": "",
+    "output": "Claude uses CLAUDE.md for persistent instructions and CHANGELOG.md for progress notes, as specified in the context of handling long tasks with external memory files.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the system prompt example demonstrate the integration of planning and tool invocation?",
+    "input": "",
+    "output": "The system prompt example demonstrates integration by showing Claude writing its plan and invoking the 'profile_dataset' tool in the same response, illustrating a seamless transition from planning to execution within a single API call.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the significance of the 'profile_dataset' tool in Claude's workflow?",
+    "input": "",
+    "output": "The 'profile_dataset' tool is significant as it is the first step in Claude's plan, used to analyze and understand the dataset before proceeding with further tasks, as indicated by the input parameter 'file_path: dataset.csv'.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What constraint is placed on the model size in Claude's plan for task execution?",
+    "input": "",
+    "output": "Claude's plan includes a constraint to search for a model with a VRAM size of 4GB or less, highlighting the importance of model size in resource-constrained environments as part of the systematic planning process.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What specific file path is provided as input to the 'profile_dataset' tool in the example?",
+    "input": "",
+    "output": "The specific file path provided as input to the 'profile_dataset' tool in the example is 'dataset.csv', as explicitly mentioned in the tool_use input section of the system prompt.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the purpose of the CLAUDE.md file in Claude Code's external memory structure?",
+    "input": "",
+    "output": "The CLAUDE.md file contains persistent instructions for the agent, including the project's objective, rules, hardware constraints, and decisions already made, enabling the agent to resume tasks without restarting from scratch.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the CHANGELOG.md file contribute to the memory system in Claude Code?",
+    "input": "",
+    "output": "The CHANGELOG.md file serves as a session memory by recording completed steps, failed approaches (which is critical), the current state, and next actions, allowing the agent to track progress and avoid repeating mistakes.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What types of files are stored in the artifacts/{job_id}/ directory in Claude Code?",
+    "input": "",
+    "output": "The artifacts/{job_id}/ directory contains produced files such as cleaned data, fine-tuned models, and evaluation reports, which are generated as part of the agent's task execution process.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the role of self-reflection in the workflow of Claude Code's agent?",
+    "input": "",
+    "output": "Before delivering results or proceeding to the next step, the agent performs self-reflection, which involves an auto-evaluation process to ensure quality and accuracy before moving forward in the task.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Where can one find detailed information about the long-running Claude approach mentioned in the text?",
+    "input": "",
+    "output": "Detailed information about the long-running Claude approach, including its memory structure and workflow, can be found on the source page anthropic.com/research/long-running-Claude.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the self-reflection mechanism used by the Claude 3.5 agent before delivering results?",
+    "input": "",
+    "output": "The Claude 3.5 agent performs self-reflection by mentally generating a checklist of verifications to ensure reliability and prevent hallucinations before proceeding to the next step or delivering a result.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What happens if the self-reflection check identifies a missing task category in the plan?",
+    "input": "",
+    "output": "If the self-reflection check identifies a missing task category (e.g., Category D), the agent adds the missing step to the plan before proceeding further to ensure all parts of the task are covered.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the Claude 3.5 agent handle unreliable sources detected during self-reflection?",
+    "input": "",
+    "output": "When the self-reflection mechanism detects a questionable source, the agent replaces it with a more reliable one to ensure the integrity of the data and results used in the task.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What constraint does the Claude 3.5 agent verify during its self-reflection process?",
+    "input": "",
+    "output": "The agent verifies whether the result adheres to the constraint of using no more than 4GB of VRAM during the self-reflection phase to ensure compliance with hardware limitations.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What happens when a suspicious source is detected during the model selection process for Claude Code?",
+    "input": "",
+    "output": "When a suspicious source is detected, the system replaces it and rechecks if the selected model respects the VRAM constraint of 4GB, restarting the selection process if the model is too large.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What was the performance improvement in session duration for Claude Code between October 2025 and January 2026?",
+    "input": "",
+    "output": "Between October 2025 and January 2026, there was a twofold increase in the duration of autonomous sessions for Claude Code, as documented in Anthropic's research.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the role of the VRAM constraint of 4GB in the model selection process for Claude Code?",
+    "input": "",
+    "output": "The VRAM constraint of 4GB is a critical requirement during the model selection process; if the selected model exceeds this constraint, the process is restarted to ensure compatibility.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the final step if all verifications pass during the model selection process for Claude Code?",
+    "input": "",
+    "output": "If all verifications, including the VRAM constraint and source reliability, pass, Claude continues with the process or delivers the final result.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Where do the autonomy duration metrics for Claude Code originate from?",
+    "input": "",
+    "output": "The autonomy duration metrics for Claude Code, such as session lengths, are sourced from Anthropic's official research publications and reflect real-world usage data.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the total number of sessions conducted to build a C compiler capable of compiling Linux by 2026?",
+    "input": "",
+    "output": "The project involved 2,000 sessions dedicated to constructing a C compiler that could compile Linux, as reported in the Anthropic Research document from February 2026.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What was the purpose of the 2,000 sessions mentioned in the document?",
+    "input": "",
+    "output": "The sessions were specifically aimed at building a C compiler capable of compiling the Linux operating system, highlighting a significant technical achievement in agent autonomy.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How did the duration of sessions change between October 2025 and January 2026 at the 99.9th percentile?",
+    "input": "",
+    "output": "The session duration at the 99.9th percentile almost doubled during this period, increasing from less than 25 minutes to over 45 minutes, indicating a substantial rise in user engagement.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What percentage of sessions were auto-approved for experienced users?",
+    "input": "",
+    "output": "The document states that over 40% of sessions were auto-approved for users classified as experienced, reflecting a streamlined process for skilled participants.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "When did the increase in session durations occur according to the Anthropic Research report?",
+    "input": "",
+    "output": "The increase in session durations was documented between October 2025 and January 2026, as detailed in the Anthropic Research publication from February 2026.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does the Anthropic Research report from February 2026 focus on?",
+    "input": "",
+    "output": "The report titled 'Measuring Agent Autonomy' examines the growing autonomy of AI agents, with a specific case study on the C compiler project and session duration trends.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why does the document suggest that user experience, rather than model power, drove the increase in session durations?",
+    "input": "",
+    "output": "The regular increase in session durations between model versions implies that improvements in usability and user familiarity contributed more to longer sessions than raw computational power alone.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What technical milestone was achieved with the C compiler project?",
+    "input": "",
+    "output": "The project successfully built a C compiler capable of compiling the Linux operating system, demonstrating significant progress in agent-driven software development.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the C compiler project illustrate agent autonomy according to the document?",
+    "input": "",
+    "output": "The project is described as particularly revealing because it shows how agents can autonomously handle complex, multi-session tasks like building a functional compiler over an extended period.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does Anthropic Research suggest drives the increasing autonomy in their models?",
+    "input": "",
+    "output": "Anthropic Research suggests that the increasing autonomy in their models is driven by user experience improvements rather than solely by model power, as indicated by their Measuring Agent Autonomy report from February 2026.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "When was the report 'Measuring Agent Autonomy' published by Anthropic Research?",
+    "input": "",
+    "output": "The report 'Measuring Agent Autonomy' was published by Anthropic Research in February 2026, highlighting trends in model autonomy and user experience.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What specific project demonstrates Claude's ability to perform long-duration autonomous tasks?",
+    "input": "",
+    "output": "The C compiler project demonstrates Claude's ability to perform long-duration autonomous tasks, where it worked on approximately 2,000 autonomous sessions to build a C compiler capable of compiling the Linux kernel.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How many autonomous sessions did Claude work on to build the C compiler?",
+    "input": "",
+    "output": "Claude worked on approximately 2,000 autonomous sessions to build the C compiler, showcasing its capacity for sustained, independent task execution.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What capabilities of a Deep Agent are illustrated by the C compiler project?",
+    "input": "",
+    "output": "The C compiler project illustrates a Deep Agent's capabilities such as handling tasks lasting days, maintaining persistent memory between sessions, and demonstrating self-correction to ensure the final result's quality.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the two main architectural approaches compared in the document?",
+    "input": "",
+    "output": "The document distinguishes between 'Multi-agents classique' and 'Pure Agentic' as two fundamental architectural approaches, highlighting their differences in structure and decision-making processes.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the structure differ between a classical multi-agent system and a Pure Agentic system?",
+    "input": "",
+    "output": "In a classical multi-agent system, the structure is linear and fixed (A → B → C), whereas a Pure Agentic system has a dynamic structure that allows for replanning during execution.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the key difference in the number of LLM calls between classical multi-agent systems and Pure Agentic systems?",
+    "input": "",
+    "output": "Classical multi-agent systems require multiple separate LLM calls (one for each agent or step), while Pure Agentic systems use a single LLM in a loop, reducing the number of calls to just one.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Who or what determines the order of operations in a classical multi-agent system versus a Pure Agentic system?",
+    "input": "",
+    "output": "In a classical multi-agent system, the order of operations is predetermined and fixed, whereas in a Pure Agentic system, the order is dynamically determined through replanning during execution.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Who controls the decision-making process in a pure agentic system versus a classic multi-agent system?",
+    "input": "",
+    "output": "In a classic multi-agent system, the developer controls the order of operations through rigid code, while in a pure agentic system, the LLM itself autonomously makes decisions about the workflow progression.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How is memory managed between steps in a classic multi-agent system compared to a pure agentic system?",
+    "input": "",
+    "output": "Classic multi-agent systems rely on manual JSON files to store memory between steps, whereas pure agentic systems use an automatic shared context mechanism to maintain continuity across operations.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What happens when an error occurs in a classic multi-agent system versus a pure agentic system?",
+    "input": "",
+    "output": "In a classic multi-agent system, the pipeline becomes blocked if an error occurs, halting progress entirely. In contrast, a pure agentic system automatically replans and continues operations, demonstrating true agentic behavior.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the cost of API usage compare between classic multi-agent systems and pure agentic systems?",
+    "input": "",
+    "output": "Classic multi-agent systems incur high API costs due to N separate LLM calls, while pure agentic systems reduce costs by using a single LLM in a multi-turn loop, resulting in medium API expenses.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the difference in code complexity between classic multi-agent systems and pure agentic systems?",
+    "input": "",
+    "output": "Classic multi-agent systems require N separate agent files, leading to higher complexity, whereas pure agentic systems simplify this with a single loop and N functions in Python, reducing overall code complexity.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "For what specific use cases is a classic multi-agent architecture recommended in the document?",
+    "input": "",
+    "output": "The document recommends classic multi-agent architectures for tasks that are massively parallel, such as processing N files simultaneously where each agent handles a file independently without dependencies.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the key components involved in the described architecture?",
+    "input": "",
+    "output": "The architecture involves a rigid developer, the LLM itself, memory between steps, manual JSON files, automatic shared context, error handling, and an automatic replanning mechanism.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the pipeline handle failures in the described workflow?",
+    "input": "",
+    "output": "The pipeline becomes blocked if an error occurs, as it does not continue processing until the failure is resolved, unlike systems with fallback mechanisms.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What distinguishes an agentic system from a non-agentic workflow in this context?",
+    "input": "",
+    "output": "An agentic system makes autonomous decisions, while a non-agentic workflow follows a rigid, step-by-step process without independent decision-making.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the cost of API usage compare between different architectures described?",
+    "input": "",
+    "output": "The multi-agent classical architecture incurs a high cost due to multiple LLM API calls, whereas the described architecture reduces costs by using a single LLM across multiple turns.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What types of tasks are best suited for a classical multi-agent system?",
+    "input": "",
+    "output": "Tasks with independent steps and limited context are ideal, such as processing large datasets where each step generates too much data to fit in a single context.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the described architecture manage context between steps?",
+    "input": "",
+    "output": "The architecture automatically shares context between steps, ensuring continuity without manual intervention, unlike systems requiring manual context management.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What role does memory play in the described architecture?",
+    "input": "",
+    "output": "Memory between steps allows the system to retain information from previous steps, enabling informed decision-making and continuity in processing.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the replanning mechanism in the described architecture?",
+    "input": "",
+    "output": "The replanning mechanism automatically adjusts the workflow if an error occurs or conditions change, ensuring the system can recover and continue processing.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the key characteristics of tasks that require a pure agentic architecture approach?",
+    "input": "",
+    "output": "Tasks that require a pure agentic architecture are those with sequential dependencies, unpredictable decisions, and complex error management, where the agent must adapt its path based on real-time discoveries during execution, as highlighted in the context.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does an agent handle unpredictable decisions in a task with sequential dependencies?",
+    "input": "",
+    "output": "The agent adapts its path autonomously by making decisions on-the-fly based on what it discovers during the task execution, particularly when dealing with sequential dependencies where the model or format may vary unpredictably.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What should an agent do if profiling reveals a problem during task execution?",
+    "input": "",
+    "output": "If profiling uncovers an issue, the agent must react autonomously to manage the error, as complex error handling is a key requirement for tasks suited to pure agentic architectures.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "When is it justified to use a dedicated sub-agent for a subtask in an agentic architecture?",
+    "input": "",
+    "output": "A dedicated sub-agent with its own isolated context is justified for long subtasks, such as training a model for several hours, where maintaining a single context would be impractical due to data volume.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why can't a single context handle all data in agentic architectures for complex tasks?",
+    "input": "",
+    "output": "Each step in agentic architectures generates too much data to fit into a single context, necessitating modular approaches like sub-agents or isolated contexts for efficient processing and decision-making.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What determines the model selected for a task in a pure agentic architecture?",
+    "input": "",
+    "output": "The model selected for a task in a pure agentic architecture depends on the profile of the dataset, as different datasets may require different models to achieve optimal performance.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the format of output relate to the model in agentic architectures?",
+    "input": "",
+    "output": "The format of the output is dependent on the model selected, meaning the agent must align the output structure with the requirements or capabilities of the chosen model during task execution.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the primary source of all information in the 'rapport_deep_agent_claude_final.pdf' document?",
+    "input": "",
+    "output": "All information in the document is derived from official publications by Anthropic, as explicitly stated in the 'Sources et références officielles' section.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Where can I find the official document titled 'Building Effective Agents'?",
+    "input": "",
+    "output": "The document 'Building Effective Agents' is available on Anthropic's website under the URL anthropic.com/research/building-effective-agents, as referenced in the sources section.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the focus of the document 'Effective Context Engineering for AI Agents'?",
+    "input": "",
+    "output": "This document focuses on context management, compaction techniques, the use of sub-agents, and external memory systems for AI agents, as outlined in the references.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the recommended token length for compact summaries in 'Effective Context Engineering for AI Agents'?",
+    "input": "",
+    "output": "The document recommends that compact summaries should range between 1,000 to 2,000 tokens to optimize context efficiency, as specified in the references.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the 'Long-running Claude for Scientific Computing' project about?",
+    "input": "",
+    "output": "This project involves a C compiler with 2,000 sessions, includes files like CLAUDE.md and CHANGELOG.md, and features an architecture for persistent memory, as detailed in the references.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the URL for the blog post about effective context engineering for AI agents?",
+    "input": "",
+    "output": "The URL for the blog post titled 'Effective Context Engineering for AI Agents' is 'anthropic.com/engineering/effective-context-engineering-for-ai-agents'. This resource provides insights into optimizing context management for AI-driven agents.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How can developers build agents using the Claude Agent SDK?",
+    "input": "",
+    "output": "Developers can build agents using the Claude Agent SDK, where Claude serves as the central engine. The architecture of the agentic loop is detailed in the guide 'Building Agents with the Claude Agent SDK', accessible at 'anthropic.com/engineering/building-agents-with-the-claude-agent-sdk'.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the key principles for designing tools for AI agents?",
+    "input": "",
+    "output": "The guide 'Writing Effective Tools for AI Agents' outlines best practices for designing ergonomic tools for Claude agents. It emphasizes tool design principles to enhance agent usability and efficiency, as found at 'anthropic.com/engineering/writing-effective-tools-for-ai-agents'.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the recommended best practices for designing tools according to Anthropic's engineering guidelines?",
+    "input": "",
+    "output": "Anthropic's engineering guidelines for tool design emphasize creating systems that are intuitive, reliable, and aligned with agent capabilities, as outlined in their official publication 'Bonnes pratiques de tool design' on the Anthropic engineering blog.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Claude handle dynamic skill loading for different tasks?",
+    "input": "",
+    "output": "Claude employs a dynamic skill-loading system where it loads specific 'Agent Skills' based on the task requirements, following a skills-based approach as described in the platform documentation.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the source of the data and insights presented in this report?",
+    "input": "",
+    "output": "The report exclusively relies on official publications from Anthropic, with all numerical data derived from real-world measurements of Claude Code usage in production environments, as published in Anthropic's research reports between 2024 and 2026.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What time frame does the data in this report cover?",
+    "input": "",
+    "output": "The data and insights in this report are based on measurements and publications from Anthropic's research reports spanning the years 2024 to 2026, ensuring the information reflects recent and relevant usage trends.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What type of data is included in the report's measurements?",
+    "input": "",
+    "output": "The report includes real-world production usage metrics of Claude Code, such as performance benchmarks, task completion rates, and efficiency indicators, as published by Anthropic in their research reports.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Where can one find the sources referenced in the Deep Agents technical report?",
+    "input": "",
+    "output": "The sources referenced in the report are available at anthropic.com/research and anthropic.com/engineering, as stated in the document header.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the four fundamental pillars mentioned for Deep Agents in the report?",
+    "input": "",
+    "output": "The report introduces 'Les quatre piliers fondamentaux' as the four fundamental pillars of Deep Agents, though their specific names are not detailed in the provided segment.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which section of the report discusses how Claude functions technically?",
+    "input": "",
+    "output": "The section titled 'Comment Claude fonctionne techniquement' is dedicated to explaining the technical functioning of Claude, as outlined in the table of contents.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the specific focus of section 3.1 in the technical report?",
+    "input": "",
+    "output": "Section 3.1 focuses on 'La fenêtre de contexte', which translates to 'The context window', a key component of Claude's technical architecture.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does the 'boucle agentique' refer to in the context of Claude's architecture?",
+    "input": "",
+    "output": "The 'boucle agentique' refers to the 'agentic loop', a core process in Claude's internal architecture that enables continuous operation and decision-making, as mentioned in section 3.2.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What mechanism is detailed in section 3.3 of the report?",
+    "input": "",
+    "output": "Section 3.3 details 'Le mécanisme de planification', which translates to 'The planning mechanism', a critical part of Claude's internal processes for task execution.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the report describe the role of 'mémoire externe' in Claude's architecture?",
+    "input": "",
+    "output": "The report describes 'mémoire externe' or 'external memory' as a component that enhances Claude's ability to retain and retrieve information beyond its immediate context window.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is 'self-reflection' in the context of the report's architecture?",
+    "input": "",
+    "output": "'Self-reflection' in the report refers to a process where Claude evaluates its own performance and decisions to improve future interactions, as outlined in section 3.5.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What type of data is measured regarding Claude's autonomy in the report?",
+    "input": "",
+    "output": "The report measures data on 'l'autonomie de Claude', or Claude's autonomy, which likely includes metrics on independent decision-making and task completion without human intervention.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Where can additional sources and references for the report be found?",
+    "input": "",
+    "output": "Additional sources and references are listed under the 'Sources et références' section at the end of the report, providing further reading and validation for the discussed concepts.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What key capabilities must a Deep Agent possess to function autonomously?",
+    "input": "",
+    "output": "A Deep Agent must plan tasks, execute actions, memorize outcomes, and self-correct in a continuous loop to achieve complex goals independently, according to the architectural definition provided by Anthropic.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What role does the LLM play in an agent system according to the text?",
+    "input": "",
+    "output": "In an agent system, the LLM dynamically controls the process flow and tool usage, adapting its actions based on real-time discoveries during task execution.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the key characteristic of a workflow system as per Anthropic's 2024 definition?",
+    "input": "",
+    "output": "A workflow system has its steps hardcoded in a fixed sequence (e.g., A → B → C), with no dynamic decision-making during execution.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Who or what makes decisions in a Deep Agent system?",
+    "input": "",
+    "output": "In a Deep Agent system, decisions are made autonomously by the LLM itself in real-time, adapting its approach based on discoveries during the task execution.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What tool does Anthropic use to implement dynamic planning in their LLM architecture?",
+    "input": "",
+    "output": "Anthropic implements dynamic planning using a tool called write_todos within Claude Code. This tool enables the LLM to decompose tasks into adaptable sub-steps before executing any actions.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How do sub-agents communicate their results to the orchestrator in this LLM architecture?",
+    "input": "",
+    "output": "Sub-agents communicate their results to the orchestrator by returning a compact summary, specifically limited to 1,000 to 2,000 tokens. This ensures the orchestrator receives concise and relevant information without processing lengthy outputs.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What happens to failed approaches in the agent's workflow?",
+    "input": "",
+    "output": "Failed approaches are documented in external files like notes.json to prevent the agent from reattempting them unnecessarily in future sessions, improving efficiency.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the role of CHANGELOG.md in the agent's memory system?",
+    "input": "",
+    "output": "CHANGELOG.md serves as an external file where the agent records its discoveries and progress, enabling it to reference past work in subsequent sessions for continuity.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the agent avoid repeating unsuccessful attempts?",
+    "input": "",
+    "output": "The agent avoids repeating unsuccessful attempts by documenting failed approaches in external files like notes.json, which are reviewed before new sessions to prevent redundancy.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "When does the agent perform self-reflection in its process?",
+    "input": "",
+    "output": "The agent performs self-reflection just before delivering a result, pausing to critique its own work to identify potential errors or improvements for higher-quality outputs.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the sources cited for the agent's design principles?",
+    "input": "",
+    "output": "The design principles are sourced from anthropic.com/engineering/effective-context-engineering for context isolation and anthropic.com/research/long-running-Claude for memory persistence and self-reflection.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What programming structure is used in the internal architecture of Claude agents?",
+    "input": "",
+    "output": "The internal architecture of Claude agents employs a single while loop implemented in Python, which forms the core of their operational loop, as specified in the technical description.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What happens if a self-reflection check fails in a Claude agent?",
+    "input": "",
+    "output": "If a self-reflection check fails, the Claude agent replans and restarts the task process without requiring human intervention, ensuring continuous improvement and reliability in its outputs, as per the described mechanism.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the primary source URL mentioned for the self-reflection mechanism in the text?",
+    "input": "",
+    "output": "The primary source URL for the self-reflection mechanism in the text is anthropic.com/research/long-running-Claude, which discusses the pillars of Claude's functionality.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the primary structure of the architecture described in the document?",
+    "input": "",
+    "output": "The architecture is described as remarkably simple, consisting of a single while loop on the Python side and an LLM that alternates between two types of responses, contrary to initial expectations.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Claude's memory work in terms of context?",
+    "input": "",
+    "output": "Claude's memory is entirely contained within its active context window, which includes the system prompt, available tools, and the complete history of messages and tool results at any given time T.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which specific models support up to 1 million tokens in their context window?",
+    "input": "",
+    "output": "The Claude Sonnet 4.6 and Opus 4.6 models support up to 1 million tokens in their context window, as stated in the document.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Claude process information within its context window before taking action?",
+    "input": "",
+    "output": "Claude reads everything in its context window at once—including the system prompt, tools, and message history—before deciding what action to take next, ensuring it has all necessary information.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the standard token limit compare to the extended limit in newer Claude models?",
+    "input": "",
+    "output": "The standard token limit is 200,000 tokens, while the extended limit for Sonnet and Opus 4.6 models is 1,000,000 tokens, highlighting a significant increase in context capacity.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the role of the 'profile_dataset()' tool in the fine-tuning process for Claude agents?",
+    "input": "",
+    "output": "The 'profile_dataset()' tool is one of the defined tools used in the fine-tuning method for Claude agents, as listed under the 'DEFINITIONS DES OUTILS' section of the document.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the agentic loop in a Claude agent process input and generate output?",
+    "input": "",
+    "output": "The agentic loop in a Claude agent is structured as a Python while loop where, at each iteration, the agent receives the entire context and generates one of two response types: direct text or a tool call, as outlined in the 3.2 La boucle agentique section.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the purpose of the 'search_models()' tool in the fine-tuning toolkit for Claude agents?",
+    "input": "",
+    "output": "The 'search_models()' tool is included in the fine-tuning toolkit to assist in the model development process, as specified under the 'DEFINITIONS DES OUTILS' section of the document.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the function of the 'launch_training()' tool in the context of fine-tuning Claude models?",
+    "input": "",
+    "output": "The 'launch_training()' tool is designed to initiate the training process as part of the fine-tuning methodology for Claude agents, as indicated in the list of defined tools.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the interaction between the user and assistant unfold during the fine-tuning process?",
+    "input": "",
+    "output": "The interaction begins with the user providing a dataset.csv file along with a task, to which the assistant responds by using the 'profile_dataset' tool, as illustrated in the 'HISTORIQUE MESSAGES' section of the document.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the typical output format when the 'profile_dataset()' tool is used in the fine-tuning process?",
+    "input": "",
+    "output": "When the 'profile_dataset()' tool is used, the typical output includes metadata such as the number of rows (e.g., 1500) and the language of the dataset (e.g., French), as shown in the tool_result example in the 'HISTORIQUE MESSAGES' section.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the structure of the Python loop that forms the core of a Claude agent's agentic loop?",
+    "input": "",
+    "output": "The core of a Claude agent's agentic loop is a Python while loop that processes the entire context at each iteration and generates either a direct text response or a tool call, as detailed in the 3.2 La boucle agentique section.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What triggers the termination of the interaction loop in this process?",
+    "input": "",
+    "output": "The interaction loop terminates when Claude returns an 'end_turn' response, signaling the end of the current interaction cycle.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the Transformer model handle planning in this system?",
+    "input": "",
+    "output": "Planning is not a separate module but is generated by the Transformer itself as part of its text output before invoking any tools. This means the model dynamically creates a plan within its responses, integrating planning and execution seamlessly, as explained in the section on the planning mechanism.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the significance of the 'role' field in the messages list?",
+    "input": "",
+    "output": "The 'role' field in the messages list distinguishes between the user and assistant, indicating who generated each message. This is critical for maintaining the correct flow of conversation and ensuring the model processes inputs and outputs appropriately, as shown in the code snippet where roles are explicitly set.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the Transformer architecture specifically enable structured planning in Claude's response generation process?",
+    "input": "",
+    "output": "The Transformer architecture enables structured planning by first generating an internal 'planning text' within the same API response, which acts as a decision-making blueprint. This text outlines reasoning steps, tool calls, and execution logic before any external action is taken, ensuring coherent and contextually relevant responses. The planning phase leverages self-attention mechanisms to weigh input tokens, predict dependencies, and align outputs with user intent, thereby optimizing the final response quality.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does the response.content array in the system prompt example contain?",
+    "input": "",
+    "output": "The response.content array contains two elements: a text type with a detailed plan and a tool_use type that calls the 'profile_dataset' tool with the input file path 'dataset.csv'.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Claude initiate the dataset profiling process in the given example?",
+    "input": "",
+    "output": "Claude initiates the dataset profiling process by writing the plan and simultaneously calling the 'profile_dataset' tool with the input parameter file_path set to 'dataset.csv' in the same API response.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What types of external memory files does Claude use for long tasks?",
+    "input": "",
+    "output": "Claude uses external memory files such as CLAUDE.md for persistent instructions and CHANGELOG.md for progress notes during long tasks spanning multiple hours or sessions, as mentioned in the document.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the role of CLAUDE.md in Claude Code's approach to handling long tasks?",
+    "input": "",
+    "output": "CLAUDE.md serves as a file containing persistent instructions that guide Claude's behavior and actions over extended periods, ensuring continuity and consistency in task execution.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the purpose of CHANGELOG.md in the context of long tasks for Claude?",
+    "input": "",
+    "output": "CHANGELOG.md is used to store notes of progression, documenting the progress and changes made during long tasks to maintain a record of development and updates.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What specific tool does Claude call to profile the dataset in the provided example?",
+    "input": "",
+    "output": "Claude calls the 'profile_dataset' tool with the input parameter file_path set to 'dataset.csv' to initiate the dataset profiling process, as shown in the response.content array.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Where can one find the source of Anthropic's approach to long-running tasks in Claude Code?",
+    "input": "",
+    "output": "The approach used in Claude Code is documented and sourced from the research publication available at anthropic.com/research/long-running-Claude, detailing the methodology and memory structures employed.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Claude 3.5 handle missing parts of a task during self-reflection?",
+    "input": "",
+    "output": "During self-reflection, if Claude 3.5 detects that a part of the task is missing (e.g., 'Cat. D manquante'), it adds a step to the plan to address the gap before proceeding further.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Claude 3.5 ensure its results comply with hardware constraints like VRAM limits?",
+    "input": "",
+    "output": "Claude 3.5 includes a self-reflection check to verify whether the results adhere to specific constraints, such as a VRAM limit of 4GB, and adjusts the output if necessary to comply with these requirements.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What differentiates a reliable agent like Claude 3.5 from one that hallucinates unknowingly?",
+    "input": "",
+    "output": "The key differentiator is the self-reflection mechanism in Claude 3.5, which actively evaluates its work before proceeding. If any check fails, it replans instead of delivering an incorrect result, thus avoiding unintended hallucinations.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why would the model selection process need to be restarted in the context of deploying Claude Code?",
+    "input": "",
+    "output": "The model selection process needs to be restarted if the chosen model is too large to meet the VRAM constraint of 4GB, as indicated in the verification step for Claude Code deployment.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the next step if all verifications for model selection pass successfully?",
+    "input": "",
+    "output": "If all verifications pass, Claude continues with the process or delivers the final result, as outlined in the model selection workflow for Claude Code deployment.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the maximum duration of autonomous sessions for Claude Code as reported in Anthropic's official research publications?",
+    "input": "",
+    "output": "The maximum duration of autonomous sessions for Claude Code is reported to be over 45 minutes, based on Anthropic's official research publications and real-world production measurements from January 2026.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the purpose of the C compiler project mentioned in the report?",
+    "input": "",
+    "output": "The C compiler project aims to build a compiler capable of compiling the Linux kernel, as highlighted in the segment discussing sessions dedicated to this technical task between October 2025 and January 2026.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What trend was observed in session durations across different model versions?",
+    "input": "",
+    "output": "The increase in session durations was regular between model versions, indicating that user experience, rather than just model power, contributed to growing autonomy.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which organization conducted the research on agent autonomy mentioned in the text?",
+    "input": "",
+    "output": "The research on agent autonomy was conducted by Anthropic Research, as referenced in the segment discussing session durations and user experience trends.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "According to Anthropic Research's February 2026 report, what is the relationship between model versions and autonomy?",
+    "input": "",
+    "output": "The report highlights a regular increase in autonomy between model versions, reinforcing that user experience plays a significant role in this growth alongside model capabilities.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How long can a Deep Agent like Claude work on a task without interruption?",
+    "input": "",
+    "output": "A Deep Agent like Claude can work on tasks for days at a time, as demonstrated by its ability to handle around 2,000 autonomous sessions in the C compiler project without losing progress.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the significance of memory persistence in Deep Agents like Claude?",
+    "input": "",
+    "output": "Memory persistence allows Deep Agents like Claude to retain context and progress across multiple sessions, which is critical for completing long-duration tasks such as building a C compiler autonomously.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How is the structure defined in a 'Multi-agents classique' architecture?",
+    "input": "",
+    "output": "In a 'Multi-agents classique' architecture, the structure is linear and fixed, meaning the sequence of agents follows a predetermined order such as A → B → C without flexibility.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What characterizes the structure in a 'Pure Agentic' architecture?",
+    "input": "",
+    "output": "The 'Pure Agentic' architecture features a dynamic structure with replanning capabilities, allowing the system to adapt and adjust the agent sequence as needed during execution.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How many LLMs are used in a 'Multi-agents classique' approach?",
+    "input": "",
+    "output": "In a 'Multi-agents classique' approach, multiple separate LLMs are used, with each agent making its own distinct call to the language model independently.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How many LLMs are involved in a 'Pure Agentic' architecture?",
+    "input": "",
+    "output": "A 'Pure Agentic' architecture uses only a single LLM, which operates in a loop to handle all tasks dynamically without separate calls for each agent.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Who decides the order of operations in a 'Multi-agents classique' system?",
+    "input": "",
+    "output": "In a 'Multi-agents classique' system, the order of operations is predetermined and fixed, meaning the sequence is decided in advance and does not change during execution.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Is a classic multi-agent system considered truly agentic? Why or why not?",
+    "input": "",
+    "output": "No, a classic multi-agent system is not truly agentic because it lacks autonomous decision-making; instead, it functions as a rigid workflow where the developer controls the process, unlike a pure agentic system that makes decisions independently.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the essential elements of a rigid, code-centric development methodology for agentic systems?",
+    "input": "",
+    "output": "A rigid code-based development approach for agents relies on deterministic, hand-crafted code for core logic, static API integrations with predefined endpoints, manual state management via structured JSON files, and a tightly controlled execution environment where context is explicitly passed between steps, minimizing runtime flexibility.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does an LLM handle multi-step tasks compared to a rigid code approach?",
+    "input": "",
+    "output": "An LLM manages multi-step tasks through a single loop with multiple functions, whereas a rigid code approach requires separate agent files for each step, highlighting a difference in architectural complexity and flexibility.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does error handling impact the reliability and efficiency of the described pipeline architecture?",
+    "input": "",
+    "output": "In the described pipeline, error handling is rigid, as the entire pipeline becomes blocked if any step fails, which contrasts with more agentic systems that may replan automatically after failures. This lack of resilience can lead to significant downtime and inefficiency, especially in critical applications where continuous operation is essential. Implementing modular error handling or checkpointing could mitigate these risks by isolating failures and enabling partial recovery.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the cost implications of using a single LLM for multi-turn interactions?",
+    "input": "",
+    "output": "A single LLM multi-turn approach incurs a medium cost because it consolidates interactions into fewer API calls compared to an API-heavy multi-agent architecture that requires multiple calls.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "In what programming language is the described multi-agent architecture implemented?",
+    "input": "",
+    "output": "The described multi-agent architecture is implemented in Python, as explicitly mentioned in the comparison of code complexity and development paradigms.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does an agentic architecture handle unpredictable decision-making in task execution?",
+    "input": "",
+    "output": "The agentic architecture adapts its execution path dynamically based on discoveries made during task execution, allowing it to make autonomous decisions when faced with unpredictable scenarios or emerging data characteristics.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What role does error handling play in agentic architectures according to the provided context?",
+    "input": "",
+    "output": "Agentic architectures are designed to manage complex error handling autonomously, particularly when profiling reveals issues that require immediate and adaptive responses to maintain task progression and data integrity.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Under what circumstances would a sub-agent with an isolated context be justified in an agentic workflow?",
+    "input": "",
+    "output": "A sub-agent with its own isolated context is justified for handling long-running subtasks, such as training a model for several hours, to ensure efficient resource allocation and prevent context overload in the primary agent.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is a pure agentic architecture recommended for tasks with sequential dependencies?",
+    "input": "",
+    "output": "Pure agentic architectures are recommended for tasks with sequential dependencies because the model selection and output format are contingent on the evolving profile of the dataset, requiring adaptive decision-making at each stage.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the agentic architecture manage the relationship between dataset profiling and model selection?",
+    "input": "",
+    "output": "The agentic architecture dynamically adjusts model selection based on the profiling outcomes of the dataset, ensuring that the chosen model aligns with the dataset's characteristics and the required output format.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Where can I find the research data on the increasing autonomy of Claude Code?",
+    "input": "",
+    "output": "The research data on the increasing autonomy of Claude Code between October 2025 and January 2026 is available at anthropic.com/research/measuring-agent-autonomy, according to the provided text.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does the 'Writing Effective Tools for AI Agents' guide focus on?",
+    "input": "",
+    "output": "The guide 'Writing Effective Tools for AI Agents' focuses on designing ergonomic tools for Claude agents and outlines best practices for tool design, as mentioned in the text.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What time frame does the research on measuring agent autonomy cover?",
+    "input": "",
+    "output": "The research on measuring agent autonomy covers the time frame from October 2025 to January 2026, as specified in the text.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  }
+]

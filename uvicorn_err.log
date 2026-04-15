@@ -1,0 +1,17 @@
+INFO:     Will watch for changes in these directories: ['C:\\Users\\ASUS\\model_trainer']
+INFO:     Uvicorn running on http://127.0.0.1:8888 (Press CTRL+C to quit)
+INFO:     Started reloader process [33000] using WatchFiles
+INFO:     Started server process [35880]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'app\domain\feasibility_rules.py'. Reloading...
+WARNING:  WatchFiles detected changes in 'app\domain\feasibility_rules.py', 'app\domain\services\orchestrator_agent.py', 'tests\test_orchestrator.py'. Reloading...
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33000, pipe_handle=984)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Local\Programs\Python\Python314\Lib\multiprocessing\spawn.py", line 108, in spawn_main
+    source_process = _winapi.OpenProcess(
+        _winapi.SYNCHRONIZE | _winapi.PROCESS_DUP_HANDLE,
+        False, parent_pid)
+OSError: [WinError 87] Paramètre incorrect

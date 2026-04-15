@@ -1,0 +1,57 @@
+{
+  "job_id": "912f1f22-31bc-4fb3-91ae-064b5576c0c0",
+  "started_at": "2026-03-31T15:32:12.647392Z",
+  "finished_at": "2026-03-31T15:32:33.172661Z",
+  "status": "success",
+  "total_duration_ms": 20525.27,
+  "file_executions": [
+    {
+      "filename": "sample.csv",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 8858.21,
+      "error": null
+    },
+    {
+      "filename": "sample.txt",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 5623.84,
+      "error": null
+    },
+    {
+      "filename": "sample.pdf",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 6043.16,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "openrouter",
+      "retries": 0,
+      "error": null
+    },
+    "per_file": [
+      {
+        "filename": "sample.csv",
+        "provider": "openrouter",
+        "retries": 0,
+        "error": null
+      },
+      {
+        "filename": "sample.txt",
+        "provider": "openrouter",
+        "retries": 0,
+        "error": null
+      },
+      {
+        "filename": "sample.pdf",
+        "provider": "openrouter",
+        "retries": 0,
+        "error": null
+      }
+    ]
+  }
+}

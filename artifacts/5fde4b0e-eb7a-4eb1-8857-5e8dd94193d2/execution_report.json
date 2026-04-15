@@ -1,0 +1,31 @@
+{
+  "job_id": "5fde4b0e-eb7a-4eb1-8857-5e8dd94193d2",
+  "started_at": "2026-04-06T22:54:37.938709Z",
+  "finished_at": "2026-04-06T22:54:41.254939Z",
+  "status": "success",
+  "total_duration_ms": 3316.23,
+  "file_executions": [
+    {
+      "filename": "rapport_deep_agent_claude_final.pdf",
+      "status": "success",
+      "retries": 2,
+      "duration_ms": 3316.2,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "fallback",
+      "retries": 2,
+      "error": "[Errno 11001] getaddrinfo failed"
+    },
+    "per_file": [
+      {
+        "filename": "rapport_deep_agent_claude_final.pdf",
+        "provider": "fallback",
+        "retries": 2,
+        "error": "[Errno 11001] getaddrinfo failed"
+      }
+    ]
+  }
+}

@@ -1,7 +1,5 @@
 from functools import lru_cache
 from pydantic_settings import BaseSettings, SettingsConfigDict
-
-
 class Settings(BaseSettings):
     app_name: str = "Profiling Agent"
     app_env: str = "development"
@@ -12,13 +10,19 @@ class Settings(BaseSettings):
     max_upload_mb: int = 50
     sample_seed: int = 42
 
-    openrouter_api_key: str = ""
-    openrouter_base_url: str = "https://openrouter.ai/api/v1"
-    openrouter_model: str = "openai/gpt-4o-mini"
-    llm_timeout_seconds: float = 20.0
+    mistral_api_key: str = ""
+    mistral_endpoint: str = "https://api.mistral.ai/v1/chat/completions"
+    mistral_model: str = "mistral-small"
+    llm_max_tokens: int = 8192
+    llm_timeout_seconds: float = 120.0
     llm_max_retries: int = 3
 
     request_timeout_seconds: float = 120.0
+
+    # Selection agent settings
+    embedding_model: str = "all-MiniLM-L6-v2"
+    gpu_vram_gb: int = 4
+    gpu_name: str = "NVIDIA GeForce RTX 2050"
 
     model_config = SettingsConfigDict(
         env_file=".env",

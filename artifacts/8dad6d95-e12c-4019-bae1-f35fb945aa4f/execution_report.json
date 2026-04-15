@@ -1,0 +1,44 @@
+{
+  "job_id": "8dad6d95-e12c-4019-bae1-f35fb945aa4f",
+  "started_at": "2026-03-29T22:12:35.651727Z",
+  "finished_at": "2026-03-29T22:12:51.366433Z",
+  "status": "success",
+  "total_duration_ms": 15714.71,
+  "file_executions": [
+    {
+      "filename": "35383-Article Text-39450-1-2-20250410 (3).pdf",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 6698.79,
+      "error": null
+    },
+    {
+      "filename": "job_salary_prediction_dataset.csv",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 9015.82,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "openrouter",
+      "retries": 0,
+      "error": null
+    },
+    "per_file": [
+      {
+        "filename": "35383-Article Text-39450-1-2-20250410 (3).pdf",
+        "provider": "openrouter",
+        "retries": 0,
+        "error": null
+      },
+      {
+        "filename": "job_salary_prediction_dataset.csv",
+        "provider": "openrouter",
+        "retries": 0,
+        "error": null
+      }
+    ]
+  }
+}

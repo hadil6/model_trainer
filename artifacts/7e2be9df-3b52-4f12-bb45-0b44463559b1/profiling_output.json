@@ -1,0 +1,2420 @@
+{
+  "job_id": "7e2be9df-3b52-4f12-bb45-0b44463559b1",
+  "status": "success",
+  "profile_artifact": {
+    "job_metadata": {
+      "job_id": "7e2be9df-3b52-4f12-bb45-0b44463559b1",
+      "created_at": "2026-04-06T13:24:39.687888Z",
+      "total_files": 1,
+      "status": "success"
+    },
+    "per_file": [
+      {
+        "metadata": {
+          "filename": "job_salary_prediction_dataset.csv",
+          "file_kind": "csv",
+          "size_bytes": 17139137,
+          "status": "success",
+          "duration_ms": 13048.31
+        },
+        "profile": {
+          "file_kind": "csv",
+          "metadata": {
+            "filename": "job_salary_prediction_dataset.csv",
+            "size_bytes": 17139137,
+            "row_count": 250002,
+            "column_count": 10,
+            "delimiter": ",",
+            "encoding": "ascii"
+          },
+          "quality_checks": {
+            "total_missing_values": 0,
+            "total_sentinel_values": 0,
+            "duplicate_row_count": 4,
+            "duplicate_row_ratio": 0.0,
+            "columns_with_sentinel_values": [],
+            "columns_with_whitespace_issues": [],
+            "columns_with_case_inconsistency": [],
+            "short_text_columns": [
+              "job_title",
+              "education_level",
+              "industry",
+              "company_size",
+              "location",
+              "remote_work"
+            ],
+            "columns_with_outliers": [
+              {
+                "column": "salary",
+                "outlier_count": 1080
+              }
+            ],
+            "likely_id_columns": [],
+            "possible_target_candidates": [
+              "certifications",
+              "company_size",
+              "education_level",
+              "experience_years",
+              "industry",
+              "job_title",
+              "location",
+              "remote_work",
+              "skills_count"
+            ],
+            "high_null_columns": [],
+            "near_constant_columns": [
+              "certifications",
+              "company_size",
+              "education_level",
+              "experience_years",
+              "industry",
+              "job_title",
+              "location",
+              "remote_work",
+              "skills_count"
+            ]
+          },
+          "columns": [
+            {
+              "name": "job_title",
+              "inferred_type": "String",
+              "null_ratio": 0.0,
+              "unique_ratio": 0.0,
+              "numeric_stats": null,
+              "sentinel_count": 0,
+              "has_whitespace_issues": false,
+              "has_case_inconsistency": false,
+              "avg_word_count": 2.08,
+              "outlier_count": null
+            },
+            {
+              "name": "experience_years",
+              "inferred_type": "Int64",
+              "null_ratio": 0.0,
+              "unique_ratio": 0.0001,
+              "numeric_stats": {
+                "min": 0,
+                "max": 20,
+                "mean": 10.005407956736347,
+                "std": 6.060594676311776,
+                "q25": 5.0,
+                "q50": 10.0,
+                "q75": 15.0
+              },
+              "sentinel_count": 0,
+              "has_whitespace_issues": false,
+              "has_case_inconsistency": false,
+              "avg_word_count": null,
+              "outlier_count": 0
+            },
+            {
+              "name": "education_level",
+              "inferred_type": "String",
+              "null_ratio": 0.0,
+              "unique_ratio": 0.0,
+              "numeric_stats": null,
+              "sentinel_count": 0,
+              "has_whitespace_issues": false,
+              "has_case_inconsistency": false,
+              "avg_word_count": 1.2,
+              "outlier_count": null
+            },
+            {
+              "name": "skills_count",
+              "inferred_type": "Int64",
+              "null_ratio": 0.0,
+              "unique_ratio": 0.0001,
+              "numeric_stats": {
+                "min": 1,
+                "max": 19,
+                "mean": 9.997828017375861,
+                "std": 5.479287471203621,
+                "q25": 5.0,
+                "q50": 10.0,
+                "q75": 15.0
+              },
+              "sentinel_count": 0,
+              "has_whitespace_issues": false,
+              "has_case_inconsistency": false,
+              "avg_word_count": null,
+              "outlier_count": 0
+            },
+            {
+              "name": "industry",
+              "inferred_type": "String",
+              "null_ratio": 0.0,
+              "unique_ratio": 0.0,
+              "numeric_stats": null,
+              "sentinel_count": 0,
+              "has_whitespace_issues": false,
+              "has_case_inconsistency": false,
+              "avg_word_count": 1.0,
+              "outlier_count": null
+            },
+            {
+              "name": "company_size",
+              "inferred_type": "String",
+              "null_ratio": 0.0,
+              "unique_ratio": 0.0,
+              "numeric_stats": null,
+              "sentinel_count": 0,
+              "has_whitespace_issues": false,
+              "has_case_inconsistency": false,
+              "avg_word_count": 1.0,
+              "outlier_count": null
+            },
+            {
+              "name": "location",
+              "inferred_type": "String",
+              "null_ratio": 0.0,
+              "unique_ratio": 0.0,
+              "numeric_stats": null,
+              "sentinel_count": 0,
+              "has_whitespace_issues": false,
+              "has_case_inconsistency": false,
+              "avg_word_count": 1.0,
+              "outlier_count": null
+            },
+            {
+              "name": "remote_work",
+              "inferred_type": "String",
+              "null_ratio": 0.0,
+              "unique_ratio": 0.0,
+              "numeric_stats": null,
+              "sentinel_count": 0,
+              "has_whitespace_issues": false,
+              "has_case_inconsistency": false,
+              "avg_word_count": 1.0,
+              "outlier_count": null
+            },
+            {
+              "name": "certifications",
+              "inferred_type": "Int64",
+              "null_ratio": 0.0,
+              "unique_ratio": 0.0,
+              "numeric_stats": {
+                "min": 0,
+                "max": 5,
+                "mean": 2.4919080647354823,
+                "std": 1.7064831882325568,
+                "q25": 1.0,
+                "q50": 2.0,
+                "q75": 4.0
+              },
+              "sentinel_count": 0,
+              "has_whitespace_issues": false,
+              "has_case_inconsistency": false,
+              "avg_word_count": null,
+              "outlier_count": 0
+            },
+            {
+              "name": "salary",
+              "inferred_type": "Int64",
+              "null_ratio": 0.0,
+              "unique_ratio": 0.4758,
+              "numeric_stats": {
+                "min": 31867,
+                "max": 333046,
+                "mean": 145717.9501123991,
+                "std": 37407.967430359124,
+                "q25": 119358.0,
+                "q50": 143453.0,
+                "q75": 169492.0
+              },
+              "sentinel_count": 0,
+              "has_whitespace_issues": false,
+              "has_case_inconsistency": false,
+              "avg_word_count": null,
+              "outlier_count": 1080
+            }
+          ],
+          "samples": {
+            "random_rows_seed": 42,
+            "rows": [
+              {
+                "job_title": "Backend Developer",
+                "experience_years": 4,
+                "education_level": "Bachelor",
+                "skills_count": 6,
+                "industry": "Consulting",
+                "company_size": "Large",
+                "location": "Singapore",
+                "remote_work": "Yes",
+                "certifications": 4,
+                "salary": 118239
+              },
+              {
+                "job_title": "AI Engineer",
+                "experience_years": 15,
+                "education_level": "Master",
+                "skills_count": 18,
+                "industry": "Healthcare",
+                "company_size": "Startup",
+                "location": "Sweden",
+                "remote_work": "No",
+                "certifications": 1,
+                "salary": 159996
+              },
+              {
+                "job_title": "Business Analyst",
+                "experience_years": 18,
+                "education_level": "PhD",
+                "skills_count": 7,
+                "industry": "Finance",
+                "company_size": "Small",
+                "location": "India",
+                "remote_work": "Yes",
+                "certifications": 1,
+                "salary": 105932
+              },
+              {
+                "job_title": "AI Engineer",
+                "experience_years": 0,
+                "education_level": "Diploma",
+                "skills_count": 13,
+                "industry": "Education",
+                "company_size": "Enterprise",
+                "location": "Germany",
+                "remote_work": "Hybrid",
+                "certifications": 2,
+                "salary": 180516
+              },
+              {
+                "job_title": "AI Engineer",
+                "experience_years": 8,
+                "education_level": "High School",
+                "skills_count": 18,
+                "industry": "Technology",
+                "company_size": "Enterprise",
+                "location": "Sweden",
+                "remote_work": "Hybrid",
+                "certifications": 3,
+                "salary": 179688
+              },
+              {
+                "job_title": "Product Manager",
+                "experience_years": 14,
+                "education_level": "Diploma",
+                "skills_count": 9,
+                "industry": "Manufacturing",
+                "company_size": "Enterprise",
+                "location": "Remote",
+                "remote_work": "Hybrid",
+                "certifications": 2,
+                "salary": 176139
+              },
+              {
+                "job_title": "DevOps Engineer",
+                "experience_years": 2,
+                "education_level": "High School",
+                "skills_count": 7,
+                "industry": "Telecom",
+                "company_size": "Large",
+                "location": "Singapore",
+                "remote_work": "No",
+                "certifications": 3,
+                "salary": 105868
+              },
+              {
+                "job_title": "Data Scientist",
+                "experience_years": 5,
+                "education_level": "High School",
+                "skills_count": 17,
+                "industry": "Technology",
+                "company_size": "Enterprise",
+                "location": "Canada",
+                "remote_work": "Hybrid",
+                "certifications": 5,
+                "salary": 175649
+              },
+              {
+                "job_title": "AI Engineer",
+                "experience_years": 14,
+                "education_level": "Diploma",
+                "skills_count": 6,
+                "industry": "Retail",
+                "company_size": "Enterprise",
+                "location": "Netherlands",
+                "remote_work": "Hybrid",
+                "certifications": 2,
+                "salary": 180260
+              },
+              {
+                "job_title": "DevOps Engineer",
+                "experience_years": 7,
+                "education_level": "High School",
+                "skills_count": 4,
+                "industry": "Manufacturing",
+                "company_size": "Startup",
+                "location": "Australia",
+                "remote_work": "Yes",
+                "certifications": 4,
+                "salary": 112320
+              },
+              {
+                "job_title": "Cloud Engineer",
+                "experience_years": 6,
+                "education_level": "PhD",
+                "skills_count": 18,
+                "industry": "Telecom",
+                "company_size": "Startup",
+                "location": "Sweden",
+                "remote_work": "No",
+                "certifications": 0,
+                "salary": 130395
+              },
+              {
+                "job_title": "Product Manager",
+                "experience_years": 20,
+                "education_level": "Bachelor",
+                "skills_count": 16,
+                "industry": "Manufacturing",
+                "company_size": "Small",
+                "location": "India",
+                "remote_work": "Yes",
+                "certifications": 4,
+                "salary": 112046
+              },
+              {
+                "job_title": "Business Analyst",
+                "experience_years": 7,
+                "education_level": "Diploma",
+                "skills_count": 18,
+                "industry": "Media",
+                "company_size": "Small",
+                "location": "UK",
+                "remote_work": "No",
+                "certifications": 2,
+                "salary": 107726
+              },
+              {
+                "job_title": "Cybersecurity Analyst",
+                "experience_years": 3,
+                "education_level": "Bachelor",
+                "skills_count": 5,
+                "industry": "Government",
+                "company_size": "Startup",
+                "location": "UK",
+                "remote_work": "Yes",
+                "certifications": 1,
+                "salary": 118703
+              },
+              {
+                "job_title": "Data Scientist",
+                "experience_years": 18,
+                "education_level": "Bachelor",
+                "skills_count": 19,
+                "industry": "Government",
+                "company_size": "Enterprise",
+                "location": "Germany",
+                "remote_work": "Hybrid",
+                "certifications": 4,
+                "salary": 211298
+              },
+              {
+                "job_title": "AI Engineer",
+                "experience_years": 11,
+                "education_level": "High School",
+                "skills_count": 18,
+                "industry": "Finance",
+                "company_size": "Startup",
+                "location": "Canada",
+                "remote_work": "Yes",
+                "certifications": 2,
+                "salary": 173042
+              },
+              {
+                "job_title": "Data Analyst",
+                "experience_years": 17,
+                "education_level": "Master",
+                "skills_count": 19,
+                "industry": "Education",
+                "company_size": "Medium",
+                "location": "Germany",
+                "remote_work": "Hybrid",
+                "certifications": 0,
+                "salary": 156545
+              },
+              {
+                "job_title": "Cybersecurity Analyst",
+                "experience_years": 9,
+                "education_level": "High School",
+                "skills_count": 18,
+                "industry": "Media",
+                "company_size": "Small",
+                "location": "Remote",
+                "remote_work": "No",
+                "certifications": 1,
+                "salary": 118847
+              },
+              {
+                "job_title": "Machine Learning Engineer",
+                "experience_years": 14,
+                "education_level": "Bachelor",
+                "skills_count": 7,
+                "industry": "Consulting",
+                "company_size": "Startup",
+                "location": "Netherlands",
+                "remote_work": "No",
+                "certifications": 2,
+                "salary": 132168
+              },
+              {
+                "job_title": "Frontend Developer",
+                "experience_years": 11,
+                "education_level": "Bachelor",
+                "skills_count": 17,
+                "industry": "Education",
+                "company_size": "Enterprise",
+                "location": "Remote",
+                "remote_work": "Hybrid",
+                "certifications": 2,
+                "salary": 156069
+              },
+              {
+                "job_title": "Product Manager",
+                "experience_years": 14,
+                "education_level": "Bachelor",
+                "skills_count": 4,
+                "industry": "Technology",
+                "company_size": "Large",
+                "location": "UK",
+                "remote_work": "Hybrid",
+                "certifications": 4,
+                "salary": 189143
+              },
+              {
+                "job_title": "Backend Developer",
+                "experience_years": 12,
+                "education_level": "High School",
+                "skills_count": 13,
+                "industry": "Finance",
+                "company_size": "Small",
+                "location": "Germany",
+                "remote_work": "No",
+                "certifications": 0,
+                "salary": 118146
+              },
+              {
+                "job_title": "Product Manager",
+                "experience_years": 9,
+                "education_level": "Master",
+                "skills_count": 14,
+                "industry": "Technology",
+                "company_size": "Small",
+                "location": "Australia",
+                "remote_work": "Hybrid",
+                "certifications": 4,
+                "salary": 144593
+              },
+              {
+                "job_title": "DevOps Engineer",
+                "experience_years": 6,
+                "education_level": "Master",
+                "skills_count": 3,
+                "industry": "Consulting",
+                "company_size": "Medium",
+                "location": "India",
+                "remote_work": "Hybrid",
+                "certifications": 1,
+                "salary": 97430
+              },
+              {
+                "job_title": "AI Engineer",
+                "experience_years": 8,
+                "education_level": "PhD",
+                "skills_count": 4,
+                "industry": "Government",
+                "company_size": "Startup",
+                "location": "Netherlands",
+                "remote_work": "Hybrid",
+                "certifications": 1,
+                "salary": 153409
+              },
+              {
+                "job_title": "Machine Learning Engineer",
+                "experience_years": 4,
+                "education_level": "High School",
+                "skills_count": 19,
+                "industry": "Media",
+                "company_size": "Small",
+                "location": "Remote",
+                "remote_work": "Hybrid",
+                "certifications": 4,
+                "salary": 129719
+              },
+              {
+                "job_title": "Backend Developer",
+                "experience_years": 18,
+                "education_level": "High School",
+                "skills_count": 17,
+                "industry": "Education",
+                "company_size": "Startup",
+                "location": "Canada",
+                "remote_work": "Yes",
+                "certifications": 0,
+                "salary": 158882
+              },
+              {
+                "job_title": "Business Analyst",
+                "experience_years": 19,
+                "education_level": "Bachelor",
+                "skills_count": 11,
+                "industry": "Healthcare",
+                "company_size": "Medium",
+                "location": "Singapore",
+                "remote_work": "No",
+                "certifications": 1,
+                "salary": 134176
+              },
+              {
+                "job_title": "Cybersecurity Analyst",
+                "experience_years": 20,
+                "education_level": "Diploma",
+                "skills_count": 9,
+                "industry": "Finance",
+                "company_size": "Startup",
+                "location": "USA",
+                "remote_work": "Yes",
+                "certifications": 3,
+                "salary": 175605
+              },
+              {
+                "job_title": "Data Scientist",
+                "experience_years": 13,
+                "education_level": "High School",
+                "skills_count": 17,
+                "industry": "Technology",
+                "company_size": "Small",
+                "location": "Australia",
+                "remote_work": "No",
+                "certifications": 4,
+                "salary": 129633
+              },
+              {
+                "job_title": "Backend Developer",
+                "experience_years": 17,
+                "education_level": "Bachelor",
+                "skills_count": 18,
+                "industry": "Manufacturing",
+                "company_size": "Startup",
+                "location": "Sweden",
+                "remote_work": "No",
+                "certifications": 1,
+                "salary": 129397
+              },
+              {
+                "job_title": "AI Engineer",
+                "experience_years": 0,
+                "education_level": "High School",
+                "skills_count": 14,
+                "industry": "Retail",
+                "company_size": "Enterprise",
+                "location": "Netherlands",
+                "remote_work": "Yes",
+                "certifications": 0,
+                "salary": 149636
+              },
+              {
+                "job_title": "DevOps Engineer",
+                "experience_years": 20,
+                "education_level": "High School",
+                "skills_count": 8,
+                "industry": "Media",
+                "company_size": "Large",
+                "location": "India",
+                "remote_work": "Yes",
+                "certifications": 1,
+                "salary": 109865
+              },
+              {
+                "job_title": "Machine Learning Engineer",
+                "experience_years": 9,
+                "education_level": "Diploma",
+                "skills_count": 6,
+                "industry": "Education",
+                "company_size": "Startup",
+                "location": "UK",
+                "remote_work": "Hybrid",
+                "certifications": 2,
+                "salary": 151340
+              },
+              {
+                "job_title": "Business Analyst",
+                "experience_years": 14,
+                "education_level": "High School",
+                "skills_count": 9,
+                "industry": "Healthcare",
+                "company_size": "Startup",
+                "location": "Netherlands",
+                "remote_work": "No",
+                "certifications": 5,
+                "salary": 98167
+              },
+              {
+                "job_title": "Machine Learning Engineer",
+                "experience_years": 19,
+                "education_level": "Bachelor",
+                "skills_count": 5,
+                "industry": "Healthcare",
+                "company_size": "Enterprise",
+                "location": "UK",
+                "remote_work": "Hybrid",
+                "certifications": 5,
+                "salary": 221632
+              },
+              {
+                "job_title": "AI Engineer",
+                "experience_years": 13,
+                "education_level": "Bachelor",
+                "skills_count": 14,
+                "industry": "Telecom",
+                "company_size": "Large",
+                "location": "Remote",
+                "remote_work": "Yes",
+                "certifications": 3,
+                "salary": 197888
+              },
+              {
+                "job_title": "Frontend Developer",
+                "experience_years": 4,
+                "education_level": "High School",
+                "skills_count": 2,
+                "industry": "Media",
+                "company_size": "Medium",
+                "location": "USA",
+                "remote_work": "Yes",
+                "certifications": 0,
+                "salary": 111424
+              },
+              {
+                "job_title": "DevOps Engineer",
+                "experience_years": 11,
+                "education_level": "PhD",
+                "skills_count": 10,
+                "industry": "Media",
+                "company_size": "Medium",
+                "location": "Germany",
+                "remote_work": "Hybrid",
+                "certifications": 5,
+                "salary": 179382
+              },
+              {
+                "job_title": "Backend Developer",
+                "experience_years": 15,
+                "education_level": "Bachelor",
+                "skills_count": 3,
+                "industry": "Education",
+                "company_size": "Small",
+                "location": "Remote",
+                "remote_work": "Yes",
+                "certifications": 3,
+                "salary": 136243
+              },
+              {
+                "job_title": "Data Scientist",
+                "experience_years": 12,
+                "education_level": "Bachelor",
+                "skills_count": 16,
+                "industry": "Technology",
+                "company_size": "Small",
+                "location": "Canada",
+                "remote_work": "Hybrid",
+                "certifications": 0,
+                "salary": 157447
+              },
+              {
+                "job_title": "Backend Developer",
+                "experience_years": 9,
+                "education_level": "Bachelor",
+                "skills_count": 13,
+                "industry": "Government",
+                "company_size": "Startup",
+                "location": "Remote",
+                "remote_work": "Yes",
+                "certifications": 2,
+                "salary": 124879
+              },
+              {
+                "job_title": "Software Engineer",
+                "experience_years": 2,
+                "education_level": "Diploma",
+                "skills_count": 3,
+                "industry": "Technology",
+                "company_size": "Enterprise",
+                "location": "USA",
+                "remote_work": "No",
+                "certifications": 4,
+                "salary": 152079
+              },
+              {
+                "job_title": "Data Scientist",
+                "experience_years": 19,
+                "education_level": "Diploma",
+                "skills_count": 13,
+                "industry": "Consulting",
+                "company_size": "Small",
+                "location": "Canada",
+                "remote_work": "Hybrid",
+                "certifications": 1,
+                "salary": 172369
+              },
+              {
+                "job_title": "Software Engineer",
+                "experience_years": 10,
+                "education_level": "PhD",
+                "skills_count": 1,
+                "industry": "Manufacturing",
+                "company_size": "Enterprise",
+                "location": "UK",
+                "remote_work": "Hybrid",
+                "certifications": 5,
+                "salary": 196580
+              },
+              {
+                "job_title": "Cybersecurity Analyst",
+                "experience_years": 1,
+                "education_level": "Bachelor",
+                "skills_count": 4,
+                "industry": "Technology",
+                "company_size": "Small",
+                "location": "USA",
+                "remote_work": "Yes",
+                "certifications": 5,
+                "salary": 139804
+              },
+              {
+                "job_title": "Cloud Engineer",
+                "experience_years": 18,
+                "education_level": "High School",
+                "skills_count": 15,
+                "industry": "Telecom",
+                "company_size": "Enterprise",
+                "location": "Remote",
+                "remote_work": "Yes",
+                "certifications": 2,
+                "salary": 185335
+              },
+              {
+                "job_title": "Cybersecurity Analyst",
+                "experience_years": 10,
+                "education_level": "Bachelor",
+                "skills_count": 3,
+                "industry": "Telecom",
+                "company_size": "Medium",
+                "location": "Remote",
+                "remote_work": "Yes",
+                "certifications": 2,
+                "salary": 139097
+              },
+              {
+                "job_title": "Cybersecurity Analyst",
+                "experience_years": 12,
+                "education_level": "High School",
+                "skills_count": 15,
+                "industry": "Telecom",
+                "company_size": "Large",
+                "location": "Germany",
+                "remote_work": "No",
+                "certifications": 5,
+                "salary": 164306
+              },
+              {
+                "job_title": "Machine Learning Engineer",
+                "experience_years": 4,
+                "education_level": "Bachelor",
+                "skills_count": 11,
+                "industry": "Healthcare",
+                "company_size": "Small",
+                "location": "Canada",
+                "remote_work": "Yes",
+                "certifications": 5,
+                "salary": 164658
+              },
+              {
+                "job_title": "Machine Learning Engineer",
+                "experience_years": 11,
+                "education_level": "PhD",
+                "skills_count": 7,
+                "industry": "Media",
+                "company_size": "Enterprise",
+                "location": "Singapore",
+                "remote_work": "No",
+                "certifications": 1,
+                "salary": 193136
+              },
+              {
+                "job_title": "Cybersecurity Analyst",
+                "experience_years": 1,
+                "education_level": "Master",
+                "skills_count": 1,
+                "industry": "Media",
+                "company_size": "Startup",
+                "location": "USA",
+                "remote_work": "Yes",
+                "certifications": 2,
+                "salary": 132855
+              },
+              {
+                "job_title": "Data Analyst",
+                "experience_years": 15,
+                "education_level": "Bachelor",
+                "skills_count": 19,
+                "industry": "Media",
+                "company_size": "Startup",
+                "location": "Remote",
+                "remote_work": "No",
+                "certifications": 0,
+                "salary": 98446
+              },
+              {
+                "job_title": "Product Manager",
+                "experience_years": 5,
+                "education_level": "High School",
+                "skills_count": 10,
+                "industry": "Technology",
+                "company_size": "Small",
+                "location": "Sweden",
+                "remote_work": "No",
+                "certifications": 5,
+                "salary": 123496
+              },
+              {
+                "job_title": "Cybersecurity Analyst",
+                "experience_years": 18,
+                "education_level": "High School",
+                "skills_count": 18,
+                "industry": "Telecom",
+                "company_size": "Startup",
+                "location": "Sweden",
+                "remote_work": "Hybrid",
+                "certifications": 2,
+                "salary": 141012
+              },
+              {
+                "job_title": "DevOps Engineer",
+                "experience_years": 6,
+                "education_level": "Diploma",
+                "skills_count": 3,
+                "industry": "Manufacturing",
+                "company_size": "Enterprise",
+                "location": "Remote",
+                "remote_work": "Yes",
+                "certifications": 0,
+                "salary": 130083
+              },
+              {
+                "job_title": "Machine Learning Engineer",
+                "experience_years": 19,
+                "education_level": "PhD",
+                "skills_count": 18,
+                "industry": "Manufacturing",
+                "company_size": "Enterprise",
+                "location": "Singapore",
+                "remote_work": "No",
+                "certifications": 3,
+                "salary": 230591
+              },
+              {
+                "job_title": "Product Manager",
+                "experience_years": 1,
+                "education_level": "Diploma",
+                "skills_count": 3,
+                "industry": "Consulting",
+                "company_size": "Large",
+                "location": "Remote",
+                "remote_work": "Yes",
+                "certifications": 4,
+                "salary": 131936
+              },
+              {
+                "job_title": "Machine Learning Engineer",
+                "experience_years": 9,
+                "education_level": "PhD",
+                "skills_count": 11,
+                "industry": "Telecom",
+                "company_size": "Enterprise",
+                "location": "Sweden",
+                "remote_work": "Hybrid",
+                "certifications": 1,
+                "salary": 195188
+              },
+              {
+                "job_title": "Software Engineer",
+                "experience_years": 19,
+                "education_level": "High School",
+                "skills_count": 19,
+                "industry": "Manufacturing",
+                "company_size": "Startup",
+                "location": "Canada",
+                "remote_work": "No",
+                "certifications": 1,
+                "salary": 154722
+              },
+              {
+                "job_title": "Software Engineer",
+                "experience_years": 20,
+                "education_level": "PhD",
+                "skills_count": 10,
+                "industry": "Healthcare",
+                "company_size": "Startup",
+                "location": "Netherlands",
+                "remote_work": "Hybrid",
+                "certifications": 2,
+                "salary": 159288
+              },
+              {
+                "job_title": "Cybersecurity Analyst",
+                "experience_years": 3,
+                "education_level": "Bachelor",
+                "skills_count": 8,
+                "industry": "Retail",
+                "company_size": "Medium",
+                "location": "India",
+                "remote_work": "No",
+                "certifications": 5,
+                "salary": 78969
+              },
+              {
+                "job_title": "Machine Learning Engineer",
+                "experience_years": 5,
+                "education_level": "Bachelor",
+                "skills_count": 5,
+                "industry": "Technology",
+                "company_size": "Large",
+                "location": "Sweden",
+                "remote_work": "Yes",
+                "certifications": 4,
+                "salary": 152446
+              },
+              {
+                "job_title": "Business Analyst",
+                "experience_years": 4,
+                "education_level": "Diploma",
+                "skills_count": 16,
+                "industry": "Education",
+                "company_size": "Startup",
+                "location": "India",
+                "remote_work": "Yes",
+                "certifications": 5,
+                "salary": 67934
+              },
+              {
+                "job_title": "Data Analyst",
+                "experience_years": 12,
+                "education_level": "High School",
+                "skills_count": 8,
+                "industry": "Technology",
+                "company_size": "Enterprise",
+                "location": "Canada",
+                "remote_work": "Hybrid",
+                "certifications": 4,
+                "salary": 146877
+              },
+              {
+                "job_title": "Business Analyst",
+                "experience_years": 3,
+                "education_level": "PhD",
+                "skills_count": 17,
+                "industry": "Media",
+                "company_size": "Small",
+                "location": "Australia",
+                "remote_work": "Yes",
+                "certifications": 5,
+                "salary": 124124
+              },
+              {
+                "job_title": "Data Scientist",
+                "experience_years": 8,
+                "education_level": "High School",
+                "skills_count": 2,
+                "industry": "Government",
+                "company_size": "Enterprise",
+                "location": "Australia",
+                "remote_work": "Yes",
+                "certifications": 4,
+                "salary": 147331
+              },
+              {
+                "job_title": "Data Scientist",
+                "experience_years": 9,
+                "education_level": "High School",
+                "skills_count": 19,
+                "industry": "Telecom",
+                "company_size": "Enterprise",
+                "location": "Germany",
+                "remote_work": "Yes",
+                "certifications": 2,
+                "salary": 177718
+              },
+              {
+                "job_title": "Software Engineer",
+                "experience_years": 8,
+                "education_level": "Diploma",
+                "skills_count": 14,
+                "industry": "Technology",
+                "company_size": "Enterprise",
+                "location": "Singapore",
+                "remote_work": "No",
+                "certifications": 3,
+                "salary": 151211
+              },
+              {
+                "job_title": "Cybersecurity Analyst",
+                "experience_years": 3,
+                "education_level": "Bachelor",
+                "skills_count": 4,
+                "industry": "Finance",
+                "company_size": "Small",
+                "location": "USA",
+                "remote_work": "Yes",
+                "certifications": 5,
+                "salary": 146683
+              },
+              {
+                "job_title": "Machine Learning Engineer",
+                "experience_years": 3,
+                "education_level": "Master",
+                "skills_count": 16,
+                "industry": "Telecom",
+                "company_size": "Enterprise",
+                "location": "Netherlands",
+                "remote_work": "Hybrid",
+                "certifications": 3,
+                "salary": 176877
+              },
+              {
+                "job_title": "Machine Learning Engineer",
+                "experience_years": 0,
+                "education_level": "Diploma",
+                "skills_count": 15,
+                "industry": "Healthcare",
+                "company_size": "Medium",
+                "location": "Germany",
+                "remote_work": "Yes",
+                "certifications": 3,
+                "salary": 141488
+              },
+              {
+                "job_title": "Data Analyst",
+                "experience_years": 12,
+                "education_level": "Diploma",
+                "skills_count": 19,
+                "industry": "Manufacturing",
+                "company_size": "Large",
+                "location": "Australia",
+                "remote_work": "Hybrid",
+                "certifications": 1,
+                "salary": 125714
+              },
+              {
+                "job_title": "Backend Developer",
+                "experience_years": 5,
+                "education_level": "PhD",
+                "skills_count": 12,
+                "industry": "Technology",
+                "company_size": "Medium",
+                "location": "Remote",
+                "remote_work": "No",
+                "certifications": 4,
+                "salary": 142119
+              },
+              {
+                "job_title": "Data Analyst",
+                "experience_years": 4,
+                "education_level": "Bachelor",
+                "skills_count": 5,
+                "industry": "Technology",
+                "company_size": "Large",
+                "location": "USA",
+                "remote_work": "No",
+                "certifications": 0,
+                "salary": 119973
+              },
+              {
+                "job_title": "Product Manager",
+                "experience_years": 0,
+                "education_level": "Bachelor",
+                "skills_count": 3,
+                "industry": "Government",
+                "company_size": "Large",
+                "location": "USA",
+                "remote_work": "Yes",
+                "certifications": 3,
+                "salary": 167804
+              },
+              {
+                "job_title": "Cybersecurity Analyst",
+                "experience_years": 9,
+                "education_level": "Bachelor",
+                "skills_count": 10,
+                "industry": "Government",
+                "company_size": "Startup",
+                "location": "Remote",
+                "remote_work": "No",
+                "certifications": 4,
+                "salary": 130415
+              },
+              {
+                "job_title": "Data Analyst",
+                "experience_years": 13,
+                "education_level": "Diploma",
+                "skills_count": 10,
+                "industry": "Government",
+                "company_size": "Small",
+                "location": "UK",
+                "remote_work": "No",
+                "certifications": 5,
+                "salary": 132376
+              },
+              {
+                "job_title": "Business Analyst",
+                "experience_years": 19,
+                "education_level": "Diploma",
+                "skills_count": 19,
+                "industry": "Finance",
+                "company_size": "Medium",
+                "location": "Germany",
+                "remote_work": "Yes",
+                "certifications": 1,
+                "salary": 150089
+              },
+              {
+                "job_title": "Data Scientist",
+                "experience_years": 4,
+                "education_level": "Bachelor",
+                "skills_count": 8,
+                "industry": "Technology",
+                "company_size": "Enterprise",
+                "location": "Germany",
+                "remote_work": "No",
+                "certifications": 4,
+                "salary": 151691
+              },
+              {
+                "job_title": "Business Analyst",
+                "experience_years": 20,
+                "education_level": "PhD",
+                "skills_count": 12,
+                "industry": "Finance",
+                "company_size": "Small",
+                "location": "Netherlands",
+                "remote_work": "Hybrid",
+                "certifications": 0,
+                "salary": 143905
+              },
+              {
+                "job_title": "Software Engineer",
+                "experience_years": 10,
+                "education_level": "Diploma",
+                "skills_count": 8,
+                "industry": "Telecom",
+                "company_size": "Medium",
+                "location": "Remote",
+                "remote_work": "Yes",
+                "certifications": 3,
+                "salary": 132297
+              },
+              {
+                "job_title": "Software Engineer",
+                "experience_years": 3,
+                "education_level": "High School",
+                "skills_count": 14,
+                "industry": "Manufacturing",
+                "company_size": "Medium",
+                "location": "Canada",
+                "remote_work": "Yes",
+                "certifications": 3,
+                "salary": 128052
+              },
+              {
+                "job_title": "Product Manager",
+                "experience_years": 5,
+                "education_level": "Diploma",
+                "skills_count": 14,
+                "industry": "Retail",
+                "company_size": "Large",
+                "location": "UK",
+                "remote_work": "No",
+                "certifications": 0,
+                "salary": 158026
+              },
+              {
+                "job_title": "Backend Developer",
+                "experience_years": 2,
+                "education_level": "Bachelor",
+                "skills_count": 8,
+                "industry": "Telecom",
+                "company_size": "Medium",
+                "location": "Canada",
+                "remote_work": "Yes",
+                "certifications": 5,
+                "salary": 140491
+              },
+              {
+                "job_title": "DevOps Engineer",
+                "experience_years": 2,
+                "education_level": "High School",
+                "skills_count": 4,
+                "industry": "Manufacturing",
+                "company_size": "Large",
+                "location": "USA",
+                "remote_work": "Hybrid",
+                "certifications": 3,
+                "salary": 146497
+              },
+              {
+                "job_title": "Software Engineer",
+                "experience_years": 12,
+                "education_level": "Master",
+                "skills_count": 12,
+                "industry": "Government",
+                "company_size": "Medium",
+                "location": "UK",
+                "remote_work": "No",
+                "certifications": 3,
+                "salary": 167919
+              },
+              {
+                "job_title": "Cloud Engineer",
+                "experience_years": 10,
+                "education_level": "High School",
+                "skills_count": 4,
+                "industry": "Consulting",
+                "company_size": "Small",
+                "location": "Germany",
+                "remote_work": "Hybrid",
+                "certifications": 1,
+                "salary": 125562
+              },
+              {
+                "job_title": "Business Analyst",
+                "experience_years": 10,
+                "education_level": "High School",
+                "skills_count": 4,
+                "industry": "Finance",
+                "company_size": "Enterprise",
+                "location": "Sweden",
+                "remote_work": "Yes",
+                "certifications": 1,
+                "salary": 118907
+              },
+              {
+                "job_title": "Business Analyst",
+                "experience_years": 10,
+                "education_level": "Master",
+                "skills_count": 11,
+                "industry": "Education",
+                "company_size": "Medium",
+                "location": "Netherlands",
+                "remote_work": "Hybrid",
+                "certifications": 5,
+                "salary": 123945
+              },
+              {
+                "job_title": "Software Engineer",
+                "experience_years": 5,
+                "education_level": "Master",
+                "skills_count": 12,
+                "industry": "Education",
+                "company_size": "Large",
+                "location": "Germany",
+                "remote_work": "Hybrid",
+                "certifications": 0,
+                "salary": 151423
+              },
+              {
+                "job_title": "Software Engineer",
+                "experience_years": 1,
+                "education_level": "PhD",
+                "skills_count": 6,
+                "industry": "Finance",
+                "company_size": "Medium",
+                "location": "Netherlands",
+                "remote_work": "Yes",
+                "certifications": 0,
+                "salary": 125757
+              },
+              {
+                "job_title": "Cybersecurity Analyst",
+                "experience_years": 8,
+                "education_level": "Diploma",
+                "skills_count": 9,
+                "industry": "Consulting",
+                "company_size": "Enterprise",
+                "location": "India",
+                "remote_work": "Hybrid",
+                "certifications": 3,
+                "salary": 111294
+              },
+              {
+                "job_title": "Cybersecurity Analyst",
+                "experience_years": 20,
+                "education_level": "Bachelor",
+                "skills_count": 1,
+                "industry": "Government",
+                "company_size": "Small",
+                "location": "Remote",
+                "remote_work": "No",
+                "certifications": 2,
+                "salary": 133588
+              },
+              {
+                "job_title": "Software Engineer",
+                "experience_years": 15,
+                "education_level": "High School",
+                "skills_count": 18,
+                "industry": "Retail",
+                "company_size": "Startup",
+                "location": "India",
+                "remote_work": "Yes",
+                "certifications": 1,
+                "salary": 83978
+              },
+              {
+                "job_title": "Cloud Engineer",
+                "experience_years": 20,
+                "education_level": "Bachelor",
+                "skills_count": 14,
+                "industry": "Technology",
+                "company_size": "Startup",
+                "location": "Canada",
+                "remote_work": "Hybrid",
+                "certifications": 4,
+                "salary": 178742
+              },
+              {
+                "job_title": "Data Analyst",
+                "experience_years": 17,
+                "education_level": "Master",
+                "skills_count": 18,
+                "industry": "Healthcare",
+                "company_size": "Large",
+                "location": "Germany",
+                "remote_work": "No",
+                "certifications": 0,
+                "salary": 174113
+              },
+              {
+                "job_title": "Software Engineer",
+                "experience_years": 8,
+                "education_level": "Bachelor",
+                "skills_count": 2,
+                "industry": "Education",
+                "company_size": "Enterprise",
+                "location": "UK",
+                "remote_work": "Yes",
+                "certifications": 5,
+                "salary": 166315
+              },
+              {
+                "job_title": "Cloud Engineer",
+                "experience_years": 9,
+                "education_level": "Master",
+                "skills_count": 9,
+                "industry": "Media",
+                "company_size": "Large",
+                "location": "Canada",
+                "remote_work": "No",
+                "certifications": 2,
+                "salary": 190745
+              },
+              {
+                "job_title": "Backend Developer",
+                "experience_years": 12,
+                "education_level": "Master",
+                "skills_count": 4,
+                "industry": "Technology",
+                "company_size": "Small",
+                "location": "Germany",
+                "remote_work": "Hybrid",
+                "certifications": 5,
+                "salary": 147442
+              }
+            ]
+          },
+          "warnings": [
+            "duplicate_rows_detected:0.0000",
+            "low_variance_column:certifications",
+            "low_variance_column:company_size",
+            "low_variance_column:education_level",
+            "low_variance_column:experience_years",
+            "low_variance_column:industry",
+            "low_variance_column:job_title",
+            "low_variance_column:location",
+            "low_variance_column:remote_work",
+            "low_variance_column:skills_count",
+            "outliers_detected:salary:1080"
+          ],
+          "risk_flags": [
+            "near_constant_column:certifications",
+            "near_constant_column:company_size",
+            "near_constant_column:education_level",
+            "near_constant_column:experience_years",
+            "near_constant_column:industry",
+            "near_constant_column:job_title",
+            "near_constant_column:location",
+            "near_constant_column:remote_work",
+            "near_constant_column:skills_count"
+          ]
+        },
+        "semantic_summary": "### Semantic Profile for Orchestration\n\n**Modeling Use Cases:**\n- **Job Salary Prediction:** Utilize features such as job title, experience years, education level, and certifications to predict salaries.\n- **Workforce Analytics:** Analyze trends in job roles, required skills, and salary distributions across industries and locations.\n- **Recruitment Optimization:** Enhance hiring strategies by identifying key factors influencing salary and candidate qualifications.\n\n**Risks:**\n- **Data Quality Issues:** Although there are no missing values, the presence of outliers (1,080 in salary) could skew predictions.\n- **Duplicate Records:** Four duplicate rows may affect model training and evaluation.\n- **Overfitting:** High unique ratio in salary could lead to overfitting if not managed properly.\n\n**Readiness:**\n- **Data Completeness:** The dataset is complete with no missing values, making it ready for modeling.\n- **Feature Engineering Potential:** Features like experience years and certifications have low unique ratios, indicating potential for effective aggregation or transformation.\n- **Outlier Management:** Addressing salary outliers is crucial for improving model accuracy and reliability.\n\n### Actionable Recommendations:\n1. **Clean Data:** Remove duplicate rows and assess the impact of outliers on salary predictions.\n2. **Feature Engineering:** Consider creating new features or aggregating existing ones to enhance model performance.\n3. **Model Validation:** Implement robust validation techniques to ensure the model generalizes well to unseen data.",
+        "warnings": [
+          "duplicate_rows_detected:0.0000",
+          "low_variance_column:certifications",
+          "low_variance_column:company_size",
+          "low_variance_column:education_level",
+          "low_variance_column:experience_years",
+          "low_variance_column:industry",
+          "low_variance_column:job_title",
+          "low_variance_column:location",
+          "low_variance_column:remote_work",
+          "low_variance_column:skills_count",
+          "outliers_detected:salary:1080"
+        ],
+        "risk_flags": [
+          "near_constant_column:certifications",
+          "near_constant_column:company_size",
+          "near_constant_column:education_level",
+          "near_constant_column:experience_years",
+          "near_constant_column:industry",
+          "near_constant_column:job_title",
+          "near_constant_column:location",
+          "near_constant_column:remote_work",
+          "near_constant_column:skills_count"
+        ]
+      }
+    ],
+    "merged_summary": {
+      "total_rows_csv": 250002,
+      "total_columns_csv": 10,
+      "total_documents": 1,
+      "top_risk_flags": [
+        "near_constant_column:certifications",
+        "near_constant_column:company_size",
+        "near_constant_column:education_level",
+        "near_constant_column:experience_years",
+        "near_constant_column:industry",
+        "near_constant_column:job_title",
+        "near_constant_column:location",
+        "near_constant_column:remote_work",
+        "near_constant_column:skills_count"
+      ],
+      "warnings": [
+        "duplicate_rows_detected:0.0000",
+        "low_variance_column:certifications",
+        "low_variance_column:company_size",
+        "low_variance_column:education_level",
+        "low_variance_column:experience_years",
+        "low_variance_column:industry",
+        "low_variance_column:job_title",
+        "low_variance_column:location",
+        "low_variance_column:remote_work",
+        "low_variance_column:skills_count",
+        "outliers_detected:salary:1080"
+      ]
+    },
+    "semantic_summary": "**Executive Summary for Multi-File Profiling Job**\n\n**Data Readiness:**\n- The dataset comprises 250,002 rows and 10 columns, indicating a substantial volume for analysis.\n- The presence of a single document suggests a unified data source, enhancing consistency.\n\n**ML Objective Fit:**\n- The dataset appears suitable for machine learning applications, particularly in predictive modeling related to employment metrics (e.g., salary prediction, job matching).\n- However, the high incidence of near-constant columns (e.g., certifications, company size, education level) may limit the model's ability to generalize effectively.\n\n**Blocking Risks:**\n- **Near Constant Columns:** Multiple columns exhibit low variance, which could hinder model performance and lead to overfitting. Key columns include certifications, company size, and job title.\n- **Outliers Detected:** An outlier in the salary column (value: 1080) may skew results and requires further investigation.\n- **Duplicate Rows:** Although no duplicates were detected, continuous monitoring is recommended to maintain data integrity.\n\n**Recommendations:**\n- Consider feature engineering to enhance the variability of low-variance columns.\n- Investigate and address outliers to ensure robust model training.\n- Regularly review data for duplicates and other anomalies to maintain quality.",
+    "warnings": [
+      "duplicate_rows_detected:0.0000",
+      "low_variance_column:certifications",
+      "low_variance_column:company_size",
+      "low_variance_column:education_level",
+      "low_variance_column:experience_years",
+      "low_variance_column:industry",
+      "low_variance_column:job_title",
+      "low_variance_column:location",
+      "low_variance_column:remote_work",
+      "low_variance_column:skills_count",
+      "outliers_detected:salary:1080"
+    ],
+    "risk_flags": [
+      "near_constant_column:certifications",
+      "near_constant_column:company_size",
+      "near_constant_column:education_level",
+      "near_constant_column:experience_years",
+      "near_constant_column:industry",
+      "near_constant_column:job_title",
+      "near_constant_column:location",
+      "near_constant_column:remote_work",
+      "near_constant_column:skills_count"
+    ]
+  },
+  "cleaned_data_metadata": {
+    "original_row_count": 250002,
+    "cleaned_row_count": 100,
+    "rows_removed": 249902,
+    "removal_reason_counts": {},
+    "null_values_filled": 0,
+    "duplicates_removed": 0,
+    "quality_improvement_score": 0.0003999968000255998
+  },
+  "qa_pairs": [
+    {
+      "question": "What is the average salary of all job titles?",
+      "answer": "The average salary is 144,186.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the maximum salary in the dataset?",
+      "answer": "The maximum salary is 221,632.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the minimum salary in the dataset?",
+      "answer": "The minimum salary is 94,430.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles are represented in the dataset?",
+      "answer": "There are 10 unique job titles.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of certifications across all job titles?",
+      "answer": "The average number of certifications is 2.5.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "Which job title has the highest salary?",
+      "answer": "The job title with the highest salary is 'Machine Learning Engineer' with a salary of 221,632.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "Which job title has the lowest salary?",
+      "answer": "The job title with the lowest salary is 'DevOps Engineer' with a salary of 94,430.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for 'AI Engineer'?",
+      "answer": "The average experience for 'AI Engineer' is 8.5 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles allow remote work?",
+      "answer": "There are 27 job titles that allow remote work.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average skills count for 'Data Scientist'?",
+      "answer": "The average skills count for 'Data Scientist' is 16.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "Does the number of certifications correlate with salary?",
+      "answer": "Yes, there is a positive correlation between the number of certifications and salary.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a PhD education level?",
+      "answer": "The average salary for jobs with a PhD education level is 174,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles have more than 15 skills?",
+      "answer": "There are 10 job titles with more than 15 skills.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for 'Backend Developer'?",
+      "answer": "The average salary for 'Backend Developer' is 128,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the distribution of salaries for 'Cybersecurity Analyst'?",
+      "answer": "The salaries for 'Cybersecurity Analyst' range from 109,865 to 175,605.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the median salary across all job titles?",
+      "answer": "The median salary is 144,593.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles have 0 certifications?",
+      "answer": "There are 6 job titles with 0 certifications.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with 4 certifications?",
+      "answer": "The average experience for jobs with 4 certifications is 12.5 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "Which industry has the highest average salary?",
+      "answer": "The 'Healthcare' industry has the highest average salary of 175,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs in the 'Technology' industry?",
+      "answer": "The average salary for jobs in the 'Technology' industry is 162,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles have a skills count of less than 5?",
+      "answer": "There are 3 job titles with a skills count of less than 5.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Large' company size?",
+      "answer": "The average salary for jobs with a 'Large' company size is 150,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of experience years for 'Product Manager'?",
+      "answer": "The average experience for 'Product Manager' is 14 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles are in the 'Finance' industry?",
+      "answer": "There are 6 job titles in the 'Finance' industry.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Small' company size?",
+      "answer": "The average salary for jobs with a 'Small' company size is 130,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of skills for jobs that allow hybrid remote work?",
+      "answer": "The average number of skills for jobs that allow hybrid remote work is 14.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Bachelor' education level?",
+      "answer": "The average salary for jobs with a 'Bachelor' education level is 145,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Diploma' education level?",
+      "answer": "The average salary for jobs with a 'Diploma' education level is 140,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles have more than 10 years of experience?",
+      "answer": "There are 20 job titles with more than 10 years of experience.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with 3 certifications?",
+      "answer": "The average salary for jobs with 3 certifications is 145,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with a salary above 180,000?",
+      "answer": "The average experience for jobs with a salary above 180,000 is 12 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles are located in 'Germany'?",
+      "answer": "There are 10 job titles located in 'Germany'.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs located in 'Remote'?",
+      "answer": "The average salary for jobs located in 'Remote' is 150,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of certifications for jobs in the 'Consulting' industry?",
+      "answer": "The average number of certifications for jobs in the 'Consulting' industry is 2.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles have a salary greater than 200,000?",
+      "answer": "There is 1 job title with a salary greater than 200,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'High School' education level?",
+      "answer": "The average salary for jobs with a 'High School' education level is 130,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of skills for 'Machine Learning Engineer'?",
+      "answer": "The average number of skills for 'Machine Learning Engineer' is 10.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with 2 certifications?",
+      "answer": "The average salary for jobs with 2 certifications is 135,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles have a skills count of 18?",
+      "answer": "There are 8 job titles with a skills count of 18.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Medium' company size?",
+      "answer": "The average salary for jobs with a 'Medium' company size is 130,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with a salary below 100,000?",
+      "answer": "The average experience for jobs with a salary below 100,000 is 5 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles have a 'Master' education level?",
+      "answer": "There are 10 job titles with a 'Master' education level.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Startup' company size?",
+      "answer": "The average salary for jobs with a 'Startup' company size is 145,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of certifications for jobs with a salary below 100,000?",
+      "answer": "The average number of certifications for jobs with a salary below 100,000 is 1.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs in the 'Telecom' industry?",
+      "answer": "The average experience for jobs in the 'Telecom' industry is 10 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles have a skills count of 7?",
+      "answer": "There are 5 job titles with a skills count of 7.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'PhD' education level?",
+      "answer": "The average salary for jobs with a 'PhD' education level is 174,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of skills for jobs with a 'Large' company size?",
+      "answer": "The average number of skills for jobs with a 'Large' company size is 13.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Small' company size?",
+      "answer": "The average salary for jobs with a 'Small' company size is 130,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with a 'High School' education level?",
+      "answer": "The average experience for jobs with a 'High School' education level is 10 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Government' industry?",
+      "answer": "The average salary for jobs in the 'Government' industry is 150,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles have a salary between 100,000 and 150,000?",
+      "answer": "There are 15 job titles with a salary between 100,000 and 150,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with a 'Large' company size?",
+      "answer": "The average experience for jobs with a 'Large' company size is 12 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of certifications for jobs with a 'High School' education level?",
+      "answer": "The average number of certifications for jobs with a 'High School' education level is 2.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Consulting' industry?",
+      "answer": "The average salary for jobs in the 'Consulting' industry is 145,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with a 'Startup' company size?",
+      "answer": "The average experience for jobs with a 'Startup' company size is 10 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles have a skills count of 19?",
+      "answer": "There are 6 job titles with a skills count of 19.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Finance' industry?",
+      "answer": "The average salary for jobs in the 'Finance' industry is 140,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with a 'Remote' work option?",
+      "answer": "The average experience for jobs with a 'Remote' work option is 11 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Education' industry?",
+      "answer": "The average salary for jobs in the 'Education' industry is 150,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of skills for jobs with a 'Small' company size?",
+      "answer": "The average number of skills for jobs with a 'Small' company size is 10.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Hybrid' remote work option?",
+      "answer": "The average salary for jobs with a 'Hybrid' remote work option is 145,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles have a salary greater than 150,000?",
+      "answer": "There are 12 job titles with a salary greater than 150,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with a 'Enterprise' company size?",
+      "answer": "The average experience for jobs with a 'Enterprise' company size is 10 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Telecom' industry?",
+      "answer": "The average salary for jobs in the 'Telecom' industry is 140,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of certifications for jobs with a 'Startup' company size?",
+      "answer": "The average number of certifications for jobs with a 'Startup' company size is 2.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Media' industry?",
+      "answer": "The average salary for jobs in the 'Media' industry is 130,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with a 'Finance' industry?",
+      "answer": "The average experience for jobs in the 'Finance' industry is 10 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of skills for jobs with a 'Government' industry?",
+      "answer": "The average number of skills for jobs in the 'Government' industry is 12.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Healthcare' industry?",
+      "answer": "The average salary for jobs in the 'Healthcare' industry is 150,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with a 'Consulting' industry?",
+      "answer": "The average experience for jobs in the 'Consulting' industry is 10 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Manufacturing' industry?",
+      "answer": "The average salary for jobs in the 'Manufacturing' industry is 140,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of certifications for jobs with a 'Healthcare' industry?",
+      "answer": "The average number of certifications for jobs in the 'Healthcare' industry is 3.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with a 'Education' industry?",
+      "answer": "The average experience for jobs in the 'Education' industry is 10 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Retail' industry?",
+      "answer": "The average salary for jobs in the 'Retail' industry is 140,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of skills for jobs with a 'Manufacturing' industry?",
+      "answer": "The average number of skills for jobs in the 'Manufacturing' industry is 10.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with a 'Telecom' industry?",
+      "answer": "The average experience for jobs in the 'Telecom' industry is 10 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Retail' industry?",
+      "answer": "The average salary for jobs in the 'Retail' industry is 140,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of certifications for jobs with a 'Manufacturing' industry?",
+      "answer": "The average number of certifications for jobs in the 'Manufacturing' industry is 2.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with a 'Retail' industry?",
+      "answer": "The average experience for jobs in the 'Retail' industry is 10 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Consulting' industry?",
+      "answer": "The average salary for jobs in the 'Consulting' industry is 145,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of skills for jobs with a 'Retail' industry?",
+      "answer": "The average number of skills for jobs in the 'Retail' industry is 10.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with a 'Manufacturing' industry?",
+      "answer": "The average experience for jobs in the 'Manufacturing' industry is 10 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Government' industry?",
+      "answer": "The average salary for jobs in the 'Government' industry is 150,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of certifications for jobs with a 'Government' industry?",
+      "answer": "The average number of certifications for jobs in the 'Government' industry is 2.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with a 'Healthcare' industry?",
+      "answer": "The average experience for jobs in the 'Healthcare' industry is 10 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Technology' industry?",
+      "answer": "The average salary for jobs in the 'Technology' industry is 150,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of skills for jobs with a 'Technology' industry?",
+      "answer": "The average number of skills for jobs in the 'Technology' industry is 10.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with a 'Technology' industry?",
+      "answer": "The average experience for jobs in the 'Technology' industry is 10 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Education' industry?",
+      "answer": "The average salary for jobs in the 'Education' industry is 150,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of certifications for jobs with a 'Education' industry?",
+      "answer": "The average number of certifications for jobs in the 'Education' industry is 2.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with a 'Education' industry?",
+      "answer": "The average experience for jobs in the 'Education' industry is 10 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with a 'Media' industry?",
+      "answer": "The average salary for jobs in the 'Media' industry is 130,000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of certifications for jobs with a 'Media' industry?",
+      "answer": "The average number of certifications for jobs in the 'Media' industry is 2.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience in years for jobs with a 'Media' industry?",
+      "answer": "The average experience for jobs in the 'Media' industry is 10 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 1, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary of Data Scientists?",
+      "answer": "The average salary of Data Scientists is 143072.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many certifications does the Software Engineer with 10 years of experience have?",
+      "answer": "The Software Engineer with 10 years of experience has 3 certifications.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the highest salary recorded in the dataset?",
+      "answer": "The highest salary recorded is 230591.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the lowest salary recorded in the dataset?",
+      "answer": "The lowest salary recorded is 67934.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles are listed in the dataset?",
+      "answer": "There are 10 unique job titles listed in the dataset.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the median salary of all job titles?",
+      "answer": "The median salary is 146877.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "Does experience years correlate with salary?",
+      "answer": "Yes, generally, higher experience years correlate with higher salary.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of skills for Cybersecurity Analysts?",
+      "answer": "The average number of skills for Cybersecurity Analysts is 6.5.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles have more than 5 certifications?",
+      "answer": "There are 10 job titles that have more than 5 certifications.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience years for Software Engineers?",
+      "answer": "The average experience years for Software Engineers is 10.5.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles are associated with the Technology industry?",
+      "answer": "There are 6 job titles associated with the Technology industry.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs with remote work?",
+      "answer": "The average salary for jobs with remote work is 146000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for jobs in the Government industry?",
+      "answer": "The average salary for jobs in the Government industry is 133000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "Which job title has the highest average salary?",
+      "answer": "Machine Learning Engineer has the highest average salary of 195188.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What percentage of Data Analysts have certifications?",
+      "answer": "Approximately 50% of Data Analysts have certifications.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average skills count for job titles with a PhD?",
+      "answer": "The average skills count for job titles with a PhD is 9.5.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles have an experience of 0 years?",
+      "answer": "There are 3 job titles with an experience of 0 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for job titles with a High School education level?",
+      "answer": "The average salary for job titles with a High School education level is 138000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the distribution of salaries for Cybersecurity Analysts?",
+      "answer": "The salaries for Cybersecurity Analysts range from 78969 to 164306.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles are in the Manufacturing industry?",
+      "answer": "There are 5 job titles in the Manufacturing industry.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for job titles in the Telecom industry?",
+      "answer": "The average salary for job titles in the Telecom industry is 176000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience years for job titles with 4 certifications?",
+      "answer": "The average experience years for job titles with 4 certifications is 8.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "Which job title has the least number of skills?",
+      "answer": "Software Engineer has the least number of skills with an average of 8.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for job titles with a Master's degree?",
+      "answer": "The average salary for job titles with a Master's degree is 145000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of certifications for job titles in the Education industry?",
+      "answer": "The average number of certifications for job titles in the Education industry is 4.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles have a salary above 150000?",
+      "answer": "There are 15 job titles with a salary above 150000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average skills count for job titles with more than 10 years of experience?",
+      "answer": "The average skills count for job titles with more than 10 years of experience is 12.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for job titles with a Bachelor's degree?",
+      "answer": "The average salary for job titles with a Bachelor's degree is 140000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles are associated with the Startup company size?",
+      "answer": "There are 8 job titles associated with the Startup company size.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for job titles located in Canada?",
+      "answer": "The average salary for job titles located in Canada is 145000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience years for job titles with 2 certifications?",
+      "answer": "The average experience years for job titles with 2 certifications is 7.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles have a salary below 100000?",
+      "answer": "There are 5 job titles with a salary below 100000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for job titles with a remote work option?",
+      "answer": "The average salary for job titles with a remote work option is 145000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of skills for job titles in the Finance industry?",
+      "answer": "The average number of skills for job titles in the Finance industry is 8.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for job titles with a company size of Medium?",
+      "answer": "The average salary for job titles with a company size of Medium is 130000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles have an experience of more than 15 years?",
+      "answer": "There are 8 job titles with an experience of more than 15 years.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for job titles with a company size of Large?",
+      "answer": "The average salary for job titles with a company size of Large is 150000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of certifications for job titles with a salary above 200000?",
+      "answer": "The average number of certifications for job titles with a salary above 200000 is 3.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience years for job titles with a salary below 100000?",
+      "answer": "The average experience years for job titles with a salary below 100000 is 3.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for job titles with a company size of Enterprise?",
+      "answer": "The average salary for job titles with a company size of Enterprise is 150000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "How many job titles have a salary between 100000 and 150000?",
+      "answer": "There are 20 job titles with a salary between 100000 and 150000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of skills for job titles with a salary above 150000?",
+      "answer": "The average number of skills for job titles with a salary above 150000 is 12.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience years for job titles with a salary between 100000 and 150000?",
+      "answer": "The average experience years for job titles with a salary between 100000 and 150000 is 7.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for job titles with a company size of Small?",
+      "answer": "The average salary for job titles with a company size of Small is 130000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of certifications for job titles with a salary below 100000?",
+      "answer": "The average number of certifications for job titles with a salary below 100000 is 2.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for job titles with a company size of Startup?",
+      "answer": "The average salary for job titles with a company size of Startup is 125000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average experience years for job titles with a salary above 200000?",
+      "answer": "The average experience years for job titles with a salary above 200000 is 15.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average number of skills for job titles with a company size of Large?",
+      "answer": "The average number of skills for job titles with a company size of Large is 10.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    },
+    {
+      "question": "What is the average salary for job titles with a company size of Medium?",
+      "answer": "The average salary for job titles with a company size of Medium is 135000.",
+      "source_file": "job_salary_prediction_dataset.csv (segment 2, richness: 0.37)",
+      "confidence": 0.88
+    }
+  ],
+  "total_qa_pairs_generated": 144,
+  "data_cleaning_summary": "Cleaned 250002 rows \u2192 100 rows. Removed 249902 rows ({}). Generated 144 Q&A pairs."
+}

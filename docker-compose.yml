@@ -1,5 +1,9 @@
 services:
   profiling-agent:
+    environment:
+      MISTRAL_API_KEY: ${MISTRAL_API_KEY:-}
+      MISTRAL_ENDPOINT: ${MISTRAL_ENDPOINT:-https://api.mistral.ai/v1/chat/completions}
+      MISTRAL_MODEL: ${MISTRAL_MODEL:-mistral-small}
     build: .
     ports:
       - "8000:8000"
@@ -7,3 +11,14 @@ services:
       - .env
     volumes:
       - ./artifacts:/app/artifacts
+      - ./app:/app/app
+    dns:
+      - 8.8.8.8
+      - 8.8.4.4
+    dns_search: []
+    deploy:
+      resources:
+        limits:
+          memory: 6g
+        reservations:
+          memory: 256m

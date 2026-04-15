@@ -1,13 +1,16 @@
 from pathlib import Path
 from typing import Literal
 
-SupportedType = Literal["csv", "pdf", "txt", "unsupported"]
+SupportedType = Literal["csv", "pdf", "txt", "excel", "unsupported"]
 
 
 SUPPORTED_EXTENSIONS = {
-    ".csv": "csv",
-    ".pdf": "pdf",
-    ".txt": "txt",
+    ".csv":  "csv",
+    ".pdf":  "pdf",
+    ".txt":  "txt",
+    ".xlsx": "excel",
+    ".xls":  "excel",
+    ".xlsm": "excel",
 }
 
 

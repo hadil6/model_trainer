@@ -1,0 +1,23 @@
+{
+  "job_id": "2f8afaa5-4c54-4263-8afb-acfbc5b8de2b",
+  "started_at": "2026-04-11T12:00:09.675192Z",
+  "finished_at": "2026-04-11T12:00:11.741597Z",
+  "status": "success",
+  "total_duration_ms": 2066.41,
+  "file_executions": [
+    {
+      "filename": "rapport_deep_agent_claude_final.pdf",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 2061.21,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "gemini",
+      "retries": 0,
+      "error": null
+    }
+  }
+}

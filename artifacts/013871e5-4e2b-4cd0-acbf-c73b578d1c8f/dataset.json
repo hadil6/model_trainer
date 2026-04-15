@@ -1,0 +1,626 @@
+[
+  {
+    "instruction": "Qu’est-ce qu’un Deep Agent selon ce rapport technique ?",
+    "input": "",
+    "output": "Un Deep Agent est un système d’IA conçu pour accomplir des tâches complexes et multi-étapes de manière autonome, en intégrant planification, exécution, mémorisation et auto-correction en boucle continue.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi le Deep Agent n’est-il pas considéré comme une bibliothèque ou un framework spécifique ?",
+    "input": "",
+    "output": "Le Deep Agent est un concept architectural général, pas une implémentation technique concrète, ce qui le rend applicable à divers systèmes d’IA sans être limité à un outil particulier.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quels sont les quatre piliers fondamentaux mentionnés pour un Deep Agent ?",
+    "input": "",
+    "output": "Les piliers sont la planification, l’exécution, la mémorisation et l’auto-correction, formant une boucle continue pour assurer l’autonomie dans les tâches complexes.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle section du rapport détaille le fonctionnement technique de Claude en lien avec les Deep Agents ?",
+    "input": "",
+    "output": "La section **3. Comment Claude fonctionne techniquement** aborde ses mécanismes internes, comme la fenêtre de contexte, la boucle agentique et la mémoire externe.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle différence majeure existe-t-il entre une architecture classique et une architecture purement agentique comme Claude ?",
+    "input": "",
+    "output": "L’architecture classique repose sur des tâches linéaires et préprogrammées, tandis qu’une architecture purement agentique comme Claude intègre une autonomie dynamique avec boucles de feedback et auto-amélioration.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi la self-reflection est-elle un mécanisme clé dans le fonctionnement de Claude ?",
+    "input": "",
+    "output": "La self-reflection permet à Claude d’analyser ses propres actions, d’identifier ses erreurs et d’ajuster ses stratégies en temps réel pour optimiser ses performances autonomes.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle source officielle est citée pour étayer les informations sur les Deep Agents et Claude ?",
+    "input": "",
+    "output": "Les données proviennent directement d’**Anthropic Research & Engineering**, avec des références accessibles via les liens *anthropic.com/research* et *anthropic.com/engineering*.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Qu’est-ce qu’un agent profond (deep agent) dans le contexte de l’IA selon Anthropic ?",
+    "input": "",
+    "output": "Un deep agent est un système d’IA autonome qui planifie, exécute et s’auto-corrige en boucle pour accomplir des tâches complexes et multi-étapes, en adaptant dynamiquement ses actions en temps réel.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la différence principale entre un workflow classique et un deep agent en termes de flexibilité ?",
+    "input": "",
+    "output": "Le workflow classique suit un ordre prédéfini et rigide, tandis qu’un deep agent ajuste ses étapes en cours d’exécution selon les découvertes, offrant une adaptabilité totale.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi un deep agent peut-il continuer à fonctionner même après une erreur, contrairement à un workflow ?",
+    "input": "",
+    "output": "Un deep agent réévalue et replanne automatiquement ses actions après une erreur, alors qu’un workflow classique s’arrête définitivement si une étape échoue.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Qui prend les décisions dans un deep agent : le développeur ou l’agent lui-même ?",
+    "input": "",
+    "output": "Dans un deep agent, les décisions sont prises dynamiquement par le LLM intégré, et non par le développeur comme dans un workflow classique.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment un deep agent utilise-t-il la mémoire pour améliorer ses performances ?",
+    "input": "",
+    "output": "Le deep agent mémorise les résultats intermédiaires et les découvertes pour ajuster ses prochaines actions, créant ainsi une boucle d’amélioration continue.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quels outils un deep agent peut-il contrôler dynamiquement selon le texte ?",
+    "input": "",
+    "output": "Un deep agent dirige lui-même l’utilisation des outils et des processus en temps réel, sans contrainte d’ordre prédéfini, pour optimiser l’exécution des tâches.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi la capacité d’adaptabilité est-elle cruciale pour un deep agent dans des tâches complexes ?",
+    "input": "",
+    "output": "L’adaptabilité permet au deep agent de réagir aux imprévus, de prioriser les actions et de corriger ses erreurs sans intervention humaine, améliorant ainsi son efficacité.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la principale limite d’un workflow classique par rapport à un deep agent ?",
+    "input": "",
+    "output": "Un workflow classique manque d’adaptabilité : il ne peut pas modifier son ordre d’exécution ou s’ajuster aux résultats intermédiaires, contrairement à un deep agent.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi la planification dynamique dans un Deep Agent n’est-elle pas considérée comme un module séparé ?",
+    "input": "",
+    "output": "Elle émerge directement du raisonnement du LLM avant toute action, intégrée comme sa première réflexion avant d’utiliser des outils, sans architecture distincte.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment Claude implémente-t-il la planification dynamique dans ses Deep Agents ?",
+    "input": "",
+    "output": "Anthropic utilise l’outil `write_todos` dans Claude Code pour que le LLM décompose et ajuste ses sous-étapes en temps réel, sans dépendre d’un système externe dédié.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quels sont les deux critères clés qui distinguent un Deep Agent d’un système traditionnel en termes de flexibilité ?",
+    "input": "",
+    "output": "Un Deep Agent adapte son ordre d’exécution en temps réel et prend ses décisions autonomes, contrairement aux systèmes figés où le développeur contrôle tout.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi la planification dynamique est-elle essentielle pour la résilience d’un Deep Agent ?",
+    "input": "",
+    "output": "Elle permet à l’agent de réévaluer et réorganiser ses actions face à des imprévus, évitant ainsi des blocages totaux et assurant une continuité opérationnelle.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle technologie ou outil spécifique est mentionné pour faciliter la décomposition des tâches dans Claude ?",
+    "input": "",
+    "output": "L’outil intégré `write_todos` dans Claude Code sert à générer et modifier dynamiquement les sous-étapes du plan avant toute exécution.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment les quatre piliers d’un Deep Agent se différencient-ils des modules traditionnels dans une architecture logicielle ?",
+    "input": "",
+    "output": "Ce ne sont pas des composants isolés mais des propriétés émergentes du LLM, fusionnées dans une architecture cohérente pour une autonomie globale.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Si un Deep Agent découvre une information inattendue, comment réagit-il selon le texte ?",
+    "input": "",
+    "output": "Il réévalue et ajuste immédiatement son plan en temps réel pour intégrer cette découverte, sans nécessiter d’intervention externe ou de redémarrage.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment Anthropic intègre-t-il la planification dans le fonctionnement de Claude ?",
+    "input": "",
+    "output": "La planification n'est pas un agent séparé mais la première réflexion du LLM avant qu'il n'utilise un outil comme *write_todos* dans Claude Code, selon les recherches d'Anthropic.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi les sous-agents spécialisés sont-ils créés dans Claude et comment fonctionnent-ils ?",
+    "input": "",
+    "output": "Ils sont créés pour les tâches complexes ou longues. Chaque sous-agent travaille dans un contexte isolé et renvoie un résumé court (1 000–2 000 tokens) à l'agent principal pour éviter la surcharge contextuelle.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la solution adoptée par Claude pour gérer la mémoire entre les sessions ?",
+    "input": "",
+    "output": "Claude n’a pas de mémoire native entre sessions, donc il utilise des fichiers externes comme *CHANGELOG.md* ou *notes.json* pour stocker ses découvertes et éviter de répéter des erreurs.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment Claude évite-t-il de polluer son contexte principal avec des logs inutiles ?",
+    "input": "",
+    "output": "En déléguant les tâches longues à des sous-agents isolés qui retournent uniquement des résumés concis, limitant ainsi la taille du contexte principal.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle étape critique Claude effectue-t-il avant de fournir un résultat final ?",
+    "input": "",
+    "output": "Il pratique une *self-reflection* : il analyse et corrige son propre travail avant de livrer le résultat final, selon le pilier 4.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi les échecs des approches sont-ils notés dans des fichiers externes ?",
+    "input": "",
+    "output": "Pour éviter de réessayer les mêmes méthodes inefficaces lors de sessions ultérieures, optimisant ainsi le temps et les ressources.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la taille maximale recommandée pour un résumé retourné par un sous-agent à Claude ?",
+    "input": "",
+    "output": "Le résumé doit comporter entre **1 000 et 2 000 tokens** pour rester concis et exploitable par l'orchestrateur principal.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Qu’est-ce que le **pilier 4** de l’architecture des *Deep Agents* chez Claude, et comment fonctionne-t-il concrètement ?",
+    "input": "",
+    "output": "Le pilier 4 est la **self-reflection et auto-correction** : avant de fournir une réponse, Claude évalue sa propre sortie pour vérifier la couverture de la tâche, la fiabilité des sources et la cohérence. Si un contrôle échoue, il **replanifie automatiquement** sa démarche sans intervention humaine, en itérant jusqu’à satisfaction.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quels sont les **deux types de réponses** que le LLM de Claude alterne-t-il dans sa boucle de traitement ?",
+    "input": "",
+    "output": "Le LLM alterne entre **réponses textuelles directes** (réponses utilisateur) et **appels d’outils** (exécution de tâches externes), en fonction des données de sa fenêtre de contexte et des besoins de la tâche en cours.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quels éléments composent la **fenêtre de contexte** de Claude à un instant T, et dans quel ordre sont-ils organisés ?",
+    "input": "",
+    "output": "La fenêtre de contexte contient, **dans cet ordre strict** : le *system prompt* (instructions/méthodologie), la liste des **outils disponibles**, puis **l’historique complet** des échanges (messages + résultats d’outils). Claude lit tout cela en bloc avant d’agir.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi la fenêtre de contexte est-elle qualifiée de « **unique mémoire active** » de Claude ? Expliquez son rôle critique.",
+    "input": "",
+    "output": "Elle est la **seule mémoire active** car Claude n’a **aucun autre stockage persistant** : toute information pertinente (contexte, outils, historique) doit y être incluse pour guider ses décisions. Sans elle, il ne pourrait pas maintenir la cohérence ou la continuité des tâches complexes.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Si Claude détecte une incohérence dans sa réponse finale, quelles actions **automatiques** peut-il entreprendre pour corriger le problème ?",
+    "input": "",
+    "output": "Il **replanifie sa démarche** en réanalysant sa fenêtre de contexte, ajuste ses étapes (réponses ou outils), et **réitère le processus** jusqu’à obtenir une sortie validée par ses propres critères internes, sans dépendre d’un humain pour la correction.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment la simplicité de l’architecture de Claude (boucle `while` + LLM) permet-elle d’assurer une **fiabilité élevée** dans les tâches longues ou complexes ?",
+    "input": "",
+    "output": "Sa simplicité repose sur une **itération contrôlée** : la boucle `while` force une vérification systématique à chaque étape via la fenêtre de contexte, tandis que le LLM génère des actions **adaptatives** en fonction des retours précédents, réduisant ainsi les erreurs cumulatives dans les workflows multi-étapes.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la différence technique entre le *system prompt* et l’historique des messages dans la fenêtre de contexte de Claude ?",
+    "input": "",
+    "output": "Le *system prompt* définit les **règles métaphoriques** (ex : « Sois critique, utilise ces outils ») et la méthodologie, tandis que l’historique des messages stocke les **données dynamiques** (échanges passés, résultats d’outils) qui alimentent les décisions contextuelles de Claude en temps réel.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la capacité maximale de tokens supportée par les modèles Claude Sonnet 4.6 et Opus 4.6 dans leur fenêtre de contexte ?",
+    "input": "",
+    "output": "Les modèles Claude Sonnet 4.6 et Opus 4.6 supportent jusqu'à **1 million de tokens** dans leur fenêtre de contexte, contre une limite standard de 200 000 tokens pour d'autres versions.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quels éléments composent le contenu de la fenêtre de contexte à un instant T pour Claude ?",
+    "input": "",
+    "output": "La fenêtre de contexte inclut le **SYSTEM PROMPT**, les **définitions des outils** (comme `profile_dataset()` ou `search_models()`), et l’**historique des messages** échangés entre l’utilisateur et l’assistant.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment fonctionne la boucle agentique dans Claude, et quels types de réponses peut-il générer ?",
+    "input": "",
+    "output": "Claude utilise une **boucle `while` en Python** qui, à chaque itération, analyse le contexte et génère soit une **réponse textuelle finale** (`end_turn`), soit un **appel d’outil** (`tool_use`) pour exécuter une fonction externe.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Que se passe-t-il si Claude choisit d’utiliser un outil dans sa boucle agentique ?",
+    "input": "",
+    "output": "Si Claude déclenche un **appel d’outil** (`tool_use`), le code Python exécute la fonction réelle (ex: `profile_dataset()`) et **ajoute le résultat à l’historique des messages** pour la prochaine itération.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi l’historique des messages est-il crucial dans la fenêtre de contexte de Claude ?",
+    "input": "",
+    "output": "L’**historique des messages** permet à Claude de **maintenir le contexte conversationnel** et d’adapter ses réponses en fonction des interactions précédentes, comme les commandes utilisateur ou les résultats d’outils.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la différence entre `end_turn` et `tool_use` dans la logique de Claude ?",
+    "input": "",
+    "output": "`end_turn` marque la **fin de la boucle agentique** avec une réponse textuelle définitive, tandis que `tool_use` déclenche une **exécution d’outil externe** pour obtenir des données supplémentaires avant de continuer.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment les outils comme `profile_dataset()` ou `search_models()` sont-ils intégrés dans le système de Claude ?",
+    "input": "",
+    "output": "Ces outils sont **définis dans le SYSTEM PROMPT** et apparaissent dans la fenêtre de contexte, permettant à Claude de les **appeler dynamiquement** via `tool_use` pour analyser ou traiter des données en temps réel.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi la limite de 1 million de tokens est-elle importante pour les modèles Sonnet/Opus 4.6 ?",
+    "input": "",
+    "output": "Cette limite élargie permet aux modèles de **traiter des contextes plus longs** (comme des historiques détaillés ou des datasets volumineux) sans perte d’information, améliorant ainsi la précision des réponses complexes ou des tâches multi-étapes.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment Claude gère-t-il la boucle agentique dans le code Python fourni ?",
+    "input": "",
+    "output": "Claude exécute une boucle infinie où il envoie des messages à l'API jusqu'à ce qu'il retourne `end_turn`. À chaque itération, il analyse les réponses et, si nécessaire, exécute des outils via `tool_use` avant de reboucler avec un historique enrichi.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quels éléments sont inclus dans le message initial envoyé à Claude lors de l'appel API ?",
+    "input": "",
+    "output": "Le message initial contient un objet JSON avec le rôle `user`, le contenu de la requête utilisateur (`user_message`), et éventuellement un historique complet des échanges (`messages`) pour maintenir le contexte.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi le code utilise-t-il `claude-sonnet-4-6` comme modèle par défaut ?",
+    "input": "",
+    "output": "Le modèle `claude-sonnet-4-6` est spécifiquement sélectionné pour ses capacités avancées en traitement de langage et en gestion de plans dynamiques, optimisées pour les agents conversationnels complexes comme celui décrit.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Que se passe-t-il si Claude détecte un besoin d’exécuter un outil pendant la boucle ?",
+    "input": "",
+    "output": "Si Claude identifie un `tool_use`, le code Python exécute les outils demandés via `execute_tools()`, ajoute les résultats au historique sous le rôle `assistant`, puis réitère la boucle avec le contexte mis à jour pour une prise de décision itérative.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi la planification n’est-elle pas un module séparé dans Claude ?",
+    "input": "",
+    "output": "La planification est intrinsèque au Transformer de Claude : il génère dynamiquement des plans en texte avant d’agir, combinant ainsi raisonnement et exécution dans une seule réponse API, sans architecture modulaire dédiée.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment le système prompt (`SYSTEM_PROMPT`) influence-t-il le comportement de Claude dans cette boucle ?",
+    "input": "",
+    "output": "`SYSTEM_PROMPT` définit les règles et contraintes méthodologiques pour Claude, guidant sa génération de plans et ses appels d’outils en fonction d’un cadre technique précis, assurant ainsi une cohérence opérationnelle dans les échanges.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment Claude organise-t-il son travail dans une seule réponse API pour planifier et agir ?",
+    "input": "",
+    "output": "Claude rédige d’abord son plan sous forme de texte (type `text`) avec des étapes détaillées, puis appelle immédiatement un outil (type `tool_use`) dans la même réponse API pour exécuter la première action.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quel est le rôle du *system prompt* dans la gestion des plans par Claude ?",
+    "input": "",
+    "output": "Le *system prompt* guide Claude pour qu’il systématiquement planifie ses actions avant d’agir, en structurant ses étapes avant toute exécution d’outil ou de tâche.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi Claude utilise-t-il des fichiers externes comme mémoire persistante ?",
+    "input": "",
+    "output": "Claude utilise des fichiers externes (ex: `CLAUDE.md`) pour mémoriser l’état des tâches longues (heures/sessions), permettant de reprendre exactement là où il s’était arrêté sans perte de contexte.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quels types de fichiers sont typiquement créés par Claude pour conserver ses notes ?",
+    "input": "",
+    "output": "Claude crée des fichiers comme `CLAUDE.md` (instructions persistantes) et `CHANGELOG.md` (suivi des progrès) pour documenter et restaurer son état de travail.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment Claude gère-t-il la reprise d’une tâche après une interruption ?",
+    "input": "",
+    "output": "Grâce aux fichiers externes (ex: `CLAUDE.md`), Claude lit ses notes persistantes pour relancer la tâche exactement au point d’interruption, sans recommençer depuis zéro.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la limite de taille de mémoire VRAM pour les modèles recherchés par Claude dans son plan ?",
+    "input": "",
+    "output": "Dans son plan, Claude cible systématiquement des modèles consommant **moins de 4 Go de VRAM** pour optimiser les ressources disponibles.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi est-il crucial que Claude écrive son plan avant d’utiliser un outil ?",
+    "input": "",
+    "output": "Écrire le plan réduit les erreurs, clarifie les étapes critiques (ex: profiler un dataset) et assure une exécution cohérente, surtout pour des tâches complexes ou multi-étapes.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quels types de données sont stockés dans le dossier `artifacts/{job_id}/` ?",
+    "input": "",
+    "output": "Ce dossier contient les fichiers produits par l'agent, comme des données nettoyées, des modèles fine-tunés ou des rapports d'évaluation, associés à chaque tâche (job_id).",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi la mémoire de session dans CHANGELOG.md est-elle cruciale pour un agent fiable ?",
+    "input": "",
+    "output": "Elle documente les étapes réussies, les échecs et les prochaines actions, permettant à l'agent de corriger ses erreurs et d'éviter de répéter des approches inefficaces.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la différence entre CLAUDE.md et CHANGELOG.md dans la mémoire externe de Claude ?",
+    "input": "",
+    "output": "CLAUDE.md stocke des **instructions permanentes** (objectifs, règles, contraintes), tandis que CHANGELOG.md enregistre l'**historique dynamique** (étapes, échecs, état actuel).",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment Claude évite-t-il de produire des résultats erronés grâce à la *self-reflection* ?",
+    "input": "",
+    "output": "Il s'auto-évalue via des vérifications (ex. : couverture des tâches, fiabilité des sources) et replanifie si une étape échoue, contrairement à un agent qui hallucine sans se corriger.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Citez un exemple concret où Claude utilise la *self-reflection* pour ajuster son plan.",
+    "input": "",
+    "output": "Si une catégorie D de la tâche est manquante (détectée via CHECK), Claude ajoute automatiquement une étape au plan pour la couvrir avant de continuer.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi la vérification des contraintes matérielles (ex. VRAM 4GB) est-elle intégrée à la *self-reflection* ?",
+    "input": "",
+    "output": "Pour garantir que les résultats respectent les limites techniques (ex. : éviter des modèles trop gourmands), évitant ainsi des erreurs dues à des ressources insuffisantes.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la principale différence entre un agent fiable et un agent qui hallucine, selon ce texte ?",
+    "input": "",
+    "output": "Un agent fiable utilise la *self-reflection* pour détecter et corriger ses erreurs (ex. : sources douteuses), tandis qu’un agent hallucinant continue sans se remettre en question.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la durée maximale des sessions autonomes de Claude Code en janvier 2026 selon les données officielles d'Anthropic ?",
+    "input": "",
+    "output": "La durée maximale des sessions autonomes de Claude Code atteint **45 minutes ou plus** en janvier 2026, basée sur des mesures réelles en production.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Combien de sessions ont été nécessaires pour construire un compilateur C capable de compiler Linux avec Claude Code ?",
+    "input": "",
+    "output": "Il a fallu environ **2 000 sessions** pour développer un compilateur C fonctionnel capable de compiler Linux, selon les données officielles d'Anthropic.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quel est l’impact de l’évolution entre octobre 2025 et janvier 2026 sur la durée des sessions de Claude Code au 99,9e percentile ?",
+    "input": "",
+    "output": "La durée des sessions au 99,9e percentile a **presque doublé**, passant de moins de 25 minutes en octobre 2025 à plus de 45 minutes en janvier 2026.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la source officielle des données sur l'autonomie de Claude Code mentionnées dans ce rapport ?",
+    "input": "",
+    "output": "Les données proviennent des **publications officielles de recherche d’Anthropic**, validées par des mesures réelles en environnement de production.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi les améliorations de durée des sessions de Claude Code sont-elles significatives entre octobre 2025 et janvier 2026 ?",
+    "input": "",
+    "output": "Les améliorations sont significatives car elles démontrent une **augmentation de l’efficacité et de la stabilité** du modèle, avec une hausse de 2x au 99,9e percentile, prouvant une meilleure gestion des sessions longues.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la principale application citée pour Claude Code dans ce segment, illustrant son autonomie technique ?",
+    "input": "",
+    "output": "La principale application citée est la **construction d’un compilateur C capable de compiler Linux**, nécessitant 2 000 sessions autonomes pour aboutir.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi les sessions d'utilisateurs expérimentés atteignent-elles un taux d'auto-approbation de 40% ou plus en 2026 ?",
+    "input": "",
+    "output": "Le taux élevé s’explique par l’amélioration continue de l’expérience utilisateur, qui favorise une autonomie accrue des agents, indépendamment des simples gains de puissance du modèle.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle évolution notable a été observée dans la durée des sessions entre octobre 2025 et janvier 2026 ?",
+    "input": "",
+    "output": "La durée des sessions au 99,9ᵉ percentile a presque doublé, passant de moins de 25 minutes à plus de 45 minutes, reflétant une meilleure rétention des utilisateurs.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment Claude démontre-t-il concrètement son potentiel en tant que Deep Agent dans un cas réel ?",
+    "input": "",
+    "output": "Anthropic a montré que Claude peut mener environ 2 000 sessions autonomes pour développer un compilateur C capable de compiler le noyau Linux, prouvant sa persistance et auto-correction.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelles caractéristiques clés définissent un Deep Agent en production selon ce rapport ?",
+    "input": "",
+    "output": "Un Deep Agent en production se distingue par des tâches longues (jours), une mémoire persistante entre sessions et une capacité d’auto-correction pour garantir la qualité finale.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi l’amélioration de l’expérience utilisateur est-elle plus déterminante que la puissance brute du modèle pour l’autonomie des agents ?",
+    "input": "",
+    "output": "Les données montrent que l’augmentation régulière de la durée des sessions (ex. : +45 min) est corrélée à l’ergonomie et à la confiance utilisateur, pas uniquement aux capacités techniques du modèle.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quels avantages concrets offre la mémoire persistante dans le projet du compilateur C mené par Claude ?",
+    "input": "",
+    "output": "Elle permet à Claude de maintenir le contexte sur des milliers de sessions, corrigeant ses erreurs en temps réel et assurant une cohérence globale dans la construction du compilateur.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la différence principale entre une architecture multi-agents classique et une architecture pure agentique en termes de structure ?",
+    "input": "",
+    "output": "L’architecture classique suit une séquence linéaire fixe (A → B → C), tandis que la pure agentique utilise une structure dynamique avec replanning continu.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quel est l’avantage principal de l’approche pure agentique concernant la prise de décision ?",
+    "input": "",
+    "output": "Dans la pure agentique, le LLM décide lui-même de l’ordre des actions, contrairement à l’architecture classique où c’est le développeur qui fixe la séquence via le code.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi l’architecture pure agentique est-elle considérée comme « vraiment agentique » selon le texte ?",
+    "input": "",
+    "output": "Elle permet des décisions autonomes et un replanning dynamique, contrairement à l’architecture classique qui reste un workflow rigide sans adaptabilité.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quels sont les deux principaux critères de coût API entre les deux architectures ?",
+    "input": "",
+    "output": "L’architecture classique a un coût élevé (N appels LLM séparés), tandis que la pure agentique est plus économique (1 LLM en boucle multi-tours).",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment la gestion de la mémoire entre étapes diffère-t-elle entre les deux approches ?",
+    "input": "",
+    "output": "En classique, la mémoire repose sur des fichiers JSON manuels, alors qu’en pure agentique, le contexte est partagé automatiquement entre les étapes.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quels cas d’usage recommande le texte pour utiliser une architecture multi-agents classique ?",
+    "input": "",
+    "output": "Elle convient aux tâches massivement parallèles où chaque agent traite des fichiers indépendamment, sans dépendances entre les étapes.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi l’architecture classique bloque-t-elle le pipeline en cas d’erreur, contrairement à la pure agentique ?",
+    "input": "",
+    "output": "En classique, une erreur dans une étape arrête toute la séquence, alors qu’en pure agentique, le système replanne automatiquement pour contourner les échecs.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la complexité du code requise pour implémenter une architecture pure agentique ?",
+    "input": "",
+    "output": "Elle nécessite une boucle principale unique avec N fonctions Python, contre N fichiers agents séparés pour l’architecture classique.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quand faut-il privilégier l'architecture **pure agentic** pour un projet technique selon ce rapport ?",
+    "input": "",
+    "output": "On l’utilise pour des **tâches séquentielles avec dépendances** (ex : choix de modèle basé sur un dataset) ou des **décisions imprévisibles** nécessitant une adaptation dynamique en cours d’exécution.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quels sont les **cas d’usage typiques** où l’architecture pure agentic excelle, selon le texte ?",
+    "input": "",
+    "output": "Elle excelle dans les **tâches complexes avec dépendances** (ex : sélection de format selon le modèle) ou les **scénarios nécessitant une gestion autonome d’erreurs** détectées en temps réel.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi le rapport mentionne-t-il que les étapes sont **totalement indépendantes** dans certains cas ?",
+    "input": "",
+    "output": "Cela signifie qu’**aucune sortie d’une étape ne dépend des précédentes**, mais aussi que chaque étape génère trop de données pour être contenue dans un seul contexte, limitant ainsi la mémoire du système.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment l’architecture pure agentic gère-t-elle les **erreurs complexes** lors d’un profiling ?",
+    "input": "",
+    "output": "L’agent doit **réagir de manière autonome** en ajustant son cheminement dès qu’un problème est identifié, sans intervention externe, grâce à sa capacité à analyser les données en cours de route.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle **exception notable** justifie la création d’un sous-agent dédié avec contexte isolé ?",
+    "input": "",
+    "output": "Les **sous-tâches longues** (comme un entraînement de modèle prenant plusieurs heures) nécessitent un sous-agent dédié pour éviter de bloquer le contexte principal et garantir une exécution stable.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi le contexte est-il décrit comme **très limité** dans ce contexte agentique ?",
+    "input": "",
+    "output": "Chaque étape produit **trop de données** pour être stockée dans un seul contexte, ce qui force l’architecture à fragmenter les traitements pour éviter la surcharge mémoire ou la perte d’informations critiques.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la principale distinction entre un *workflow* et un *agent* selon Anthropic, comme expliqué dans le document de référence ?",
+    "input": "",
+    "output": "Un *workflow* suit des étapes prédéfinies et linéaires, tandis qu’un *agent* utilise une boucle dynamique pour s’adapter aux tâches complexes et aux contextes changeants, comme détaillé dans **[1] Building Effective Agents**.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelles sont les bonnes pratiques pour optimiser la gestion du contexte dans un agent AI, selon le rapport sur l'ingénierie contextuelle ?",
+    "input": "",
+    "output": "Anthropic recommande de compacter le contexte en résumés de **1 000 à 2 000 tokens**, d’utiliser des *sous-agents* spécialisés et une mémoire externe pour éviter la surcharge cognitive, comme expliqué dans **[2] Effective Context Engineering**.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment Claude implémente-t-il une mémoire persistante pour des sessions prolongées, comme vu dans le projet *Long-running Claude* ?",
+    "input": "",
+    "output": "Claude utilise une architecture de mémoire persistante couplée à des fichiers comme **CLAUDE.md** et **CHANGELOG.md**, permettant des sessions de **2 000+ interactions** (ex. : compilateur C), documenté dans **[3] Long-running Claude**.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quels indicateurs mesurent l’autonomie croissante de Claude Code entre octobre 2025 et janvier 2026, selon le rapport dédié ?",
+    "input": "",
+    "output": "L’autonomie est évaluée via des métriques quantitatives (ex. : taux de réussite en tâches autonomes, latence réduite) et qualitatives (capacité à initier des actions sans prompts explicites), comme décrit dans **[4] Measuring Agent Autonomy**.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la structure de base d’un agent construit avec le *Claude Agent SDK*, et comment fonctionne sa boucle principale ?",
+    "input": "",
+    "output": "Le SDK structure l’agent autour d’une **boucle agentique** (perception → réflexion → action) avec Claude comme moteur central, intégrant des modules pour la gestion de tâches parallèles et la rétroaction, détaillé dans **[5] Building Agents with the Claude Agent SDK**.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi les résumés compacts de contexte (1 000–2 000 tokens) sont-ils considérés comme optimaux pour les agents, selon les données d’Anthropic ?",
+    "input": "",
+    "output": "Ces résumés équilibrent précision et efficacité en évitant la dilution d’informations tout en maintenant la cohérence des décisions, réduisant ainsi le bruit dans les interactions agentiques, comme validé dans **[2] Effective Context Engineering**.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelle est la différence clé entre un *agent* et un système traditionnel de traitement de langage (comme un modèle LLMs classique) en termes d’architecture ?",
+    "input": "",
+    "output": "Un agent intègre une **boucle de rétroaction dynamique** (observation → action → apprentissage continu) et une mémoire persistante, contrairement aux LLMs statiques qui répondent à des prompts isolés, comme expliqué dans **[1] Building Effective Agents** et **[5] Claude Agent SDK**.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quels sont les éléments clés abordés dans le rapport technique sur les *Deep Agents* et l'architecture de Claude ?",
+    "input": "",
+    "output": "Le rapport s’appuie sur des données réelles issues des rapports d’Anthropic (2024–2026) concernant Claude Code en production, détaillant son fonctionnement et son autonomie via des mesures techniques officielles.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Comment construire un agent avec Claude comme cœur de l’architecture, selon le SDK officiel ?",
+    "input": "",
+    "output": "Le *Claude Agent SDK* propose une architecture de boucle agentique dédiée, expliquée dans le guide officiel d’Anthropic, pour intégrer Claude comme moteur central dans des systèmes autonomes.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Qu’est-ce que le système *Skills-based* pour les agents Claude et où le trouver ?",
+    "input": "",
+    "output": "C’est un système de compétences dynamiques que Claude active selon les tâches, documenté dans la section *Agent Skills* sur la plateforme officielle (lien : platform.claude.com/docs).",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quelles bonnes pratiques sont recommandées pour concevoir des outils ergonomiques pour les agents Claude ?",
+    "input": "",
+    "output": "Anthropic publie des *best practices* dans un article dédié (anthropic.com/engineering) sur le *tool design*, mettant l’accent sur l’ergonomie et l’efficacité des outils intégrés aux agents.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Où trouver des mesures quantitatives sur l’autonomie des agents Claude, comme celles citées dans le rapport ?",
+    "input": "",
+    "output": "Les données chiffrées proviennent des rapports de recherche d’Anthropic (2024–2026) sur *Claude Code*, accessibles via le lien : anthropic.com/research/measuring-agent-autonomy.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Quel est le rôle de la boucle agentique dans l’architecture des agents Claude ?",
+    "input": "",
+    "output": "Elle structure le flux de traitement des tâches en intégrant Claude comme moteur central, permettant une exécution dynamique et adaptative des actions via le SDK officiel.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  },
+  {
+    "instruction": "Pourquoi le rapport technique mentionne-t-il spécifiquement *Claude Code* dans ses données ?",
+    "input": "",
+    "output": "Car les mesures proviennent d’un déploiement réel de Claude Code en production, servant de cas d’étude pour valider les performances et l’autonomie des agents dans des environnements techniques.",
+    "system": "Tu es un assistant expert. Réponds aux questions de manière précise et complète en te basant sur tes connaissances."
+  }
+]

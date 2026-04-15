@@ -1,0 +1,47 @@
+{
+  "job_metadata": {
+    "job_id": "cd3dd69a-0e82-41c0-9b42-75a8c927f6d0",
+    "created_at": "2026-04-07T15:12:20.995805Z",
+    "total_files": 1,
+    "status": "failed"
+  },
+  "per_file": [
+    {
+      "metadata": {
+        "filename": "rapport.pdf",
+        "file_kind": "pdf",
+        "size_bytes": 1519999,
+        "status": "failed",
+        "duration_ms": 807.05
+      },
+      "profile": {
+        "error": "<urlopen error [Errno -2] Name or service not known>"
+      },
+      "semantic_summary": "Profiling failed for this file.",
+      "warnings": [
+        "<urlopen error [Errno -2] Name or service not known>"
+      ],
+      "risk_flags": [
+        "processing_exception"
+      ]
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 0,
+    "total_columns_csv": 0,
+    "total_documents": 1,
+    "top_risk_flags": [
+      "processing_exception"
+    ],
+    "warnings": [
+      "rapport.pdf:<urlopen error [Errno -2] Name or service not known>"
+    ]
+  },
+  "semantic_summary": "Processed 1 documents. CSV rows total: 0, columns total: 0. Top risk flags: processing_exception.",
+  "warnings": [
+    "rapport.pdf:<urlopen error [Errno -2] Name or service not known>"
+  ],
+  "risk_flags": [
+    "processing_exception"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "job_id": "07742271-10dd-46b7-b124-525f7f84c54b",
+  "started_at": "2026-04-07T21:39:54.058814Z",
+  "finished_at": "2026-04-07T21:44:10.504161Z",
+  "status": "success",
+  "total_duration_ms": 256445.35,
+  "file_executions": [
+    {
+      "filename": "rapport.pdf",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 256488.15,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "openrouter",
+      "retries": 0,
+      "error": null
+    },
+    "per_file": [
+      {
+        "filename": "rapport.pdf",
+        "provider": "openrouter",
+        "retries": 0,
+        "error": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "job_id": "07742271-10dd-46b7-b124-525f7f84c54b",
+  "status": "success",
+  "total_files": 1,
+  "file_statuses": [
+    {
+      "filename": "rapport.pdf",
+      "status": "success",
+      "file_kind": "pdf",
+      "warnings_count": 1,
+      "risk_count": 0
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 0,
+    "total_columns_csv": 0,
+    "total_documents": 1,
+    "top_risk_flags": []
+  }
+}

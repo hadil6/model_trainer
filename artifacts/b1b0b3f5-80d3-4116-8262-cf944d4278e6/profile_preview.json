@@ -1,0 +1,27 @@
+{
+  "job_id": "b1b0b3f5-80d3-4116-8262-cf944d4278e6",
+  "status": "success",
+  "total_files": 2,
+  "file_statuses": [
+    {
+      "filename": "test_data.csv",
+      "status": "success",
+      "file_kind": "csv",
+      "warnings_count": 1,
+      "risk_count": 0
+    },
+    {
+      "filename": "test_doc.txt",
+      "status": "success",
+      "file_kind": "txt",
+      "warnings_count": 0,
+      "risk_count": 0
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 20,
+    "total_columns_csv": 6,
+    "total_documents": 2,
+    "top_risk_flags": []
+  }
+}

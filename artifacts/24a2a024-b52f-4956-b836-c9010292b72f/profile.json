@@ -1,0 +1,77 @@
+{
+  "job_metadata": {
+    "job_id": "24a2a024-b52f-4956-b836-c9010292b72f",
+    "created_at": "2026-04-08T15:37:47.530073Z",
+    "total_files": 1,
+    "status": "success"
+  },
+  "per_file": [
+    {
+      "metadata": {
+        "filename": "pdf-exemple.pdf",
+        "file_kind": "pdf",
+        "size_bytes": 131213,
+        "status": "success",
+        "duration_ms": 109233.38
+      },
+      "profile": {
+        "file_kind": "pdf",
+        "metadata": {
+          "filename": "pdf-exemple.pdf",
+          "size_bytes": 131213,
+          "page_count": 1,
+          "character_count": 5195,
+          "word_count": 796,
+          "line_count": 41,
+          "has_images": true,
+          "total_images": 1,
+          "pages_with_images": [
+            1
+          ],
+          "has_tables": false,
+          "pages_with_tables": [],
+          "content_structure": "mixed_text_and_images",
+          "text_extraction_ratio": 0.0403,
+          "ocr_used": true
+        },
+        "quality_checks": {
+          "garbled_ratio": 0.0,
+          "boilerplate_ratio": 0.0,
+          "suspected_noise": [],
+          "structure_hints": [
+            "unstructured_or_light_structure"
+          ]
+        },
+        "samples": {
+          "head": "Fichier PDF d'exemple Le Portable Document Format (qui se traduit de l'anglais en \u00ab format de document portable \u00bb), g\u00e9n\u00e9ralement abr\u00e9g\u00e9 PDF, est un format de fichier informatique cr\u00e9\u00e9 par Adobe Systems. C'est un format ouvert dont les sp\u00e9cifications sont publiques et utilisables librement (certains \u00e9l\u00e9ments sont \u00e0 disposition sur le site Adobe). Il est d\u00e9riv\u00e9 du format PostScript et contient des d",
+          "middle": "actuellement le jour. Dans ce dernier, le fichier image du texte est transform\u00e9 en vecteurs au lieu d'un fichier bitmap, ce qui permet l'all\u00e9gement du fichier ainsi que la capacit\u00e9 d'\u00eatre agrandi \u00e0 l'envie. Iooways Fichier PDF d'exemple Le Portable Document Format (qui se traduit de l'anglais en format de document portable >) g\u00e9n\u00e9ralement abr\u00e9g\u00e9 PDF , est un format de fichier informatique cr\u00e9\u00e9 par",
+          "tail": "-IT et PDF-X. Cette version est principallement utilis\u00e9e dans l'industrie graphique lors de la s\u00e9paration des couleurs en quadrichromie, au niveau du RIP Une nouvelle forme de fichiers PDF voit actuellement le jour. Dans ce dernier, le fichier image du texte est transform\u00e9 en vecteurs au lieu d'un fichier bitmap, ce qui permet l'all\u00e9gement du fichier ainsi que la capacit\u00e9 d'\u00eatre agrandi \u00e0 I'envie."
+        },
+        "full_text": "Fichier PDF d'exemple \nLe Portable Document Format (qui se traduit de l'anglais en \u00ab format de document \nportable \u00bb), g\u00e9n\u00e9ralement abr\u00e9g\u00e9 PDF, est un format de fichier informatique cr\u00e9\u00e9 par \nAdobe  Systems.  C'est  un  format  ouvert  dont  les  sp\u00e9cifications  sont  publiques  et \nutilisables librement (certains \u00e9l\u00e9ments sont \u00e0 disposition sur le site Adobe). Il est \nd\u00e9riv\u00e9 du format PostScript et contient des donn\u00e9es au format XML.\nLe format PDF est un format de fichier qui pr\u00e9serve les polices, les images, les objets \ngraphiques et la mise en forme de tout document source, quelles que soient l'application \net la plate-forme utilis\u00e9es pour le cr\u00e9er. Les fichiers PDF peuvent \u00eatre cr\u00e9\u00e9s avec des \noptions personnalis\u00e9es, tant aux niveaux de la compression des images et des textes, \nde la qualit\u00e9 d'impression du fichier, ainsi que du verrouillage (interdiction d'impression, \nde modification...).\nLe format PDF n'est pas un format statique mais un format interactif. Il est en effet \npossible  (gr\u00e2ce  \u00e0  Acrobat  Pro)  d'incorporer  des  champs  de  textes,  des  menus \nd\u00e9roulants, des choix, des calculs... sur un document universel PDF : on parle alors de \nformulaire PDF.\nLe PDF est consultable sur de tr\u00e8s nombreux appareils communicants (ordinateurs, \nassistants personnels num\u00e9riques / PDA, nouveaux t\u00e9l\u00e9phones hybrides...). En effet, le \nlecteur  gratuit,  nomm\u00e9  \u00ab  Adobe  Reader  \u00bb  est disponible  sur  de  tr\u00e8s  nombreuses \nplateformes et syst\u00e8mes d'exploitations : Mac OS, Windows, Linux, Palm OS, Pocket PC, \nSymbian OS, Sun Solaris Sparc, IBM AIX, HP-UX, OS/2 / Warp... De nombreux autes \nlecteurs dont certains sont des logiciels libres, existent \u00e9galement. La g\u00e9n\u00e9ration de \ndocuments dans ce format est possible \u00e0 l'aide de logiciels sp\u00e9cialis\u00e9s, d'imprimantes \nvirtuelles  mais  elle  est  \u00e9galement  possible  automatiquement  dans  certaines  suites \nbureautiques.  C'est  ainsi  que  ce  format  universel  est  consid\u00e9r\u00e9  comme  le  format \nmondial d'\u00e9change (et d'archivage) de documents \u00e9lectroniques.\nIl existe des variantes du format PDF de base, dit PDF 1.3 ou 1.4, des versions \u00ab \nrast\u00e9ris\u00e9es \u00bb (la rast\u00e9risation consiste \u00e0 transformer les textes modifiables en images \nmatricielles fig\u00e9es accompagn\u00e9es des images d'illustration) dites PDF-IT et PDF-X. Cette \nversion est principallement utilis\u00e9e dans l'industrie graphique lors de la s\u00e9paration des \ncouleurs en quadrichromie, au niveau du RIP.\nUne nouvelle forme de fichiers PDF voit actuellement le jour. Dans ce dernier, le fichier \nimage du texte est transform\u00e9 en vecteurs au lieu d'un fichier bitmap, ce qui permet \nl'all\u00e9gement du fichier ainsi que la capacit\u00e9 d'\u00eatre agrandi \u00e0 l'envie.\nIooways\nFichier PDF d'exemple Le Portable Document Format (qui se traduit  de l'anglais en format de document portable >)  g\u00e9n\u00e9ralement abr\u00e9g\u00e9 PDF , est un format de fichier informatique cr\u00e9\u00e9 par Adobe Systems _ C'est un format ouvert dont les sp\u00e9cifications sont publiques et utilisables   librement (certains \u00e9l\u00e9ments sont \u00e0 disposition sur le site Adobe) . II est d\u00e9riv\u00e9 du format PostScript et contient des donn\u00e9es au format XML.\nLe format PDF est un format de fichier qui pr\u00e9serve les polices, les images, les objets graphiques et la mise en forme de tout document source, quelles que soient l'application et la plate-forme utilis\u00e9es pour le cr\u00e9er. Les fichiers PDF peuvent \u00eatre cr\u00e9\u00e9s avec des options personnalis\u00e9es, tant aux niveaux de la compression des images et des textes, de la qualit\u00e9 d'impression du fichier, ainsi que du verrouillage (interdiction d'impression, de modification.. ) \nLe format PDF n'est pas un format statique mais un format interactif. Il est en effet possible   (gr\u00e2ce \u00e0 Acrobat Pro) d'incorporer des champs de textes, des menus d\u00e9roulants, des choix, des calculs. sur un document universel PDF on parle alors de formulaire PDF .\nLe PDF est consultable sur de tr\u00e8s nombreux appareils communicants (ordinateurs, assistants personnels num\u00e9riques PDA nouveaux t\u00e9l\u00e9phones hybrides..) _ En effet, le lecteur gratuit, nomm\u00e9 Adobe Reader est disponible sur de tr\u00e8s nombreuses plateformes et syst\u00e8mes d'exploitations Mac OS, Windows, Linux, Palm OS, Pocket PC, Symbian OS, Sun Solaris Sparc, IBM AIX, HP-UX, 0S/2 Warp. _ De nombreux autes lecteurs dont certains sont des logiciels libres, existent \u00e9galement. La g\u00e9n\u00e9ration de documents dans ce format est possible \u00e0 l'aide de logiciels sp\u00e9cialis\u00e9s  d'imprimantes virtuelles mais elle est \u00e9galement possible automatiquement dans certaines suites bureautiques . C'est ainsi que ce format universel est consid\u00e9r\u00e9 comme le format mondial d'\u00e9change (et d'archivage) de documents \u00e9lectroniques.\nII existe des variantes du format PDF de base, dit PDF 1.3 ou 1.4, des versions rast\u00e9ris\u00e9es (la rast\u00e9risation consiste \u00e0 transformer les textes modifiables en images matricielles fig\u00e9es accompagn\u00e9es des images d'illustration) dites PDF-IT et PDF-X. Cette version est principallement utilis\u00e9e dans l'industrie graphique lors de la s\u00e9paration des couleurs en quadrichromie, au niveau du RIP\nUne nouvelle forme de fichiers PDF voit actuellement le jour. Dans ce dernier, le fichier image du texte est transform\u00e9 en vecteurs au lieu d'un fichier bitmap, ce qui permet l'all\u00e9gement du fichier ainsi que la capacit\u00e9 d'\u00eatre agrandi \u00e0 I'envie.",
+        "warnings": [
+          "ocr_used:image_pages_1_pages"
+        ],
+        "risk_flags": []
+      },
+      "semantic_summary": "### Semantic Profile for Orchestration\n\n**Definition**: Orchestration refers to the automated arrangement, coordination, and management of complex computer systems, middleware, and services. It is essential for integrating various components in a cohesive manner.\n\n**Modeling Use Cases**:\n1. **Microservices Management**: Coordinating multiple microservices to work together seamlessly.\n2. **Workflow Automation**: Automating business processes across different applications and services.\n3. **Data Integration**: Streamlining data flow between disparate systems and databases.\n4. **Cloud Resource Management**: Managing and scaling cloud resources dynamically based on demand.\n5. **DevOps Pipelines**: Automating CI/CD processes to enhance software development and deployment.\n\n**Risks**:\n1. **Complexity**: Increased complexity can lead to difficulties in troubleshooting and maintenance.\n2. **Dependency Management**: Mismanagement of dependencies may cause failures in service delivery.\n3. **Security Vulnerabilities**: Orchestration layers can become targets for attacks if not properly secured.\n4. **Performance Bottlenecks**: Inefficient orchestration can lead to latency and performance issues.\n\n**Readiness**:\n- **Technical Skills**: Teams should possess knowledge in orchestration tools (e.g., Kubernetes, Apache Airflow).\n- **Infrastructure**: Adequate infrastructure must be in place to support orchestration frameworks.\n- **Integration Capabilities**: Existing systems should be compatible with orchestration protocols and standards.\n- **Monitoring and Management**: Implementing robust monitoring tools to track performance and issues in real-time.\n\n### Actionable Summary:\n- Assess current infrastructure and team skills for orchestration readiness.\n- Identify key use cases that can benefit from orchestration.\n- Develop a risk management strategy to address potential complexities and security concerns.\n- Invest in training and tools to enhance orchestration capabilities.",
+      "warnings": [
+        "ocr_used:image_pages_1_pages"
+      ],
+      "risk_flags": []
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 0,
+    "total_columns_csv": 0,
+    "total_documents": 1,
+    "top_risk_flags": [],
+    "warnings": [
+      "ocr_used:image_pages_1_pages"
+    ]
+  },
+  "semantic_summary": "**Executive Semantic Summary for Multi-File Profiling Job**\n\n- **Readiness**: The profiling job has processed a total of 1 document, but no CSV data was found (0 rows, 0 columns). This indicates a lack of structured data for analysis.\n\n- **Likely ML Objective Fit**: Given the absence of structured data, the potential for machine learning objectives is currently limited. The only data available is from an OCR-processed document, which may require further extraction and structuring before any ML applications can be considered.\n\n- **Blocking Risks**: There are no significant risk flags identified; however, the use of OCR suggests potential quality issues with the extracted text. This could impact the reliability of any insights derived from the document.\n\n**Actionable Recommendations**:\n1. Investigate the OCR output for quality and completeness.\n2. Consider additional data sources or formats to enhance the dataset.\n3. Prepare for potential data cleaning and structuring efforts to enable effective ML applications.",
+  "warnings": [
+    "ocr_used:image_pages_1_pages"
+  ],
+  "risk_flags": []
+}

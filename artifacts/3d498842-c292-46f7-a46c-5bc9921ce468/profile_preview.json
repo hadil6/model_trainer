@@ -1,0 +1,20 @@
+{
+  "job_id": "3d498842-c292-46f7-a46c-5bc9921ce468",
+  "status": "success",
+  "total_files": 1,
+  "file_statuses": [
+    {
+      "filename": "35383-Article Text-39450-1-2-20250410 (3).pdf",
+      "status": "success",
+      "file_kind": "pdf",
+      "warnings_count": 0,
+      "risk_count": 0
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 0,
+    "total_columns_csv": 0,
+    "total_documents": 1,
+    "top_risk_flags": []
+  }
+}

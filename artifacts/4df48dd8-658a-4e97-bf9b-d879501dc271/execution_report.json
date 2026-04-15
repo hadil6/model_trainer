@@ -1,0 +1,44 @@
+{
+  "job_id": "4df48dd8-658a-4e97-bf9b-d879501dc271",
+  "started_at": "2026-03-30T12:37:52.719022Z",
+  "finished_at": "2026-03-30T12:38:03.105425Z",
+  "status": "success",
+  "total_duration_ms": 10386.4,
+  "file_executions": [
+    {
+      "filename": "35383-Article Text-39450-1-2-20250410 (2).pdf",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 4761.03,
+      "error": null
+    },
+    {
+      "filename": "WA_Fn-UseC_-Telco-Customer-Churn.csv",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 5628.56,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "openrouter",
+      "retries": 0,
+      "error": null
+    },
+    "per_file": [
+      {
+        "filename": "35383-Article Text-39450-1-2-20250410 (2).pdf",
+        "provider": "openrouter",
+        "retries": 0,
+        "error": null
+      },
+      {
+        "filename": "WA_Fn-UseC_-Telco-Customer-Churn.csv",
+        "provider": "openrouter",
+        "retries": 0,
+        "error": null
+      }
+    ]
+  }
+}

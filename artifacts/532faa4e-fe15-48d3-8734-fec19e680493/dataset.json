@@ -1,0 +1,728 @@
+[
+  {
+    "instruction": "What is the primary challenge developers face when fine-tuning LLMs using existing frameworks?",
+    "input": "",
+    "output": "Developers struggle because existing large model training frameworks only support a limited number of models and techniques, making it difficult to adapt to new models or advanced methods.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How many LLMs and MLLMs does SWIFT support for fine-tuning?",
+    "input": "",
+    "output": "SWIFT supports over 350 LLMs and 80+ MLLMs, providing the broadest coverage among open-source frameworks for large model fine-tuning.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is SWIFT described as a 'one-stop infrastructure' for large models?",
+    "input": "",
+    "output": "SWIFT is called a one-stop infrastructure because it consolidates customizable tools and support for fine-tuning LLMs and MLLMs, eliminating the need for fragmented or specialized frameworks.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What makes SWIFT unique compared to other training frameworks for MLLMs?",
+    "input": "",
+    "output": "SWIFT is the first training framework to offer systematic support specifically for Multi-modal Large Language Models (MLLMs), addressing a critical gap in existing solutions.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Who developed SWIFT, and what organization is it affiliated with?",
+    "input": "",
+    "output": "SWIFT was developed by the ModelScope Team at Alibaba Group, with contributions from researchers like Yuze Zhao and Jintao Huang.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT address the scalability and flexibility needs of developers?",
+    "input": "",
+    "output": "SWIFT provides a scalable, lightweight infrastructure with broad model compatibility, allowing developers to fine-tune diverse LLMs and MLLMs efficiently without rigid constraints.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What specific performance advantage does SWIFT claim for fine-tuning LLMs?",
+    "input": "",
+    "output": "SWIFT claims to simplify fine-tuning by offering a unified, open-source platform that supports a vast array of models, reducing barriers for developers to experiment and deploy new techniques.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT help with deploying large models efficiently?",
+    "input": "",
+    "output": "SWIFT streamlines deployment by offering utilities like **benchmark comparisons** among training techniques and built-in support for **quantization**, reducing memory usage during training and inference.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are some resource-efficient training techniques mentioned in the text?",
+    "input": "",
+    "output": "The text highlights **LoRA, rsLoRA, DoRA, and LLaMA-Pro** as key techniques designed to reduce parameter count and memory consumption during large model training.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is quantization important for large models, and how does SWIFT address it?",
+    "input": "",
+    "output": "Quantization **lowers memory usage** during training/inference, and SWIFT integrates it as part of its unified framework to optimize performance without sacrificing model adaptability.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT’s unified approach differ from Hugging Face’s PEFT?",
+    "input": "",
+    "output": "SWIFT **specializes in MLLMs** and integrates **post-training workflows** (e.g., inference, evaluation), while PEFT focuses on standardizing fine-tuning interfaces for parameter-efficient methods.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What challenges does SWIFT aim to solve regarding model adaptability?",
+    "input": "",
+    "output": "SWIFT addresses **poor adaptability** of existing techniques (like LoRA or quantization) by providing a **unified, model-agnostic framework** that supports diverse training scenarios.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Hugging Face’s PEFT contribute to efficient fine-tuning?",
+    "input": "",
+    "output": "PEFT standardizes interfaces for efficient fine-tuning algorithms, making it easier to adapt and optimize large models without full retraining.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What role does Hugging Face’s Optimum library play in model deployment?",
+    "input": "",
+    "output": "Optimum provides a unified framework for various quantization methods, simplifying the process of optimizing models for deployment while reducing computational overhead.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why do current fine-tuning solutions fall short for most developers?",
+    "input": "",
+    "output": "They restrict flexibility by supporting only a limited set of models and techniques, failing to accommodate newer architectures or customization needs.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the key limitations of Hugging Face’s existing frameworks for large model fine-tuning?",
+    "input": "",
+    "output": "Their frameworks lack broad model compatibility and fail to integrate seamlessly with newer models or advanced post-training workflows like inference.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT aim to address the gaps left by PEFT and Optimum?",
+    "input": "",
+    "output": "SWIFT is an open-source framework designed to enable lightweight training and post-training (e.g., inference/evaluation) for large models with broader model support.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What specific property of SWIFT ensures it stands out from other frameworks?",
+    "input": "",
+    "output": "SWIFT emphasizes **comprehensiveness**, offering a more inclusive and flexible solution for both training and post-training stages of large models.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is post-training (e.g., inference/evaluation) critical in large model utilization?",
+    "input": "",
+    "output": "Post-training ensures models are optimized for real-world deployment, validating performance and efficiency before operational use, which existing frameworks often overlook.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is SWIFT primarily designed to facilitate in large model development?",
+    "input": "",
+    "output": "SWIFT is an open-source framework designed to enable lightweight training and post-training of large models.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How many LLM and MLLM models does SWIFT support for pre-training, fine-tuning, and human alignment?",
+    "input": "",
+    "output": "SWIFT supports over 350 LLM models and 80+ MLLM models, covering all major open-source models.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which model architectures beyond Transformer-based models does SWIFT accommodate?",
+    "input": "",
+    "output": "SWIFT supports architectures like Mamba, as referenced in the study by Gu and Dao (2024).",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What flexibility does SWIFT provide for lightweight training?",
+    "input": "",
+    "output": "SWIFT implements state-of-the-art tuners that can operate independently of its training loop for flexible usage.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What post-training processes does SWIFT integrate to enhance model deployment?",
+    "input": "",
+    "output": "SWIFT integrates quantization, LoRA merging, evaluation (140+ datasets), and inference/deployment capabilities.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is SWIFT considered the most comprehensive framework for large models?",
+    "input": "",
+    "output": "SWIFT offers the widest model/dataset support—especially for MLLMs—and full-chain capabilities from training to deployment.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What distinguishes SWIFT’s evaluation capabilities from other frameworks?",
+    "input": "",
+    "output": "SWIFT supports 140+ pure text and multi-modal evaluation sets, ensuring rigorous assessment of model performance.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What makes SWIFT stand out as the most comprehensive training framework for large models?",
+    "input": "",
+    "output": "SWIFT supports the widest range of models and datasets, especially for multimodal large language models (MLLMs), and offers full-chain capabilities from training to deployment.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How many multimodal large language models (MLLMs) does SWIFT support compared to LLaMA-Factory?",
+    "input": "",
+    "output": "SWIFT supports 80+ MLLMs, whereas LLaMA-Factory only supports a limited few, like LLaVA, PaliGemma, YI-VL, and Qwen2-VL.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is LLaMA-Factory primarily designed for, and what is its key limitation?",
+    "input": "",
+    "output": "LLaMA-Factory is primarily designed for training and human alignment of over 100 text-based large language models, but it lacks broad support for multimodal models.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which other frameworks are mentioned in the text for comparison with SWIFT?",
+    "input": "",
+    "output": "The text compares SWIFT with Firefly4, FastChat, Axolotl, and LMFlow, highlighting SWIFT’s superior capabilities in model and dataset support.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why does SWIFT’s support for MLLMs represent a significant advantage over LLaMA-Factory?",
+    "input": "",
+    "output": "SWIFT’s broader support for 80+ MLLMs ensures versatility and flexibility in training and deploying models that handle both text and multiple modalities, unlike LLaMA-Factory’s narrow focus.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does the term 'full-chain capabilities' imply about SWIFT’s functionality?",
+    "input": "",
+    "output": "‘Full-chain capabilities’ means SWIFT provides an end-to-end solution, covering every stage from model training to alignment and deployment, ensuring seamless workflow integration.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What specific multimodal models does LLaMA-Factory currently support?",
+    "input": "",
+    "output": "LLaMA-Factory currently supports LLaVA, PaliGemma, YI-VL, and Qwen2-VL as its primary multimodal models, demonstrating limited versatility compared to SWIFT.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the key technical methods supported by SWIFT that are not shared by FireFly, FastChat, Axolotl, or LMFlow?",
+    "input": "",
+    "output": "SWIFT uniquely supports **MLLM-Pretrain, MLLM-SFT, and MLLM-RLHF** (with 50+ capabilities), alongside **LLM-Pretrain (Megatron)**, which are not explicitly listed for the other frameworks in the table. It also excels in **MLLM Evaluation (95)** and **LLM Evaluation (4)** metrics.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT compare to other frameworks in terms of LoRA-based fine-tuning support?",
+    "input": "",
+    "output": "SWIFT supports **LoRA, QLoRA, LongLoRA, LoRA+, and GaLore**, matching or exceeding all other frameworks (FireFly, FastChat, Axolotl, LMFlow) which also support these methods. The key distinction lies in SWIFT’s broader **LLM-Pretrain and MLLM capabilities** beyond LoRA variants.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What advanced fine-tuning techniques does SWIFT support that are missing in LMFlow?",
+    "input": "",
+    "output": "SWIFT supports **LLM-DPO, LLM-CPO, LLM-ORPO, and LLM-KTO**, whereas LMFlow lacks **LLM-CPO** and **LLM-ORPO**. Additionally, SWIFT includes **MLLM-Pretrain/SFT/RLHF** (50+ variants) and **MLLM Evaluation (95)**, which LMFlow does not highlight.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why might a developer choose SWIFT over FastChat for multi-modal large language model (MLLM) training?",
+    "input": "",
+    "output": "SWIFT offers **50+ MLLM-Pretrain, SFT, and RLHF variants**, far surpassing FastChat’s unspecified support. It also provides **MLLM Evaluation (95)** and **WEB-UI compatibility**, while FastChat lacks explicit MLLM capabilities or evaluation metrics in the table.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the core components of SWIFT’s architecture design, as mentioned in the text?",
+    "input": "",
+    "output": "SWIFT’s architecture includes a **flexible model loader** for customizing configurations and a **basic model module** to support its advanced training capabilities, such as LoRA variants, LLM/DPO, and MLLM workflows. The design emphasizes modularity for extensibility.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT’s support for LLM-Pretrain differ from Axolotl’s?",
+    "input": "",
+    "output": "SWIFT supports **LLM-Pretrain (Megatron)**, a specialized variant not explicitly listed for Axolotl. Both frameworks support **LLM-Pretrain** and **LLM-SFT**, but SWIFT’s inclusion of **MLLM-Pretrain/SFT/RLHF (50+)** and **MLLM Evaluation (95)** provides broader multi-modal and evaluation capabilities.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which frameworks in the comparison table lack support for LLM-DPO, and how does SWIFT address this?",
+    "input": "",
+    "output": "LMFlow and Axolotl do not explicitly support **LLM-DPO** in the table, while SWIFT includes it. SWIFT also covers **LLM-CPO and LLM-ORPO**, which are missing in LMFlow, ensuring more granular fine-tuning control for developers.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the significance of SWIFT’s ‘WEB-UI’ compatibility compared to other frameworks?",
+    "input": "",
+    "output": "SWIFT’s **WEB-UI support** aligns with FireFly, FastChat, and Axolotl, but its broader **MLLM and evaluation capabilities (95/50 metrics)** make it uniquely suitable for developers prioritizing multi-modal workflows and deployment flexibility beyond basic UI integration.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the primary purpose of the **patcher module** in SWIFT?",
+    "input": "",
+    "output": "The patcher module resolves compatibility issues across training scenarios like single-GPU, multi-GPU, full-parameter, or LoRA training to ensure seamless operation.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT handle data loading from external sources?",
+    "input": "",
+    "output": "SWIFT supports loading datasets from **ModelScope, Hugging Face**, and user-customized sources while standardizing their formats post-loading.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What distinguishes SWIFT’s tuners from those in the PEFT library?",
+    "input": "",
+    "output": "SWIFT offers **additional tuners** (e.g., SCEdit, ResTuning, LLaMA-Pro) beyond PEFT, supports tuner combinations, and enables offloading inactive tuners to CPU/meta devices.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is the **template module** critical in SWIFT’s workflow?",
+    "input": "",
+    "output": "It ensures accurate conversion of raw data coordinates into model-compatible formats, maintaining consistency across different model architectures.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT’s model loader facilitate customization?",
+    "input": "",
+    "output": "The model loader provides **flexible configuration adjustments**, allowing users to tailor model setups for specific deployment or training requirements.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the key benefits of SWIFT’s **LongLoRA** and **LISA** tuners?",
+    "input": "",
+    "output": "LongLoRA optimizes long-sequence training, while LISA enhances parameter-efficient fine-tuning with **scalable, lightweight adaptations** for diverse tasks.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Can SWIFT’s tuners be dynamically offloaded? If so, how?",
+    "input": "",
+    "output": "Yes; SWIFT supports **offloading inactive tuners** to CPU or meta devices, reducing GPU memory pressure while maintaining performance flexibility.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What preprocessing capabilities does SWIFT’s dataset module include?",
+    "input": "",
+    "output": "It standardizes datasets from varied sources into a unified format, handling conversions and transformations for compatibility with downstream tasks.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the three tuners mentioned in the SWIFT framework for model optimization?",
+    "input": "",
+    "output": "The three tuners are LoRA, LongLoRA, and LISA, which can be combined and offloaded to CPUs or meta devices.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT support external models beyond its native capabilities?",
+    "input": "",
+    "output": "SWIFT integrates tuners that can be applied to both its supported models and external models via offloading.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the two primary trainers included in the SWIFT Trainer module?",
+    "input": "",
+    "output": "The Trainer module includes the Supervised Fine-Tuning (SFT)/Parameter-Efficient Training (PT) trainer and the Human Alignment Trainer.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the purpose of the SFT/PT trainer in SWIFT?",
+    "input": "",
+    "output": "It predicts and trains the cross-entropy loss for the next token during supervised fine-tuning or parameter-efficient training.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT handle RLHF for multi-modal models?",
+    "input": "",
+    "output": "SWIFT includes additional modifications and adaptations to ensure RLHF algorithms work with any compliant alignment dataset for multi-modal models.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What backends does SWIFT use for inference and deployment?",
+    "input": "",
+    "output": "SWIFT uses PyTorch Native, vLLM, and LMDeploy as its three backends for inference and deployment.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How many evaluation datasets does SWIFT support through EvalScope?",
+    "input": "",
+    "output": "SWIFT supports over 140 text and multi-modal evaluation datasets via the EvalScope framework from ModelScope Community.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT support deployment in production environments?",
+    "input": "",
+    "output": "SWIFT is available on **PYPI** and offers **CLI-based functionalities**, with a **web UI** for selecting training stages, adjusting hyperparameters, and monitoring logs/accuracy charts during training.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Can SWIFT handle both text and multi-modal models? If so, how?",
+    "input": "",
+    "output": "Yes, SWIFT supports **both pure text and multi-modal models** through its end-to-end workflow, including training, inference, and deployment via the web UI or CLI.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What key features does SWIFT’s web UI provide during model training?",
+    "input": "",
+    "output": "The web UI lets users **select training stages**, **adjust hyperparameters**, and **view real-time logs/loss or accuracy charts** while training progresses.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT ensure ongoing improvements for large models?",
+    "input": "",
+    "output": "SWIFT is an **ongoing project** with continuous maintenance and updates to track advancements in large models, ensuring its relevance and functionality over time.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What export options does SWIFT support for model deployment?",
+    "input": "",
+    "output": "SWIFT supports **quantization methods** and **exporting models to Ollama**, alongside CLI/web UI deployment for seamless integration into production environments.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is SWIFT described as the most comprehensive multitask training framework?",
+    "input": "",
+    "output": "SWIFT is called the most comprehensive due to its **end-to-end solution** for large models, covering evaluation, training, inference, and deployment across diverse modalities.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the primary purpose of the SWIFT project in relation to large models?",
+    "input": "",
+    "output": "SWIFT aims to continuously track advancements, enhance scalability, efficiency, and adaptability in large model development, pushing technological boundaries.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which specific frameworks or tools are mentioned as part of the SWIFT ecosystem?",
+    "input": "",
+    "output": "SWIFT includes frameworks like LLaMA, FireFly, FastChat, Axolotl, LMFlow, and Factory, alongside tools such as LoRA, QLoRA, and LLM-Pro.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are some of the training techniques or algorithms listed under SWIFT’s trainer module?",
+    "input": "",
+    "output": "SWIFT’s trainer module supports SFTIPT for cross-entropy next-token prediction and various RLHF algorithms, including LLM-DPO, LLM-CPO, and LLM-ORPO.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What role does the ‘Trainer’ module play in SWIFT’s framework?",
+    "input": "",
+    "output": "The Trainer module handles both supervised fine-tuning (SFTIPT) for next-token prediction and human alignment via RLHF algorithms to refine model behavior.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which components are categorized under ‘Utilities’ in SWIFT’s framework?",
+    "input": "",
+    "output": "SWIFT’s Utilities include Command Line tools, RLHF interfaces, EVAL modules, EXPORT utilities, and components like Optimizers and Exporters for post-training tasks.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT support adaptability in large model development?",
+    "input": "",
+    "output": "SWIFT’s modular design allows integration of diverse tuners (e.g., LoRA, GaLore) and evaluation frameworks (e.g., MLLM Evaluation), enabling flexible adaptation to new techniques.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the significance of ‘LLM-SFT’ and ‘LLM-DPO’ in SWIFT’s training pipeline?",
+    "input": "",
+    "output": "LLM-SFT refers to supervised fine-tuning for alignment, while LLM-DPO (Direct Preference Optimization) refines models using human feedback to improve response quality.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the two primary use cases for SWIFT in pre-training and training?",
+    "input": "",
+    "output": "SWIFT is primarily used for predicting and training next-token cross-entropy during pre-training, and for training various RLHF (Reinforcement Learning with Human Feedback) algorithms.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which architecture does SWIFT support for pre-training?",
+    "input": "",
+    "output": "SWIFT supports Megatron architecture models during the pre-training phase.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which evaluation framework does SWIFT rely on, and what datasets does it support?",
+    "input": "",
+    "output": "SWIFT relies on the EvalScope framework from ModelScope Community, supporting over 140 text and multi-modal evaluation datasets, including popular ones and custom datasets.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT facilitate production use, and what interfaces does it provide?",
+    "input": "",
+    "output": "SWIFT is released on PYPI for production use, offering command-line functionalities and a web UI where users can select training stages and adjust hyperparameters directly.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the highest-level interface provided by SWIFT for users?",
+    "input": "",
+    "output": "The highest-level interface provided by SWIFT is its web UI, allowing users to select training stages and adjust hyperparameters easily.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the primary purpose of the web UI in the SWIFT framework?",
+    "input": "",
+    "output": "The web UI in SWIFT allows users to select training stages, adjust hyper-parameters, monitor training logs, and visualize loss/accuracy charts—also supporting inference and deployment for both text and multi-modal models.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the model module in SWIFT ensure flexibility for different training scenarios?",
+    "input": "",
+    "output": "The model module includes a basic model loader for customizable configurations and a patcher module to resolve compatibility issues across single-GPU, multi-GPU, full-parameter, or LoRA training setups.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which data sources can the dataset module in SWIFT load, and what preprocessing does it perform?",
+    "input": "",
+    "output": "The dataset module loads data from ModelScope, Hugging Face, or user-customized sources, then standardizes formats and preprocesses inputs (e.g., converting varied datasets into a unified structure).",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT handle compatibility challenges during training?",
+    "input": "",
+    "output": "SWIFT’s patcher module dynamically addresses compatibility issues to ensure seamless operation across diverse training environments, such as single-GPU, multi-GPU, or LoRA configurations.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What types of models does the SWIFT framework support in its workflow?",
+    "input": "",
+    "output": "SWIFT supports both pure text models and multi-modal models, enabling unified workflows for training, inference, and deployment via its web UI and modular architecture.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is the training log visualization feature important in SWIFT’s web UI?",
+    "input": "",
+    "output": "Real-time training log visualization helps users track progress, diagnose issues, and optimize hyper-parameters by monitoring loss/accuracy trends dynamically during execution.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT’s dataset module enhance data standardization?",
+    "input": "",
+    "output": "It preprocesses inputs by converting disparate datasets into a standardized format, ensuring consistency and compatibility with model requirements before training or inference.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What tuning techniques does SWIFT support beyond those in the PEFT library?",
+    "input": "",
+    "output": "SWIFT supports advanced tuners like SCEdit, ResTuning, LLaMA-Pro, LongLoRA, and LISA—far exceeding PEFT’s offerings.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Can SWIFT’s tuners be combined for model fine-tuning?",
+    "input": "",
+    "output": "Yes, SWIFT’s tuners are designed to work in tandem, enabling layered or hybrid tuning approaches for flexibility.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT handle resource management for deactivated tuners?",
+    "input": "",
+    "output": "SWIFT supports offloading inactive tuners to CPUs or meta-devices, optimizing GPU memory usage during runtime.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What types of models can SWIFT’s tuners be applied to?",
+    "input": "",
+    "output": "SWIFT’s tuners are compatible with both its native models *and* external models, expanding applicability beyond its framework.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does SWIFT stay updated with large model advancements?",
+    "input": "",
+    "output": "SWIFT is an ongoing project with active maintenance, ensuring it incorporates the latest research and techniques in large model development.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What key benefits does SWIFT provide for large model developers?",
+    "input": "",
+    "output": "SWIFT delivers unprecedented scalability, efficiency, and adaptability, pushing the limits of what’s achievable in large model training and deployment.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which organizations or projects are linked to SWIFT’s development or evaluation?",
+    "input": "",
+    "output": "SWIFT is associated with **LLM Scope** (via *llmodelscope.cc* and *github.com/lmodelscope*), including its evaluation framework *LLM ScopeEval* and related GitHub repositories.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the primary references cited in this text regarding AI foundation models?",
+    "input": "",
+    "output": "The text references two key papers: *Yi: Open Foundation Models by 01.AI* (arXiv:2403.04652) and *PaliGemma: A versatile 3B VLM for transfer* (arXiv:2407.07726), both published in 2024.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does the acronym ‘VLM’ in *PaliGemma* stand for?",
+    "input": "",
+    "output": "In *PaliGemma*, **VLM** refers to a *Vision-Language Model*, combining visual and textual data processing capabilities in a single framework.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is SWIFT’s efficiency critical for large model development?",
+    "input": "",
+    "output": "Efficiency in SWIFT reduces computational overhead, accelerates training/inference, and lowers costs—key factors for scaling large models without sacrificing performance.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the significance of the *Yi* model mentioned in the references?",
+    "input": "",
+    "output": "The *Yi* model is an open-source foundation model developed by 01.AI, showcasing advancements in large-scale AI training and accessibility for research communities.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How might SWIFT’s scalability impact technical chatbot development?",
+    "input": "",
+    "output": "SWIFT’s scalability enables chatbots to handle complex queries, integrate multimodal inputs (e.g., text + images), and scale user interactions without performance degradation.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What GitHub repositories are explicitly mentioned for SWIFT-related tools?",
+    "input": "",
+    "output": "The text points to *github.com/lmodelscope* and *github.com/lmodelscopelevalscope* as repositories hosting SWIFT-related tools and evaluation frameworks.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the primary focus of **PaliGemma** as described in the paper?",
+    "input": "",
+    "output": "**PaliGemma** is a versatile 3-billion-parameter vision-language model (VLM) designed for efficient transfer learning across multiple tasks.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does **LongLoRA** improve fine-tuning for long-context large language models?",
+    "input": "",
+    "output": "**LongLoRA** introduces an efficient fine-tuning method optimized specifically for processing long sequences in LLMs, reducing computational overhead while maintaining performance.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the purpose of **Lmflow**, and what does it support?",
+    "input": "",
+    "output": "**Lmflow** is an extensible toolkit that provides frameworks for fine-tuning and deploying large foundation models, streamlining workflows for researchers and engineers.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What innovation does **Mamba** introduce to sequence modeling?",
+    "input": "",
+    "output": "**Mamba** replaces traditional recurrent or transformer architectures with selective state spaces, enabling linear-time sequence processing for faster and scalable inference.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does **LoRA** (Low-Rank Adaptation) enhance model fine-tuning?",
+    "input": "",
+    "output": "**LoRA** adapts pre-trained LLMs by freezing base weights and training low-rank matrices, drastically reducing memory usage and computational cost during fine-tuning.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does **Res-Tuning** aim to achieve in model tuning?",
+    "input": "",
+    "output": "**Res-Tuning** decouples tuners from backbone architectures, enabling flexible and efficient fine-tuning by dynamically adjusting only the necessary components.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the key contribution of **SCEdit** in image generation?",
+    "input": "",
+    "output": "**SCEdit** introduces a method for controllable image diffusion generation by editing skip connections, allowing precise modifications while preserving structural integrity.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the **Rank Stabilization Scaling Factor** improve LoRA-based fine-tuning?",
+    "input": "",
+    "output": "It introduces a scaling mechanism to stabilize rank adjustments during LoRA fine-tuning, preventing instability and improving convergence in low-rank adaptation tasks.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does *Improved Baselines with Visual Instruction Tuning* enhance model training?",
+    "input": "",
+    "output": "It refines visual instruction tuning techniques to boost baseline performance for multimodal models handling both text and image inputs.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What innovation does *DoRA* propose for LoRA-based fine-tuning?",
+    "input": "",
+    "output": "DoRA (Weight-Decomposed Low-Rank Adaptation) decomposes weight updates into separate components, enabling more efficient and flexible parameter tuning.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is *LISA* designed for memory-efficient fine-tuning?",
+    "input": "",
+    "output": "LISA uses layerwise importance sampling to prioritize critical model layers, reducing memory overhead during large-scale fine-tuning tasks.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does *LLaMA Pro* aim to achieve with block expansion?",
+    "input": "",
+    "output": "It progressively expands LLaMA’s model blocks to enhance capacity while maintaining computational efficiency and performance gains.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which paper emphasizes memory efficiency in large language model fine-tuning?",
+    "input": "",
+    "output": "*LISA* (Layerwise Importance Sampling for Memory-Efficient Fine-Tuning) explicitly addresses reducing memory consumption during training.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does *DoRA* differ from traditional LoRA in parameter adaptation?",
+    "input": "",
+    "output": "DoRA decomposes weight updates into distinct low-rank matrices, allowing finer-grained control over adaptation compared to LoRA’s unified rank structure.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the key contribution of *LLaMA Pro* to model scaling?",
+    "input": "",
+    "output": "It introduces a progressive block expansion strategy, enabling incremental model scaling without sacrificing performance or efficiency.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which conference proceedings include the paper *Judging LLM-as-a-judge with MT-bench and Chatbot Arena*?",
+    "input": "",
+    "output": "The paper was presented at the **37th International Conference on Neural Information Processing Systems (NeurIPS ’23)** in 2023.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the significance of *Qwen2 Technical Report* in the context of large language models?",
+    "input": "",
+    "output": "It details advancements in Qwen2, a state-of-the-art large language model, likely covering architecture, training, and performance benchmarks.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does *LLaMA Pro* differ from the original LLaMA model?",
+    "input": "",
+    "output": "LLaMA Pro improves upon the original by implementing **block expansion**, allowing for progressive scaling of model size and capability.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What evaluation frameworks are mentioned for assessing LLM performance in the provided text?",
+    "input": "",
+    "output": "The text references **MT-bench** and **Chatbot Arena** as key frameworks for judging LLM-as-a-judge capabilities.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which authors contributed to *Judging LLM-as-a-judge with MT-bench and Chatbot Arena*?",
+    "input": "",
+    "output": "The authors include **L. Zheng, W.-L. Chiang, Y. Sheng, S. Zhuang, Z. Wu, Y. Zhuang, Z. Lin, and others** from diverse institutions.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the purpose of *arXiv* citations in this text?",
+    "input": "",
+    "output": "The citations provide **preprint references** for academic papers (e.g., LLaMA Pro, Qwen2) to ensure traceability and reproducibility.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the primary focus of the paper titled *LlamaFactory* by Zheng et al.?",
+    "input": "",
+    "output": "The paper focuses on developing a unified, efficient method for fine-tuning over 100 different language models.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which conference proceedings does this paper appear in, and when was it presented?",
+    "input": "",
+    "output": "The paper appears in the *Proceedings of the 37th International Conference on Neural Information Processing Systems (NIPS ’23)*, held in 2023.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the arXiv identifier for *LlamaFactory*, and when was it posted?",
+    "input": "",
+    "output": "The arXiv identifier is *arXiv:2403.13372*, and it was posted in March 2024.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How many language models does *LlamaFactory* claim to support for unified fine-tuning?",
+    "input": "",
+    "output": "*LlamaFactory* claims to support fine-tuning for over 100 distinct language models efficiently.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Who are the authors of *LlamaFactory* as listed in the provided text?",
+    "input": "",
+    "output": "The authors are Zheng, Y.; Zhang, R.; Zhang, J.; Ye, Y.; Luo, Z.; Feng, Z.; and Ma, Y.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the significance of *LlamaFactory* in the context of large-scale language model fine-tuning?",
+    "input": "",
+    "output": "Its significance lies in providing a scalable, streamlined approach to fine-tune diverse language models without redundant processes.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  }
+]

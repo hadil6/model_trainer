@@ -1,0 +1,44 @@
+{
+  "job_id": "3ba952e8-a8ec-4ba4-afb8-d9597ecfb689",
+  "started_at": "2026-04-06T22:33:51.739071Z",
+  "finished_at": "2026-04-06T22:34:17.753217Z",
+  "status": "success",
+  "total_duration_ms": 26014.15,
+  "file_executions": [
+    {
+      "filename": "test_data.csv",
+      "status": "success",
+      "retries": 2,
+      "duration_ms": 23880.07,
+      "error": null
+    },
+    {
+      "filename": "test_doc.txt",
+      "status": "success",
+      "retries": 2,
+      "duration_ms": 2134.05,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "fallback",
+      "retries": 2,
+      "error": "[Errno 11001] getaddrinfo failed"
+    },
+    "per_file": [
+      {
+        "filename": "test_data.csv",
+        "provider": "fallback",
+        "retries": 2,
+        "error": "[Errno 11001] getaddrinfo failed"
+      },
+      {
+        "filename": "test_doc.txt",
+        "provider": "fallback",
+        "retries": 2,
+        "error": "[Errno 11001] getaddrinfo failed"
+      }
+    ]
+  }
+}

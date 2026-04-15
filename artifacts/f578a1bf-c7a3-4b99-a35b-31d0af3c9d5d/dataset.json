@@ -1,0 +1,1034 @@
+[
+  {
+    "instruction": "What is the primary purpose of the Dell Technologies Proven Professional Certification program?",
+    "input": "",
+    "output": "It validates skills and competencies across multiple IT technologies and products for professionals at all career stages.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which certification levels are offered by Dell Technologies Proven Professional?",
+    "input": "",
+    "output": "It ranges from **Associate (entry-level)** to **Expert (experience-based)** exams, covering multiple tech domains.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the key domains covered under Dell Technologies Proven Professional certifications?",
+    "input": "",
+    "output": "Cloud, Converged/Hyperconverged Infrastructure, Data Protection, Data Science, Networking, Security, Servers, and Storage.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Dell Technologies accommodate different learning preferences in its certification courses?",
+    "input": "",
+    "output": "It offers **self-paced On Demand**, **remote Virtual Instructor-Led**, and **in-person classroom** formats.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Who authored the *Beginner’s Handbook to DevOps* mentioned in the document?",
+    "input": "",
+    "output": "The handbook was co-authored by **Aashikha Narasimhan (Duke University)**, **Roshan Sham (JumpCloud)**, and **Harish Subramanian (Commvault)**.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the role of Roshan Sham in the context of this document?",
+    "input": "",
+    "output": "He serves as a **Solutions Engineer at JumpCloud** and co-authored the DevOps handbook.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why would someone choose Dell Technologies certifications over competitors?",
+    "input": "",
+    "output": "They provide **industry-leading training** and are backed by one of the world’s most trusted technology partners.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the copyright year and owner of the *Beginner’s Handbook to DevOps*?",
+    "input": "",
+    "output": "It is **© 2023 Dell Inc. or its subsidiaries**, published under the Proven Professional Knowledge Sharing program.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Who benefits most from Dell Technologies Proven Professional certifications?",
+    "input": "",
+    "output": "Both experienced IT professionals and beginners can signal proficiency to employers and colleagues through these certifications.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What DevOps-related sections are mentioned in the table of contents?",
+    "input": "",
+    "output": "The document includes **What is DevOps**, **History of DevOps**, **Timeline of DevOps**, and **Lifecycle of DevOps** as key topics.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the main components that enable fast and reliable software delivery in DevOps?",
+    "input": "",
+    "output": "People, processes, and technology are the core components that enable DevOps to deliver reliable software quickly in today’s fast-paced tech world.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which sections in the PDF discuss the lifecycle of DevOps?",
+    "input": "",
+    "output": "The lifecycle of DevOps is explicitly covered starting on page 9, labeled as 'Lifecycle of DevOps.'",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the primary focus of the 'Industry Practices Using Azure DevOps' section?",
+    "input": "",
+    "output": "This section outlines how industries apply Azure DevOps tools and methodologies to streamline their DevOps workflows and processes.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does the term 'DevSecOps' refer to, and where is it explained in the document?",
+    "input": "",
+    "output": "DevSecOps integrates security practices into DevOps workflows, and it is explained in detail starting on page 14, labeled 'What is DevSecOps?'",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the pros and cons of current DevOps utilization mentioned in the document?",
+    "input": "",
+    "output": "The document outlines the advantages and disadvantages of present-day DevOps adoption on page 15, under 'Present-Day Utilization Pros and Cons.'",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the document describe the future potential of DevOps?",
+    "input": "",
+    "output": "The future scope of DevOps is discussed on page 17, highlighting emerging trends and advancements in the field.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the purpose of the 'Conclusion' section in this PDF?",
+    "input": "",
+    "output": "The 'Conclusion' section on page 18 summarizes key insights and synthesizes the main points discussed throughout the document.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How did the agile methodology improve upon the waterfall model?",
+    "input": "",
+    "output": "Agile split development into sprints, allowed iterative testing, and enabled phased releases with critical features first.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why did DevOps become popular in software development?",
+    "input": "",
+    "output": "DevOps reduced delivery time by automating continuous development, integration, testing, deployment, and monitoring in one workflow.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What core phases does the DevOps lifecycle include?",
+    "input": "",
+    "output": "The DevOps lifecycle includes continuous development, integration, testing, deployment, and monitoring as unified processes.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevOps differ from traditional agile in terms of workflow?",
+    "input": "",
+    "output": "DevOps merges development and operations into a seamless, automated pipeline, whereas agile focuses on iterative sprints without full automation.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What additional focus does DevSecOps introduce to DevOps?",
+    "input": "",
+    "output": "DevSecOps integrates security practices throughout the DevOps lifecycle, ensuring continuous security alongside development and operations.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why did the waterfall model initially dominate software development?",
+    "input": "",
+    "output": "Its top-down, linear approach simplified planning by breaking development into distinct phases like requirements, design, and maintenance.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the primary goal of phased application releases in agile development?",
+    "input": "",
+    "output": "The goal is to deliver critical features first while allowing iterative improvements with each new release cycle.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does DevOps stand for and what is its primary purpose?",
+    "input": "",
+    "output": "DevOps stands for **Development + Operations** and unifies teams to manage the entire application lifecycle—from development to deployment—via automation, collaboration, and continuous processes.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevOps accelerate software delivery compared to traditional methods?",
+    "input": "",
+    "output": "DevOps automates integration, deployment, and monitoring, reducing manual bottlenecks and enabling faster iterations, updates, and releases—critical for staying competitive in fast-moving markets.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which key processes are included in the DevOps methodology?",
+    "input": "",
+    "output": "Core processes include **continuous integration**, deployment, monitoring, communication, and collaboration—all designed to streamline workflows and minimize errors.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why did businesses adopt DevOps to remain market leaders?",
+    "input": "",
+    "output": "Businesses realized they needed **rapid software updates** (like industrial automation) to match customer demands, improve operational efficiency, and outpace competitors in agility.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevOps leverage customer input to drive strategy?",
+    "input": "",
+    "output": "DevOps integrates customer feedback into development cycles, ensuring software evolves based on real-world usage, preferences, and market trends for better alignment with business goals.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What role does automation play in DevOps?",
+    "input": "",
+    "output": "Automation in DevOps handles repetitive tasks (e.g., testing, deployment) to reduce human error, speed up releases, and free teams to focus on innovation and problem-solving.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Who is the target audience for this whitepaper’s DevOps section?",
+    "input": "",
+    "output": "The whitepaper targets **readers seeking deeper insights** into application development processes and how DevOps revolutionized modern software delivery across industries.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why does DevOps focus on eliminating silos?",
+    "input": "",
+    "output": "DevOps removes silos to foster collaboration between developers and operations teams for smoother software releases aligned with business goals.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the primary goal of DevOps?",
+    "input": "",
+    "output": "DevOps aims to deliver high-quality, reliable software faster than traditional methods by streamlining processes.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How did Netflix’s daily updates influence DevOps?",
+    "input": "",
+    "output": "Netflix’s rapid updates exposed flaws in slow, monthly-deployment models, driving demand for faster, continuous software delivery.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What was the waterfall model’s biggest limitation?",
+    "input": "",
+    "output": "The waterfall model required months of testing before release, making it inflexible for frequent updates like Netflix’s daily content.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How did QA teams struggle under the waterfall model?",
+    "input": "",
+    "output": "QA teams had to guess test scenarios due to delayed releases, often missing critical defects until post-launch.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why did the waterfall model fail for Netflix’s needs?",
+    "input": "",
+    "output": "Its rigid, sequential steps couldn’t support Netflix’s daily content updates, requiring a more agile, iterative approach like DevOps.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What’s the key difference between DevOps and waterfall?",
+    "input": "",
+    "output": "DevOps emphasizes automation and collaboration for continuous delivery, while waterfall relies on linear, phase-based releases with no overlap.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What were the main challenges faced by QA teams under the traditional software development process?",
+    "input": "",
+    "output": "QA teams struggled to test every possible scenario due to limited time and resources, often relying on guesswork to uncover defects.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why did developers frequently face delays in the traditional software development workflow?",
+    "input": "",
+    "output": "Complexity and high defect rates forced developers to rush bug fixes, while QA delays caused management to postpone release dates repeatedly.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How did Netflix’s rapid updates contrast with the traditional software release cycle?",
+    "input": "",
+    "output": "Netflix deploys updates daily, unlike traditional models where releases happened monthly or less frequently, making slow cycles impractical for modern users.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What were the seven primary phases of the Waterfall Model?",
+    "input": "",
+    "output": "The Waterfall Model includes: Requirements, Design, Implementation, Verification, Testing, Deployment, and Maintenance in sequential order.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why did the Waterfall Model’s sequential approach hinder Netflix’s ability to innovate?",
+    "input": "",
+    "output": "Its rigid, linear phases forced long delays between development and release, preventing Netflix from adapting quickly to user demands or deploying updates frequently.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How did the QA team’s reliance on guesswork impact software quality?",
+    "input": "",
+    "output": "Guesswork in testing left critical defects unnoticed, leading to higher failure rates and requiring extensive post-release fixes, degrading overall software reliability.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What was the primary reason for postponing software releases in the Waterfall Model?",
+    "input": "",
+    "output": "The sheer volume of defects and the time-consuming nature of sequential testing phases forced management to delay releases repeatedly to ensure quality.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What was the primary challenge faced by QA teams in the Netflix software development example?",
+    "input": "",
+    "output": "QA teams struggled to test every possible scenario due to limited time, forcing them to rely on guesswork and report defects.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why did developers often rush bug fixes in the Netflix example?",
+    "input": "",
+    "output": "Developers had to quickly fix bugs and push updates to QA to keep the release timeline on track despite testing constraints.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How did stakeholder pressure impact the software release process in the Waterfall Model?",
+    "input": "",
+    "output": "Stakeholders pushed teams to extreme deadlines, forcing rollbacks or premature releases with frequent hotfixes and restarts.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What was the main flaw of the Waterfall Model’s approach to software stability?",
+    "input": "",
+    "output": "The model led to a cycle of releasing unstable software, requiring constant fixes between releases rather than long-term stability.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How did Agile address the inefficiencies of the Waterfall Model?",
+    "input": "",
+    "output": "Agile introduced iterative development, enabling faster, more efficient releases with fewer rollbacks and better long-term stability.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why did teams often delay software releases under the Waterfall Model?",
+    "input": "",
+    "output": "Complexity and high defect rates forced teams to request management approval for release postponements to avoid instability risks.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Agile improve software development compared to the waterfall model?",
+    "input": "",
+    "output": "Agile delivers work in small, regular increments, enabling faster, more efficient development with fewer rollbacks and continuous phase analysis.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What makes DevOps different from Agile in terms of structure?",
+    "input": "",
+    "output": "DevOps bridges development and operations, while Agile focuses on iterative project phases without addressing cross-functional integration.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Agile’s iterative approach help teams adapt quickly?",
+    "input": "",
+    "output": "Continuous analysis of phases allows developers to modify their approach dynamically, reducing rigid workflow constraints.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Is DevOps classified as a technology, process, or something else?",
+    "input": "",
+    "output": "DevOps is **none of the above**—it’s a cultural philosophy blending development, operations, and collaboration, not a fixed technology or process.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Is DevOps a technology, process, or cultural shift?",
+    "input": "",
+    "output": "DevOps is primarily a **cultural viewpoint**, though it also involves processes and mindset for faster software delivery.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevOps shorten the software development lifecycle?",
+    "input": "",
+    "output": "DevOps accelerates delivery by using **fast feedback loops** to frequently release features, updates, and fixes.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why did the Waterfall Model’s limitations contribute to DevOps’ emergence?",
+    "input": "",
+    "output": "The Waterfall Model was slow; DevOps addressed its inefficiencies by **reducing time gaps** between development and operations.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "When was the term 'DevOps' first coined, and what was its initial focus?",
+    "input": "",
+    "output": "The term emerged **2008–2009** to bridge the gap between **development and operations** teams.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which industry initially adopted DevOps, and why?",
+    "input": "",
+    "output": "Startups **popularized DevOps** early, as Gartner predicted its future due to its agility and efficiency benefits.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What role did Agile Infrastructure play in DevOps’ development?",
+    "input": "",
+    "output": "Agile Infrastructure helped **align DevOps** by enabling flexible, iterative workflows post-Waterfall model critiques.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevOps differ from traditional siloed development and operations?",
+    "input": "",
+    "output": "DevOps **eliminates silos** by integrating teams, processes, and tools for seamless collaboration and rapid iteration.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "When did DevOps start gaining significant traction among startups?",
+    "input": "",
+    "output": "DevOps became popular among startups between **2008 and 2009**, with Gartner predicting a promising future for it.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How did SAFe incorporate DevOps in the enterprise space?",
+    "input": "",
+    "output": "SAFe integrated DevOps by scaling its adoption across enterprises, embedding it into its framework to improve enterprise workflows.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What was the key shift in DevOps adoption by 2010–2015?",
+    "input": "",
+    "output": "By 2010–2015, DevOps became the standard for high-performing companies, replacing outdated methodologies as business demands evolved.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which additional functions were embedded into DevOps by 2018?",
+    "input": "",
+    "output": "Enterprises expanded DevOps to include **security (DevSecOps), privacy, policy, and DataOps** within their processes.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How is coding structured in the DevOps lifecycle?",
+    "input": "",
+    "output": "Coding follows client requirements precisely, ensuring alignment with project goals and delivering functional, compliant software.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does the term 'Units' refer to in software development as described here?",
+    "input": "",
+    "output": "'Units' are small, modular code fragments designed to break down larger codebases for clarity and maintainability.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How are code fragments organized in this development stage?",
+    "input": "",
+    "output": "Code is split into smaller, logical fragments called **Units**, like login or billing categories in a medical billing system.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What tools are used for building these code units?",
+    "input": "",
+    "output": "**Gradle** and **Maven** are the tools specified for compiling and building the individual code units.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which testing tools are mentioned for validating code units?",
+    "input": "",
+    "output": "**Pytest** and **Selenium** are the testing tools used to validate functionality across all code units.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does integration facilitate collaboration between teams?",
+    "input": "",
+    "output": "Integration connects the **development team** with the **operations team**, enabling seamless **CICD** workflows.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the purpose of splitting code into smaller units?",
+    "input": "",
+    "output": "Splitting code into smaller units improves **clarity**, **maintainability**, and **modularity** for easier debugging and updates.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the DevOps lifecycle help bridge the gap between development and operations teams?",
+    "input": "",
+    "output": "Integration in DevOps connects development and operations teams by automating code deployment and testing, enabling seamless collaboration and execution of CI/CD pipelines.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the key stages in the DevOps lifecycle as mentioned in the text?",
+    "input": "",
+    "output": "The stages include **Plan**, **Code**, **Build**, **Test**, **Operate**, **Release**, and **Deploy**—covering planning, development, compilation, testing, monitoring, and deployment.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is code divided into smaller units in the DevOps lifecycle?",
+    "input": "",
+    "output": "Code is split into smaller units (e.g., login or billing logic) to improve clarity, modularity, and easier testing, ensuring individual components function independently.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which tools are used for tracking project requirements and challenges in the DevOps planning phase?",
+    "input": "",
+    "output": "JIRA is the primary tool used during the **Plan** phase to document project requirements, challenges, timelines, and costs for all team members.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What role do Gradle and Maven play in the DevOps lifecycle?",
+    "input": "",
+    "output": "Gradle and Maven are build automation tools used in the **Build** phase to compile, package, and manage dependencies for code units efficiently.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the **Test** phase ensure code quality in DevOps?",
+    "input": "",
+    "output": "The **Test** phase involves running tests across all code units (e.g., using Pytest and Selenium) to detect and fix bugs before deployment, ensuring reliability.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What tools are used for version control and issue tracking in DevOps?",
+    "input": "",
+    "output": "Git is used for version control, while JIRA helps track issues, requirements, and project progress throughout the DevOps lifecycle.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the primary purpose of the **Plan** phase in DevOps?",
+    "input": "",
+    "output": "The **Plan** phase in DevOps discusses project requirements, challenges like timelines and costs, ensuring all team members understand project goals and constraints.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevOps break down code into smaller parts?",
+    "input": "",
+    "output": "DevOps splits code into smaller, modular units called *units* (e.g., login logic or billing categories) for clearer organization and maintenance.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What happens during the **Build** phase in DevOps?",
+    "input": "",
+    "output": "The **Build** phase compiles and packages the smaller code units (e.g., via **Gradle** or **Maven**) into executable components for further testing.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is testing critical in the DevOps lifecycle?",
+    "input": "",
+    "output": "Testing ensures all code units are bug-free; if issues are found, they’re fixed immediately before integration to maintain system reliability.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does the **Integrate** phase achieve in DevOps?",
+    "input": "",
+    "output": "The **Integrate** phase merges all code units, enabling seamless collaboration between developers and operations teams for **CI/CD** workflows.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which tools are used for automated testing in DevOps?",
+    "input": "",
+    "output": "Automated testing in DevOps often relies on **Pytest** (Python) and **Selenium** (web UI) to validate code functionality at scale.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the final step before deploying code in a DevOps pipeline?",
+    "input": "",
+    "output": "The final step before deployment is **integration**, where all tested code units are combined into a cohesive, production-ready release.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What tools are mentioned for testing in the DevOps lifecycle?",
+    "input": "",
+    "output": "The text lists **Pytest** and **Selenium** as tools for testing in the DevOps lifecycle.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is Git’s primary function in DevOps?",
+    "input": "",
+    "output": "Git is an **open-source version control system** that helps manage projects efficiently with speed and reliability.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Gradle differ from Git in the DevOps workflow?",
+    "input": "",
+    "output": "Gradle is an **automation tool** for building software (compiling, linking, packaging), while Git handles **version control and code tracking**.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which programming languages can Selenium test scripts be written in?",
+    "input": "",
+    "output": "Selenium supports test scripts in **Ruby, Java, NodeJS, PHP, Perl, Python, and C#**, among others.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Jenkins contribute to DevOps practices?",
+    "input": "",
+    "output": "Jenkins automates continuous integration and continuous delivery for projects across any platform as an open-source DevOps tool.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is containerization, and why is it beneficial?",
+    "input": "",
+    "output": "Containerization bundles an app and its dependencies into a single image for isolated execution on shared OS, enabling portability, lightweight operation, and automation.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Docker facilitate application deployment?",
+    "input": "",
+    "output": "Docker packages an application and its dependencies into containers, ensuring consistent performance across environments by isolating them in portable units.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why do QA teams use containers to replicate developer environments?",
+    "input": "",
+    "output": "Containers allow QA teams to run identical environments as developers, ensuring consistent testing conditions for applications with bundled dependencies.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What role does Kubernetes play in managing containerized workloads?",
+    "input": "",
+    "output": "Kubernetes schedules containers across compute clusters and manages workloads to ensure they execute as intended, integrating seamlessly with cloud providers.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is Maven primarily used for in project management?",
+    "input": "",
+    "output": "Maven is an open-source tool for building, publishing, and deploying multiple projects efficiently, improving project management and automation.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does containerization differ from traditional virtualization?",
+    "input": "",
+    "output": "Containerization bundles only the app and dependencies into lightweight containers sharing the host OS, unlike virtualization which isolates entire OS instances.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is Kubernetes, and how does it relate to container management?",
+    "input": "",
+    "output": "Kubernetes is an open-source system that schedules containers onto compute clusters and ensures workloads run as intended, supporting multi-cloud environments.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevOps contribute to business outcomes through speed?",
+    "input": "",
+    "output": "DevOps accelerates development lifecycles by enabling rapid innovation, adapting to market changes, and boosting operational effectiveness for better business results.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the key benefits of using Maven in DevOps workflows?",
+    "input": "",
+    "output": "Maven automates building, publishing, and deploying projects, reducing manual effort and ensuring consistency across development lifecycle stages.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Kubernetes integrate with cloud providers?",
+    "input": "",
+    "output": "Kubernetes works seamlessly with all major cloud providers, enabling multi-container orchestration and workload management across hybrid or cloud-native environments.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What role does DevOps play in adjusting to market shifts?",
+    "input": "",
+    "output": "DevOps enables organizations to quickly adapt their development processes to shifting market needs, fostering agility and responsiveness in product delivery.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevOps help organizations accelerate their development lifecycle?",
+    "input": "",
+    "output": "DevOps enables rapid innovation, quick adjustments to market shifts, and boosts efficiency, delivering measurable business outcomes.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevOps improve collaboration between teams?",
+    "input": "",
+    "output": "DevOps fosters collaboration by integrating development and operations teams, ensuring shared accountability and streamlined workflows.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevOps enhance security through automation?",
+    "input": "",
+    "output": "Automation integrates security testing and compliance checks, enabling real-time tracking of violations and consistent policy enforcement.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is scalability improved in DevOps environments?",
+    "input": "",
+    "output": "Automation and consistency reduce risks across development, testing, and production, making it easier to scale operations efficiently.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What real-time insights does monitoring provide in DevOps?",
+    "input": "",
+    "output": "Monitoring offers live performance data, ensuring end-users experience consistent quality while identifying issues promptly.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the primary benefits of using cloud computing for businesses?",
+    "input": "",
+    "output": "Cloud computing reduces expenses, overheads, and provides robust security, making it a cost-effective and scalable primary source for businesses.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Microsoft Azure help developers scale applications?",
+    "input": "",
+    "output": "Microsoft Azure allows developers to scale applications dynamically based on user requirements, ensuring flexibility and efficiency in performance.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What operating systems and tools is Azure compatible with?",
+    "input": "",
+    "output": "Azure is compatible with all major operating systems, programming languages, frameworks, and development tools, enhancing its versatility.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Cloud Explorer for VS integrate with Azure?",
+    "input": "",
+    "output": "Cloud Explorer for VS enables developers to directly identify and manage Microsoft Azure resources from within the Visual Studio IDE.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is Cloud Explorer for VS primarily used for?",
+    "input": "",
+    "output": "Cloud Explorer for VS identifies Microsoft Azure resources directly within the Visual Studio IDE.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Azure Blob Studio assist developers?",
+    "input": "",
+    "output": "Azure Blob Studio helps manage Azure blob storage by creating containers, retrieving URLs, and handling blobs efficiently.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What benefits does Azure Grid provide for developers?",
+    "input": "",
+    "output": "Azure Grid improves code definition accessibility, grid setup, and data allocation per node, offering better control via a WPF client.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is Docker recommended for Microsoft Azure developers?",
+    "input": "",
+    "output": "Docker is the preferred tool for creating, managing, and deploying application containers, fully supported by Microsoft Azure.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the purpose of Microsoft Azure Storage Connected Services?",
+    "input": "",
+    "output": "It provides design-time tools to configure Azure storage services and generate code for service consumption.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which Azure tools specifically support DevOps workflows?",
+    "input": "",
+    "output": "Azure Ping and Azure Storage Connected Services are key tools that integrate with DevOps environments.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What client application is used to manage Azure Grid controls?",
+    "input": "",
+    "output": "Azure Grid controls are managed through a WPF client application for enhanced user interaction.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is Azure Ping, and how does it function in a DevOps workflow?",
+    "input": "",
+    "output": "Azure Ping is a Windows Service tool that boosts developer productivity by monitoring Azure Storage locally, ensuring real-time oversight of storage resources.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Cloud Explorer for VS integrate with Visual Studio?",
+    "input": "",
+    "output": "Cloud Explorer for VS lets developers directly identify and manage Microsoft Azure resources *within* the Visual Studio IDE, streamlining cloud operations.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What role does Azure Ping play in monitoring Azure Storage?",
+    "input": "",
+    "output": "Azure Ping acts as a utility extension running as a local Windows Service to continuously track and report on Azure Storage status for proactive oversight.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Azure Grid facilitate data allocation in distributed environments?",
+    "input": "",
+    "output": "Azure Grid automates code definition and grid setup, ensuring data is dynamically allocated to nodes, improving scalability and performance in distributed systems.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is Docker’s primary role in modern application development?",
+    "input": "",
+    "output": "Docker is the recommended tool for creating, managing, and deploying application containers, fully supported by Microsoft Azure.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Azure support Docker in its ecosystem?",
+    "input": "",
+    "output": "Microsoft Azure fully supports Docker as a tool for containerization, enabling seamless integration within its cloud platform.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is DevSecOps necessary in modern software development?",
+    "input": "",
+    "output": "It integrates security into every step of DevOps workflows—CI/CD—to address vulnerabilities as application complexity grows.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is a key challenge addressed by DevSecOps?",
+    "input": "",
+    "output": "It mitigates security risks by automating security checks in DevOps pipelines, reducing vulnerabilities in scaled, complex applications.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why do traditional security tools struggle in DevOps environments?",
+    "input": "",
+    "output": "They fail to adapt to automated CI/CD pipelines, leaving gaps as applications scale and security needs evolve dynamically.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevSecOps integrate security into the software development lifecycle?",
+    "input": "",
+    "output": "DevSecOps embeds security verification into continuous integration, delivery, and deployment stages, ensuring security is part of every development step rather than an afterthought.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why do traditional security tools often fail to meet DevSecOps needs?",
+    "input": "",
+    "output": "Traditional security tools were not designed for automated, fast-paced DevOps pipelines, making them inadequate for embedding security into continuous workflows.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevSecOps address the growing complexity of application code?",
+    "input": "",
+    "output": "DevSecOps shifts security checks into every development phase, reducing vulnerabilities by addressing risks early as code scales and becomes more complex.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the primary goal of integrating operational security audits into DevSecOps?",
+    "input": "",
+    "output": "The goal is to ensure security is continuously validated throughout the development lifecycle, catching flaws before deployment rather than after.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is security verification in DevSecOps described as an ‘integral part’ of development?",
+    "input": "",
+    "output": "It means security checks are automated and embedded into CI/CD pipelines, making them as routine as coding and testing, not an optional final step.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevSecOps help mitigate the risk of security breaches caused by code complexity?",
+    "input": "",
+    "output": "By embedding security testing early, DevSecOps reduces vulnerabilities that arise from larger, more complex codebases before they escalate into breaches.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What teams are involved in implementing DevSecOps security best practices?",
+    "input": "",
+    "output": "Both *developers* and *operations teams* collaborate to embed security practices throughout the development lifecycle.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevSecOps reduce vulnerabilities in application code?",
+    "input": "",
+    "output": "By introducing security *continuously* across the software development lifecycle, minimizing the attack surface for flaws.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What tools/processes are used to automate security checks in DevSecOps?",
+    "input": "",
+    "output": "Automated tools, processes, and security controls—like audits and testing—are embedded *at every DevOps workflow stage* to validate security.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is DevSecOps often called a ‘shift-left’ approach?",
+    "input": "",
+    "output": "It shifts security responsibilities *earlier* in the development cycle (leftward), catching issues sooner rather than late-stage fixes.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevOps improve developer productivity?",
+    "input": "",
+    "output": "DevOps boosts productivity by simplifying processes and limiting focus areas, allowing developers to work efficiently on specific tasks.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the key benefits of having a motivated and efficient workforce in DevOps?",
+    "input": "",
+    "output": "A motivated workforce boosts deployment success rates, improves product quality, enhances support flexibility, and reduces product failures.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the cyclic approach in DevOps contribute to team improvement?",
+    "input": "",
+    "output": "The cyclic approach acts as a feedback system, keeping teams focused on continuous self-improvement, creating a mutually beneficial scenario.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the primary challenge of testing infrastructure in a cloud-based DevOps environment?",
+    "input": "",
+    "output": "Testing in cloud environments is complex due to the need for deep knowledge of integration and orchestration workflows.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How can organizations mitigate the risks of outsourcing DevOps operations?",
+    "input": "",
+    "output": "Organizations must enforce fault tolerance, automate testing, and ensure a highly skilled engineering team to reduce human error risks.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is a mindset shift necessary for successful DevOps adoption?",
+    "input": "",
+    "output": "A mindset shift ensures teams understand DevOps requirements and limitations, balancing speed with security and accountability.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the key challenges organizations face when implementing DevOps in legacy systems?",
+    "input": "",
+    "output": "Organizations struggle with recruiting skilled DevOps engineers, high hardware/software costs, and potential downtime during transitions.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is recruiting the right talent difficult when transitioning to DevOps?",
+    "input": "",
+    "output": "DevOps requires specialized skills in engineering, development, and operations, making it hard to find the right expertise quickly.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevOps impact organizational culture?",
+    "input": "",
+    "output": "DevOps drives a significant cultural shift by accelerating innovation and fostering collaboration between development and operations teams.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What risks come with moving away from existing tools during DevOps adoption?",
+    "input": "",
+    "output": "Organizations risk downtime and operational disruptions if they fail to manage the transition smoothly to new DevOps tools.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevOps help companies stay competitive?",
+    "input": "",
+    "output": "DevOps enables faster innovation, helping companies release updates quickly and outpace competitors in digital transformation.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is downtime a concern when transitioning to DevOps?",
+    "input": "",
+    "output": "Downtime occurs if legacy systems aren’t properly integrated or if teams lack expertise, disrupting business operations temporarily.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevOps help IT operations in the banking sector?",
+    "input": "",
+    "output": "DevOps enables banking to comply with PCI DSS regulations while securely managing customer data through streamlined feedback loops and frequent software releases.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the key benefits of DevOps for healthcare data management?",
+    "input": "",
+    "output": "DevOps improves healthcare data management by creating efficient pipelines for sensitive data like medical records, wearables, and insurance claims, aiding audit compliance.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which industries benefit most from DevOps for inventory management?",
+    "input": "",
+    "output": "DevOps streamlines operations across sales, marketing, customer service, IT, project management, and HR to reduce timeframes for inventory-related activities.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevOps contribute to faster software releases in banking?",
+    "input": "",
+    "output": "DevOps provides banking with automated feedback loops, allowing them to deploy banking applications more frequently and improve user experience efficiently.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What types of sensitive data does DevOps handle in healthcare?",
+    "input": "",
+    "output": "DevOps manages medical device test reports, patient lab reports, electronic health records, wearable data, and insurance claims securely.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is compliance critical for DevOps in banking and healthcare?",
+    "input": "",
+    "output": "Compliance ensures protection of confidential data (PCI DSS in banking, federal laws in healthcare) while maintaining audit trails for regulatory adherence.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does DevOps reduce operational time across enterprise-wide processes?",
+    "input": "",
+    "output": "DevOps enforces standardized rules and automation, cutting time for tasks in sales, HR, IT, and quality assurance through streamlined workflows.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How has DevOps influenced cloud-based application development?",
+    "input": "",
+    "output": "DevOps provides a structured framework for designing cloud applications, ensuring scalability, reliability, and seamless integration across development and deployment phases.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does the phrase 'spread over a large area like a forest fire' signify about DevOps advancements?",
+    "input": "",
+    "output": "It highlights rapid, widespread growth in DevOps research and tool development, creating unprecedented opportunities and challenges across industries.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the purpose of the referenced IEEE Software article on DevOps?",
+    "input": "",
+    "output": "The article provides foundational insights into DevOps principles, serving as a comprehensive guide for professionals considering its adoption or implementation.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the primary focus of the IEEE Software article by Ebert et al. on DevOps?",
+    "input": "",
+    "output": "The article discusses DevOps principles, methodologies, and their role in modern software development workflows.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is containerization, and why is it relevant to DevOps?",
+    "input": "",
+    "output": "Containerization packages software and dependencies into isolated units (containers) for consistent deployment across environments, improving DevOps efficiency.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does Check Point Software define container security?",
+    "input": "",
+    "output": "Container security involves protecting containers from vulnerabilities, unauthorized access, and ensuring secure runtime environments during deployment.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is Azure DevOps, and why is it recommended for teams?",
+    "input": "",
+    "output": "Azure DevOps is Microsoft’s platform for CI/CD, collaboration, and project management, enabling streamlined software delivery and automation.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the key steps to building a DevOps pipeline, according to Eyal Katz?",
+    "input": "",
+    "output": "Katz outlines foundational steps like automation, integration, monitoring, and continuous delivery to optimize software development workflows.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is DevOps considered essential for modern software teams?",
+    "input": "",
+    "output": "DevOps bridges development and operations, accelerating delivery, improving collaboration, and enhancing scalability for faster innovation.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the historical significance of DevOps, as per KnowledgeHut?",
+    "input": "",
+    "output": "DevOps evolved from agile methodologies and automation trends, merging software development and IT operations for seamless workflows.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does NearForm emphasize the importance of getting DevOps right?",
+    "input": "",
+    "output": "NearForm highlights that proper DevOps implementation ensures reliability, security, and efficiency in software development and deployment cycles.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What specific disclaimers does Dell Technologies include regarding the accuracy, completeness, and potential limitations of the information in this publication, including legal protections and user responsibilities?",
+    "input": "",
+    "output": "Dell Technologies’ disclaimers state that the information is provided ‘as-is’ and ‘for informational purposes only,’ with no warranties—express or implied—regarding accuracy, completeness, or fitness for a particular purpose (Section 1, Legal Notice). It explicitly excludes liability for errors, omissions, or damages arising from reliance on the content, while encouraging users to verify technical specifications independently. Additionally, Dell reserves the right to update or modify the publication without prior notice, and users must comply with applicable laws and Dell’s terms of service.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What legal protections does Dell Technologies offer for the information in this publication?",
+    "input": "",
+    "output": "Dell Technologies disclaims implied warranties of merchantability or fitness for a particular purpose.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Who owns the trademarks mentioned in this publication?",
+    "input": "",
+    "output": "Dell and other trademarks belong to Dell Inc. or its subsidiaries; other trademarks belong to their respective owners.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does Dell Technologies’ disclaimer imply about the reliability of the publication’s content?",
+    "input": "",
+    "output": "It implies the content is not guaranteed reliable or suitable for specific purposes without additional verification.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  }
+]

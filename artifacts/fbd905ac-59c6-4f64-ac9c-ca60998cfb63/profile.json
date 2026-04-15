@@ -1,0 +1,368 @@
+{
+  "job_metadata": {
+    "job_id": "fbd905ac-59c6-4f64-ac9c-ca60998cfb63",
+    "created_at": "2026-03-31T15:59:13.480163Z",
+    "total_files": 1,
+    "status": "success"
+  },
+  "per_file": [
+    {
+      "metadata": {
+        "filename": "marketing_campaign.csv",
+        "file_kind": "csv",
+        "size_bytes": 220188,
+        "status": "success",
+        "duration_ms": 4864.06
+      },
+      "profile": {
+        "file_kind": "csv",
+        "metadata": {
+          "filename": "marketing_campaign.csv",
+          "size_bytes": 220188,
+          "row_count": 2240,
+          "column_count": 1,
+          "delimiter": ",",
+          "encoding": "ascii"
+        },
+        "quality_checks": {
+          "duplicate_row_ratio": 0.0,
+          "likely_id_columns": [
+            "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse"
+          ],
+          "possible_target_candidates": [],
+          "high_null_columns": [],
+          "near_constant_columns": []
+        },
+        "columns": [
+          {
+            "name": "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse",
+            "inferred_type": "String",
+            "null_ratio": 0.0,
+            "unique_ratio": 1.0,
+            "numeric_stats": null
+          }
+        ],
+        "samples": {
+          "random_rows_seed": 42,
+          "rows": [
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "1440\t1978\t2n Cycle\tTogether\t52513\t0\t0\t04-09-2012\t84\t367\t17\t241\t104\t188\t232\t2\t9\t5\t9\t7\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "6969\t1982\tGraduation\tTogether\t50272\t1\t0\t07-08-2013\t75\t99\t13\t66\t43\t8\t4\t3\t4\t1\t5\t7\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "2736\t1978\tGraduation\tMarried\t73807\t0\t1\t02-01-2013\t88\t366\t124\t156\t71\t78\t54\t2\t5\t5\t11\t2\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "9916\t1954\tGraduation\tMarried\t38998\t1\t1\t03-11-2012\t92\t34\t1\t14\t0\t0\t5\t3\t2\t0\t3\t8\t0\t0\t0\t0\t0\t1\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "10477\t1973\tPhD\tTogether\t39435\t1\t0\t06-08-2013\t16\t71\t0\t18\t0\t0\t13\t1\t3\t1\t2\t7\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "8749\t1984\tGraduation\tTogether\t37235\t1\t0\t01-02-2014\t68\t20\t2\t9\t4\t6\t20\t1\t1\t1\t2\t4\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "10983\t1952\tGraduation\tTogether\t75278\t0\t0\t29-01-2013\t17\t304\t98\t230\t150\t74\t74\t1\t6\t3\t13\t3\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "1065\t1963\tGraduation\tSingle\t80695\t0\t0\t29-12-2013\t85\t557\t129\t984\t193\t37\t18\t1\t5\t8\t5\t2\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "1581\t1980\tGraduation\tMarried\t37406\t1\t0\t10-10-2013\t18\t2\t0\t8\t2\t2\t3\t1\t1\t0\t2\t8\t0\t0\t0\t0\t0\t0\t3\t11\t1"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "2686\t1969\tBasic\tTogether\t22390\t0\t0\t21-10-2013\t49\t0\t1\t4\t15\t1\t5\t1\t1\t0\t2\t7\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "810\t1975\tGraduation\tMarried\t74190\t0\t1\t12-05-2014\t49\t151\t81\t86\t168\t91\t64\t2\t4\t2\t11\t2\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "544\t1954\tGraduation\tMarried\t62820\t0\t0\t11-05-2013\t51\t398\t61\t265\t138\t61\t53\t1\t3\t4\t6\t1\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "7998\t1958\tGraduation\tTogether\t28087\t1\t1\t11-12-2012\t77\t53\t8\t17\t13\t0\t21\t3\t2\t2\t2\t7\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "3712\t1959\tGraduation\tDivorced\t52332\t0\t0\t28-08-2013\t63\t212\t5\t33\t7\t0\t2\t1\t3\t2\t6\t4\t0\t1\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "4654\t1992\tGraduation\tTogether\t75114\t0\t0\t07-11-2013\t40\t571\t12\t523\t63\t60\t24\t1\t3\t10\t5\t2\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "833\t1955\tMaster\tMarried\t38452\t1\t1\t30-03-2014\t62\t56\t0\t14\t0\t0\t2\t3\t3\t0\t3\t7\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "3921\t1952\t2n Cycle\tWidow\t28457\t0\t0\t28-10-2012\t96\t24\t1\t108\t29\t29\t14\t1\t4\t1\t4\t8\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "8268\t1961\tPhD\tMarried\t\t0\t1\t11-07-2013\t23\t352\t0\t27\t10\t0\t15\t3\t6\t1\t7\t6\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "10641\t1978\tGraduation\tSingle\t7500\t1\t1\t27-12-2012\t5\t6\t5\t4\t13\t4\t25\t4\t2\t1\t3\t6\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "7290\t1985\tGraduation\tSingle\t70596\t0\t0\t05-10-2012\t68\t347\t44\t534\t17\t0\t26\t1\t3\t5\t12\t2\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "1729\t1961\tPhD\tTogether\t66426\t0\t1\t02-10-2013\t14\t1043\t24\t97\t32\t24\t157\t2\t3\t5\t10\t6\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "1403\t1975\t2n Cycle\tTogether\t34984\t1\t1\t06-09-2012\t40\t8\t4\t15\t3\t5\t3\t2\t1\t0\t3\t7\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "4406\t1970\tGraduation\tTogether\t67419\t0\t1\t16-01-2013\t29\t846\t84\t352\t91\t56\t42\t4\t9\t4\t8\t5\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "4088\t1962\tPhD\tTogether\t31497\t0\t1\t06-12-2012\t22\t108\t1\t28\t13\t1\t4\t2\t3\t1\t4\t8\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "9860\t1959\tGraduation\tTogether\t44911\t0\t1\t15-03-2013\t11\t159\t0\t22\t2\t1\t31\t3\t4\t1\t4\t7\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "11191\t1986\tGraduation\tDivorced\t41411\t0\t0\t07-12-2013\t11\t37\t32\t38\t11\t3\t18\t1\t2\t1\t4\t6\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "3933\t1980\tGraduation\tTogether\t44010\t1\t0\t13-10-2012\t46\t186\t36\t234\t86\t72\t48\t6\t10\t2\t6\t9\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "6292\t1986\tPhD\tMarried\t82333\t0\t0\t30-03-2013\t60\t1311\t0\t359\t46\t89\t17\t1\t4\t3\t10\t2\t0\t0\t1\t0\t0\t0\t3\t11\t1"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "2292\t1985\tGraduation\tSingle\t22327\t1\t0\t02-08-2013\t94\t5\t4\t8\t2\t0\t5\t1\t1\t0\t3\t5\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "8514\t1976\tGraduation\tTogether\t29478\t1\t0\t17-01-2014\t59\t8\t0\t7\t3\t1\t1\t1\t1\t0\t3\t6\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "7264\t1978\t2n Cycle\tSingle\t52195\t2\t1\t12-05-2014\t2\t12\t0\t4\t0\t0\t1\t1\t1\t0\t2\t8\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "574\t1964\tGraduation\tMarried\t42523\t0\t0\t23-04-2014\t96\t14\t36\t11\t3\t26\t35\t1\t1\t1\t4\t2\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "8286\t1965\tPhD\tTogether\t51717\t0\t1\t20-08-2013\t55\t98\t1\t17\t0\t1\t5\t1\t3\t0\t4\t7\t0\t1\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "10928\t1958\tGraduation\tTogether\t66886\t0\t1\t16-09-2013\t28\t315\t4\t62\t41\t31\t146\t2\t7\t1\t7\t5\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "5959\t1968\tGraduation\tSingle\t35893\t1\t1\t15-10-2012\t80\t158\t0\t23\t0\t0\t18\t6\t3\t1\t5\t8\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "9242\t1990\tGraduation\tSingle\t64509\t0\t0\t17-08-2013\t19\t836\t185\t575\t24\t25\t77\t1\t6\t3\t9\t4\t1\t0\t0\t0\t0\t0\t3\t11\t1"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "2694\t1967\tGraduation\tMarried\t42664\t0\t1\t18-03-2014\t44\t21\t0\t3\t0\t0\t0\t1\t1\t0\t3\t6\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "7922\t1951\tPhD\tSingle\t64950\t0\t1\t12-08-2012\t29\t819\t0\t72\t12\t0\t63\t2\t11\t2\t10\t7\t0\t1\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "2740\t1958\tPhD\tWidow\t33438\t1\t1\t22-09-2013\t81\t62\t1\t16\t3\t2\t6\t4\t2\t1\t4\t5\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "8439\t1964\tGraduation\tTogether\t63404\t0\t2\t06-06-2014\t97\t734\t26\t70\t11\t44\t17\t2\t6\t3\t4\t4\t0\t0\t0\t1\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "4385\t1981\tPhD\tSingle\t36038\t1\t0\t31-05-2013\t82\t23\t0\t15\t0\t2\t7\t2\t3\t0\t3\t6\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "7422\t1987\tGraduation\tSingle\t46923\t1\t0\t22-08-2012\t90\t85\t44\t54\t102\t78\t6\t3\t5\t1\t7\t7\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "2875\t1978\tGraduation\tMarried\t67023\t0\t0\t04-03-2014\t93\t444\t44\t382\t11\t8\t17\t1\t3\t7\t13\t2\t0\t0\t0\t0\t0\t1\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "873\t1949\tMaster\tMarried\t62845\t1\t1\t01-10-2012\t3\t1099\t0\t45\t0\t0\t34\t11\t3\t4\t10\t8\t0\t1\t0\t0\t0\t0\t3\t11\t1"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "5885\t1973\t2n Cycle\tMarried\t35688\t2\t1\t22-08-2012\t94\t73\t3\t90\t12\t1\t32\t7\t4\t1\t4\t8\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "10031\t1976\tPhD\tMarried\t16927\t1\t1\t10-02-2013\t50\t20\t2\t23\t3\t1\t4\t5\t3\t0\t4\t8\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "10133\t1970\tGraduation\tSingle\t93790\t0\t0\t12-02-2014\t16\t1302\t68\t731\t89\t114\t45\t0\t6\t7\t12\t2\t0\t1\t1\t1\t0\t0\t3\t11\t1"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "6197\t1962\tPhD\tSingle\t27238\t1\t1\t20-04-2013\t39\t37\t0\t17\t0\t0\t3\t3\t3\t0\t3\t9\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "1351\t1956\tMaster\tTogether\t58656\t0\t1\t20-09-2012\t25\t962\t12\t194\t16\t24\t12\t4\t7\t8\t13\t6\t0\t0\t1\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "5253\t1956\tMaster\tTogether\t54603\t1\t1\t09-07-2013\t85\t145\t13\t46\t17\t2\t4\t6\t4\t2\t4\t7\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "8230\t1980\tGraduation\tMarried\t33228\t1\t0\t23-01-2014\t28\t22\t2\t31\t7\t4\t5\t1\t2\t0\t3\t7\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "5025\t1979\tGraduation\tSingle\t48526\t1\t0\t24-12-2013\t32\t23\t17\t23\t43\t20\t9\t1\t2\t1\t4\t3\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "4998\t1962\tGraduation\tTogether\t76081\t0\t0\t23-05-2014\t85\t292\t30\t415\t63\t33\t200\t1\t4\t5\t4\t2\t0\t0\t0\t1\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "9166\t1968\tGraduation\tMarried\t63967\t0\t1\t09-08-2013\t57\t387\t84\t141\t73\t35\t162\t3\t4\t4\t12\t2\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "5229\t1969\tPhD\tTogether\t54132\t0\t1\t16-02-2014\t81\t30\t1\t8\t0\t0\t3\t1\t1\t0\t3\t7\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "456\t1986\t2n Cycle\tMarried\t7500\t1\t0\t07-02-2013\t96\t1\t11\t5\t4\t6\t9\t2\t2\t0\t3\t8\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "6912\t1967\tPhD\tMarried\t63246\t0\t2\t20-08-2013\t60\t593\t30\t91\t29\t22\t7\t1\t6\t3\t12\t4\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "3225\t1984\tMaster\tMarried\t42207\t1\t0\t01-04-2013\t71\t116\t11\t72\t3\t17\t46\t4\t4\t1\t5\t6\t1\t0\t0\t0\t0\t0\t3\t11\t1"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "2849\t1979\tGraduation\tSingle\t60474\t0\t1\t01-04-2013\t25\t265\t199\t303\t234\t9\t170\t7\t10\t2\t12\t7\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "9733\t1978\tBasic\tTogether\t24882\t1\t0\t09-09-2012\t52\t1\t4\t10\t29\t0\t36\t1\t1\t1\t2\t6\t1\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "2939\t1970\tMaster\tTogether\t79419\t0\t0\t22-06-2014\t96\t751\t127\t687\t20\t15\t31\t1\t4\t6\t4\t2\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "3520\t1990\tMaster\tSingle\t91172\t0\t0\t27-03-2013\t94\t162\t28\t818\t0\t28\t56\t0\t4\t3\t7\t3\t1\t0\t1\t1\t1\t0\t3\t11\t1"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "8780\t1950\tPhD\tTogether\t59292\t0\t1\t13-06-2013\t71\t378\t14\t68\t19\t14\t14\t2\t3\t5\t8\t3\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "1515\t1975\tMaster\tTogether\t34176\t0\t1\t22-01-2014\t9\t11\t2\t7\t4\t2\t2\t1\t1\t0\t3\t3\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "5667\t1964\tPhD\tMarried\t60896\t0\t1\t11-10-2012\t90\t1013\t30\t399\t60\t46\t153\t3\t9\t10\t4\t6\t0\t0\t0\t0\t0\t0\t3\t11\t1"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "8204\t1971\t2n Cycle\tMarried\t78041\t0\t0\t16-12-2012\t93\t482\t35\t553\t72\t160\t17\t1\t4\t4\t9\t2\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "1384\t1992\tBasic\tMarried\t17256\t1\t0\t23-11-2013\t10\t6\t4\t14\t8\t8\t22\t2\t2\t1\t2\t8\t1\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "2225\t1977\tGraduation\tDivorced\t82582\t0\t0\t07-06-2014\t54\t510\t120\t550\t156\t40\t241\t1\t4\t9\t7\t1\t1\t0\t0\t1\t0\t0\t3\t11\t1"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "9624\t1958\tPhD\tTogether\t65488\t0\t0\t13-06-2014\t46\t603\t45\t207\t36\t18\t54\t1\t3\t4\t6\t1\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "10991\t1960\tMaster\tMarried\t89058\t0\t0\t07-12-2012\t18\t454\t194\t106\t31\t22\t43\t1\t5\t4\t4\t2\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "2075\t1969\tGraduation\tMarried\t72460\t0\t0\t14-11-2013\t56\t377\t10\t540\t80\t30\t10\t1\t3\t5\t7\t1\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "4548\t1981\tGraduation\tSingle\t41967\t1\t1\t23-11-2013\t66\t23\t4\t10\t0\t2\t15\t1\t1\t0\t3\t4\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "5138\t1950\tGraduation\tTogether\t28320\t0\t1\t14-01-2013\t68\t19\t1\t14\t3\t2\t4\t1\t1\t0\t3\t8\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "2061\t1955\tGraduation\tMarried\t50737\t0\t1\t11-05-2013\t61\t78\t0\t11\t0\t0\t10\t1\t2\t0\t4\t6\t0\t1\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "10642\t1989\tGraduation\tSingle\t30279\t1\t0\t30-12-2012\t13\t10\t4\t14\t4\t4\t1\t1\t1\t0\t3\t8\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "6730\t1954\tGraduation\tMarried\t38998\t1\t1\t03-11-2012\t92\t34\t1\t14\t0\t0\t5\t3\t2\t0\t3\t8\t0\t0\t0\t0\t0\t1\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "3120\t1981\tGraduation\tTogether\t38547\t1\t0\t28-08-2013\t49\t6\t1\t10\t0\t1\t4\t1\t1\t0\t2\t8\t0\t0\t0\t0\t0\t1\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "1272\t1965\tMaster\tSingle\t55250\t0\t1\t21-10-2012\t49\t664\t58\t83\t32\t0\t66\t4\t7\t5\t10\t5\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "9303\t1976\tGraduation\tMarried\t5305\t0\t1\t30-07-2013\t12\t12\t4\t7\t1\t3\t5\t0\t1\t0\t0\t13\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "1911\t1987\tGraduation\tTogether\t67430\t0\t0\t05-09-2012\t6\t595\t97\t291\t127\t133\t121\t1\t11\t5\t12\t6\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "9451\t1965\tGraduation\tMarried\t73538\t0\t1\t25-11-2012\t92\t811\t76\t428\t99\t137\t107\t3\t10\t4\t9\t7\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "4988\t1948\tPhD\tMarried\t34469\t1\t1\t04-05-2014\t58\t19\t6\t20\t0\t5\t12\t3\t1\t1\t4\t4\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "498\t1970\tGraduation\tSingle\t30015\t1\t0\t02-02-2014\t28\t25\t0\t22\t2\t3\t5\t2\t1\t0\t4\t5\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "9153\t1964\tPhD\tMarried\t59304\t0\t1\t29-07-2013\t81\t418\t61\t428\t80\t51\t10\t3\t7\t8\t10\t5\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "8690\t1962\tGraduation\tMarried\t86111\t0\t0\t19-04-2013\t73\t399\t28\t756\t36\t40\t126\t1\t5\t7\t10\t2\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "2569\t1987\tGraduation\tMarried\t17323\t0\t0\t10-10-2012\t38\t3\t14\t17\t6\t1\t5\t1\t1\t0\t3\t8\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "2174\t1954\tGraduation\tSingle\t46344\t1\t1\t08-03-2014\t38\t11\t1\t6\t2\t1\t6\t2\t1\t1\t2\t5\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "5121\t1977\tGraduation\tSingle\t56628\t0\t1\t21-03-2014\t30\t479\t5\t82\t7\t17\t171\t2\t7\t6\t5\t5\t1\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "9121\t1972\tGraduation\tMarried\t80134\t1\t0\t20-05-2013\t40\t1218\t16\t272\t104\t0\t80\t2\t5\t3\t6\t6\t0\t1\t1\t1\t0\t0\t3\t11\t1"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "5868\t1980\tGraduation\tMarried\t19107\t1\t0\t22-08-2013\t49\t2\t4\t9\t10\t5\t16\t2\t1\t0\t3\t7\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "4198\t1965\tGraduation\tTogether\t29672\t1\t1\t12-03-2013\t6\t9\t1\t3\t0\t4\t8\t1\t0\t0\t3\t6\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "2579\t1957\tGraduation\tMarried\t71113\t0\t1\t17-12-2013\t95\t495\t33\t255\t11\t33\t8\t4\t6\t7\t9\t4\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "4676\t1951\tMaster\tWidow\t73705\t0\t2\t05-03-2014\t86\t612\t91\t520\t258\t107\t107\t2\t9\t6\t8\t5\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "4345\t1964\t2n Cycle\tSingle\t\t1\t1\t12-01-2014\t49\t5\t1\t9\t2\t0\t4\t1\t1\t0\t2\t7\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "4796\t1952\tGraduation\tDivorced\t49638\t0\t1\t19-04-2014\t71\t18\t10\t3\t3\t5\t0\t1\t1\t0\t3\t2\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "8595\t1973\tGraduation\tWidow\t42429\t0\t1\t11-02-2014\t99\t55\t0\t6\t2\t0\t4\t2\t1\t1\t3\t5\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "9707\t1969\tPhD\tMarried\t55212\t0\t1\t23-11-2012\t65\t1103\t0\t45\t0\t0\t34\t3\t4\t2\t11\t8\t0\t1\t0\t0\t1\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "6097\t1959\tGraduation\tSingle\t50664\t1\t1\t16-01-2013\t64\t313\t8\t104\t6\t4\t126\t9\t8\t1\t6\t9\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "4477\t1958\tGraduation\tTogether\t69096\t0\t1\t27-09-2013\t4\t247\t49\t159\t7\t82\t109\t1\t5\t2\t10\t4\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            },
+            {
+              "ID\tYear_Birth\tEducation\tMarital_Status\tIncome\tKidhome\tTeenhome\tDt_Customer\tRecency\tMntWines\tMntFruits\tMntMeatProducts\tMntFishProducts\tMntSweetProducts\tMntGoldProds\tNumDealsPurchases\tNumWebPurchases\tNumCatalogPurchases\tNumStorePurchases\tNumWebVisitsMonth\tAcceptedCmp3\tAcceptedCmp4\tAcceptedCmp5\tAcceptedCmp1\tAcceptedCmp2\tComplain\tZ_CostContact\tZ_Revenue\tResponse": "8737\t1978\tGraduation\tDivorced\t55563\t0\t1\t05-04-2014\t22\t29\t1\t9\t2\t0\t2\t1\t2\t0\t3\t3\t0\t0\t0\t0\t0\t0\t3\t11\t0"
+            }
+          ]
+        },
+        "warnings": [],
+        "risk_flags": []
+      },
+      "semantic_summary": "### Semantic Profile for Orchestration\n\n**Modeling Use Cases:**\n- **Marketing Campaign Analysis:** Utilize customer demographics and purchasing behavior to optimize marketing strategies.\n- **Customer Segmentation:** Identify distinct customer segments based on attributes like income, education, and purchasing patterns.\n- **Predictive Analytics:** Forecast customer responses to campaigns using historical data.\n\n**Risks:**\n- **Data Quality Issues:** Potential inaccuracies due to improper data formatting (e.g., concatenated column names).\n- **Privacy Concerns:** Handling sensitive customer information requires compliance with data protection regulations.\n- **Model Overfitting:** Risk of creating models that perform well on training data but poorly on unseen data.\n\n**Readiness:**\n- **Data Quality:** High quality with no duplicate rows, but requires cleaning of column names for usability.\n- **Data Completeness:** No high null columns, indicating a robust dataset for analysis.\n- **Analytical Tools:** Ensure availability of tools for data manipulation and modeling to leverage the dataset effectively.\n\n### Summary\nThe dataset is well-suited for marketing analysis and customer segmentation but requires attention to data formatting and compliance with privacy regulations.",
+      "warnings": [],
+      "risk_flags": []
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 2240,
+    "total_columns_csv": 1,
+    "total_documents": 1,
+    "top_risk_flags": [],
+    "warnings": []
+  },
+  "semantic_summary": "**Executive Semantic Summary for Multi-File Profiling Job**\n\n- **Data Readiness**: The dataset comprises 2,240 rows and a single column, indicating a focused structure that may facilitate straightforward analysis. However, the limited number of columns may restrict the depth of insights.\n\n- **ML Objective Fit**: Given the singular column, the potential for machine learning applications may be limited unless the data can be enriched or combined with additional features. Consider exploring feature engineering or integration with other datasets to enhance model training opportunities.\n\n- **Blocking Risks**: No significant risk flags or warnings have been identified, suggesting a low likelihood of immediate data quality issues. Continuous monitoring is recommended to ensure data integrity as the project progresses.\n\n**Action Items**:\n1. Evaluate the potential for feature enrichment to improve ML applicability.\n2. Monitor data quality consistently to preemptively address any emerging issues.",
+  "warnings": [],
+  "risk_flags": []
+}

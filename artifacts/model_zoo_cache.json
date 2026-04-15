@@ -1,0 +1,5082 @@
+{
+  "baidu/ERNIE-4.5-0.3B-PT": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en",
+      "zh"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "ernie4_5",
+      "text-generation",
+      "ERNIE4.5",
+      "conversational",
+      "en",
+      "zh",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 103,
+    "downloads": 12572
+  },
+  "google/gemma-2b-it": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "gguf",
+      "gemma",
+      "text-generation",
+      "conversational",
+      "arxiv:2312.11805",
+      "arxiv:2009.03300",
+      "arxiv:1905.07830",
+      "arxiv:1911.11641",
+      "arxiv:1904.09728",
+      "arxiv:1905.10044",
+      "arxiv:1907.10641",
+      "arxiv:1811.00937",
+      "arxiv:1809.02789",
+      "arxiv:1911.01547",
+      "arxiv:1705.03551",
+      "arxiv:2107.03374",
+      "arxiv:2108.07732",
+      "arxiv:2110.14168",
+      "arxiv:2304.06364",
+      "arxiv:2206.04615",
+      "arxiv:1804.06876",
+      "arxiv:2110.08193",
+      "arxiv:2009.11462",
+      "arxiv:2101.11718",
+      "arxiv:1804.09301",
+      "arxiv:2109.07958",
+      "arxiv:2203.09509",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "gemma",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 862,
+    "downloads": 56843
+  },
+  "google/gemma-2b": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "gguf",
+      "gemma",
+      "text-generation",
+      "arxiv:2312.11805",
+      "arxiv:2009.03300",
+      "arxiv:1905.07830",
+      "arxiv:1911.11641",
+      "arxiv:1904.09728",
+      "arxiv:1905.10044",
+      "arxiv:1907.10641",
+      "arxiv:1811.00937",
+      "arxiv:1809.02789",
+      "arxiv:1911.01547",
+      "arxiv:1705.03551",
+      "arxiv:2107.03374",
+      "arxiv:2108.07732",
+      "arxiv:2110.14168",
+      "arxiv:2304.06364",
+      "arxiv:2206.04615",
+      "arxiv:1804.06876",
+      "arxiv:2110.08193",
+      "arxiv:2009.11462",
+      "arxiv:2101.11718",
+      "arxiv:1804.09301",
+      "arxiv:2109.07958",
+      "arxiv:2203.09509",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "gemma",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 1152,
+    "downloads": 167882
+  },
+  "google/gemma-2-2b-it": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "gemma2",
+      "text-generation",
+      "conversational",
+      "arxiv:2009.03300",
+      "arxiv:1905.07830",
+      "arxiv:1911.11641",
+      "arxiv:1904.09728",
+      "arxiv:1905.10044",
+      "arxiv:1907.10641",
+      "arxiv:1811.00937",
+      "arxiv:1809.02789",
+      "arxiv:1911.01547",
+      "arxiv:1705.03551",
+      "arxiv:2107.03374",
+      "arxiv:2108.07732",
+      "arxiv:2110.14168",
+      "arxiv:2009.11462",
+      "arxiv:2101.11718",
+      "arxiv:2110.08193",
+      "arxiv:1804.09301",
+      "arxiv:2109.07958",
+      "arxiv:1804.06876",
+      "arxiv:2103.03874",
+      "arxiv:2304.06364",
+      "arxiv:1903.00161",
+      "arxiv:2206.04615",
+      "arxiv:2203.09509",
+      "arxiv:2403.13793",
+      "base_model:google/gemma-2-2b",
+      "base_model:finetune:google/gemma-2-2b",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "gemma",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 1315,
+    "downloads": 370754
+  },
+  "google/gemma-2-2b": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "gemma2",
+      "text-generation",
+      "arxiv:2009.03300",
+      "arxiv:1905.07830",
+      "arxiv:1911.11641",
+      "arxiv:1904.09728",
+      "arxiv:1905.10044",
+      "arxiv:1907.10641",
+      "arxiv:1811.00937",
+      "arxiv:1809.02789",
+      "arxiv:1911.01547",
+      "arxiv:1705.03551",
+      "arxiv:2107.03374",
+      "arxiv:2108.07732",
+      "arxiv:2110.14168",
+      "arxiv:2009.11462",
+      "arxiv:2101.11718",
+      "arxiv:2110.08193",
+      "arxiv:1804.09301",
+      "arxiv:2109.07958",
+      "arxiv:1804.06876",
+      "arxiv:2103.03874",
+      "arxiv:2304.06364",
+      "arxiv:1903.00161",
+      "arxiv:2206.04615",
+      "arxiv:2203.09509",
+      "arxiv:2403.13793",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "gemma",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 636,
+    "downloads": 488075
+  },
+  "google/gemma-3-1b-pt": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "gemma3_text",
+      "text-generation",
+      "arxiv:1905.07830",
+      "arxiv:1905.10044",
+      "arxiv:1911.11641",
+      "arxiv:1904.09728",
+      "arxiv:1705.03551",
+      "arxiv:1911.01547",
+      "arxiv:1907.10641",
+      "arxiv:1903.00161",
+      "arxiv:2009.03300",
+      "arxiv:2304.06364",
+      "arxiv:2103.03874",
+      "arxiv:2110.14168",
+      "arxiv:2311.12022",
+      "arxiv:2108.07732",
+      "arxiv:2107.03374",
+      "arxiv:2210.03057",
+      "arxiv:2106.03193",
+      "arxiv:1910.11856",
+      "arxiv:2502.12404",
+      "arxiv:2502.21228",
+      "arxiv:2404.16816",
+      "arxiv:2104.12756",
+      "arxiv:2311.16502",
+      "arxiv:2203.10244",
+      "arxiv:2404.12390",
+      "arxiv:1810.12440",
+      "arxiv:1908.02660",
+      "arxiv:2312.11805",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "gemma",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 188,
+    "downloads": 68484
+  },
+  "google/gemma-3-1b-it": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "gemma3_text",
+      "text-generation",
+      "conversational",
+      "arxiv:1905.07830",
+      "arxiv:1905.10044",
+      "arxiv:1911.11641",
+      "arxiv:1904.09728",
+      "arxiv:1705.03551",
+      "arxiv:1911.01547",
+      "arxiv:1907.10641",
+      "arxiv:1903.00161",
+      "arxiv:2009.03300",
+      "arxiv:2304.06364",
+      "arxiv:2103.03874",
+      "arxiv:2110.14168",
+      "arxiv:2311.12022",
+      "arxiv:2108.07732",
+      "arxiv:2107.03374",
+      "arxiv:2210.03057",
+      "arxiv:2106.03193",
+      "arxiv:1910.11856",
+      "arxiv:2502.12404",
+      "arxiv:2502.21228",
+      "arxiv:2404.16816",
+      "arxiv:2104.12756",
+      "arxiv:2311.16502",
+      "arxiv:2203.10244",
+      "arxiv:2404.12390",
+      "arxiv:1810.12440",
+      "arxiv:1908.02660",
+      "arxiv:2312.11805",
+      "base_model:google/gemma-3-1b-pt",
+      "base_model:finetune:google/gemma-3-1b-pt",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "gemma",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 900,
+    "downloads": 1373425
+  },
+  "google/gemma-3-270m": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "gemma3_text",
+      "text-generation",
+      "gemma3",
+      "gemma",
+      "google",
+      "arxiv:2503.19786",
+      "arxiv:1905.07830",
+      "arxiv:1905.10044",
+      "arxiv:1911.11641",
+      "arxiv:1705.03551",
+      "arxiv:1911.01547",
+      "arxiv:1907.10641",
+      "arxiv:2311.07911",
+      "arxiv:2311.12022",
+      "arxiv:2411.04368",
+      "arxiv:1904.09728",
+      "arxiv:1903.00161",
+      "arxiv:2009.03300",
+      "arxiv:2304.06364",
+      "arxiv:2103.03874",
+      "arxiv:2110.14168",
+      "arxiv:2108.07732",
+      "arxiv:2107.03374",
+      "arxiv:2403.07974",
+      "arxiv:2305.03111",
+      "arxiv:2405.04520",
+      "arxiv:2210.03057",
+      "arxiv:2106.03193",
+      "arxiv:1910.11856",
+      "arxiv:2502.12404",
+      "arxiv:2502.21228",
+      "arxiv:2404.16816",
+      "arxiv:2104.12756",
+      "arxiv:2311.16502",
+      "arxiv:2203.10244",
+      "arxiv:2404.12390",
+      "arxiv:1810.12440",
+      "arxiv:1908.02660",
+      "arxiv:2310.02255",
+      "arxiv:2312.11805",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "gemma",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 1002,
+    "downloads": 82432
+  },
+  "google/gemma-3-270m-it": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "gemma3_text",
+      "text-generation",
+      "gemma3",
+      "gemma",
+      "google",
+      "conversational",
+      "arxiv:2503.19786",
+      "arxiv:1905.07830",
+      "arxiv:1905.10044",
+      "arxiv:1911.11641",
+      "arxiv:1705.03551",
+      "arxiv:1911.01547",
+      "arxiv:1907.10641",
+      "arxiv:2311.07911",
+      "arxiv:2311.12022",
+      "arxiv:2411.04368",
+      "arxiv:1904.09728",
+      "arxiv:1903.00161",
+      "arxiv:2009.03300",
+      "arxiv:2304.06364",
+      "arxiv:2103.03874",
+      "arxiv:2110.14168",
+      "arxiv:2108.07732",
+      "arxiv:2107.03374",
+      "arxiv:2403.07974",
+      "arxiv:2305.03111",
+      "arxiv:2405.04520",
+      "arxiv:2210.03057",
+      "arxiv:2106.03193",
+      "arxiv:1910.11856",
+      "arxiv:2502.12404",
+      "arxiv:2502.21228",
+      "arxiv:2404.16816",
+      "arxiv:2104.12756",
+      "arxiv:2311.16502",
+      "arxiv:2203.10244",
+      "arxiv:2404.12390",
+      "arxiv:1810.12440",
+      "arxiv:1908.02660",
+      "arxiv:2310.02255",
+      "arxiv:2312.11805",
+      "base_model:google/gemma-3-270m",
+      "base_model:finetune:google/gemma-3-270m",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "gemma",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 569,
+    "downloads": 119059
+  },
+  "google/embeddinggemma-300m": {
+    "pipeline_tag": "sentence-similarity",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "sentence-transformers",
+      "safetensors",
+      "gemma3_text",
+      "sentence-similarity",
+      "feature-extraction",
+      "text-embeddings-inference",
+      "arxiv:2509.20354",
+      "eval-results",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "gemma",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 1567,
+    "downloads": 1213145
+  },
+  "zai-org/glm-edge-1.5b-chat": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "safetensors",
+      "glm",
+      "edge",
+      "text-generation",
+      "conversational",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 17,
+    "downloads": 841
+  },
+  "zai-org/glm-edge-4b-chat": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "safetensors",
+      "glm",
+      "edge",
+      "text-generation",
+      "conversational",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 12,
+    "downloads": 692
+  },
+  "hfl/chinese-llama-2-1.3b": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en",
+      "zh"
+    ],
+    "tags": [
+      "transformers",
+      "pytorch",
+      "llama",
+      "text-generation",
+      "zh",
+      "en",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 19,
+    "downloads": 287
+  },
+  "hfl/chinese-alpaca-2-1.3b": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en",
+      "zh"
+    ],
+    "tags": [
+      "transformers",
+      "pytorch",
+      "llama",
+      "text-generation",
+      "zh",
+      "en",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 8,
+    "downloads": 424
+  },
+  "Infinigence/Megrez-3B-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en",
+      "zh"
+    ],
+    "tags": [
+      "safetensors",
+      "llama",
+      "text-generation",
+      "conversational",
+      "en",
+      "zh",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 32,
+    "downloads": 34
+  },
+  "deepseek-ai/deepseek-coder-1.3b-base": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "pytorch",
+      "llama",
+      "text-generation",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 109,
+    "downloads": 35038
+  },
+  "deepseek-ai/deepseek-coder-1.3b-instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "pytorch",
+      "safetensors",
+      "llama",
+      "text-generation",
+      "conversational",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 159,
+    "downloads": 87931
+  },
+  "meta-llama/Llama-3.2-1B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "pt",
+      "th"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "llama",
+      "text-generation",
+      "facebook",
+      "meta",
+      "pytorch",
+      "llama-3",
+      "en",
+      "de",
+      "fr",
+      "it",
+      "pt",
+      "hi",
+      "es",
+      "th",
+      "arxiv:2204.05149",
+      "arxiv:2405.16406",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "llama3.2",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 2349,
+    "downloads": 1760693
+  },
+  "meta-llama/Llama-3.2-3B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "pt",
+      "th"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "llama",
+      "text-generation",
+      "facebook",
+      "meta",
+      "pytorch",
+      "llama-3",
+      "en",
+      "de",
+      "fr",
+      "it",
+      "pt",
+      "hi",
+      "es",
+      "th",
+      "arxiv:2204.05149",
+      "arxiv:2405.16406",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "llama3.2",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 723,
+    "downloads": 1242392
+  },
+  "meta-llama/Llama-3.2-1B-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "pt",
+      "th"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "llama",
+      "text-generation",
+      "facebook",
+      "meta",
+      "pytorch",
+      "llama-3",
+      "conversational",
+      "en",
+      "de",
+      "fr",
+      "it",
+      "pt",
+      "hi",
+      "es",
+      "th",
+      "arxiv:2204.05149",
+      "arxiv:2405.16406",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "llama3.2",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 1344,
+    "downloads": 4168111
+  },
+  "meta-llama/Llama-3.2-3B-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "de",
+      "en",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "pt",
+      "th"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "llama",
+      "text-generation",
+      "facebook",
+      "meta",
+      "pytorch",
+      "llama-3",
+      "conversational",
+      "en",
+      "de",
+      "fr",
+      "it",
+      "pt",
+      "hi",
+      "es",
+      "th",
+      "arxiv:2204.05149",
+      "arxiv:2405.16406",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "llama3.2",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 2078,
+    "downloads": 6847120
+  },
+  "IEITYuan/Yuan2-2B-hf": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "pytorch",
+      "yuan",
+      "text-generation",
+      "conversational",
+      "custom_code",
+      "arxiv:2311.15786",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 9,
+    "downloads": 22
+  },
+  "IEITYuan/Yuan2-2B-Janus-hf": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "pytorch",
+      "yuan",
+      "text-generation",
+      "conversational",
+      "custom_code",
+      "arxiv:2311.15786",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 1,
+    "downloads": 201
+  },
+  "DAMO-NLP/SeqGPT-560M": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en",
+      "zh"
+    ],
+    "tags": [
+      "transformers",
+      "pytorch",
+      "bloom",
+      "text-generation",
+      "en",
+      "zh",
+      "arxiv:2308.10529",
+      "text-generation-inference",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 17,
+    "downloads": 36
+  },
+  "Alibaba-NLP/gte-Qwen2-1.5B-instruct": {
+    "pipeline_tag": "sentence-similarity",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "sentence-transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "mteb",
+      "transformers",
+      "Qwen2",
+      "sentence-similarity",
+      "custom_code",
+      "arxiv:2308.03281",
+      "model-index",
+      "text-embeddings-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 229,
+    "downloads": 255577
+  },
+  "tencent/Hunyuan-0.5B-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "hunyuan_v1_dense",
+      "text-generation",
+      "conversational",
+      "base_model:tencent/Hunyuan-0.5B-Pretrain",
+      "base_model:finetune:tencent/Hunyuan-0.5B-Pretrain",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 57,
+    "downloads": 966
+  },
+  "tencent/Hunyuan-1.8B-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "hunyuan_v1_dense",
+      "text-generation",
+      "conversational",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 232,
+    "downloads": 928
+  },
+  "tencent/Hunyuan-4B-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "hunyuan_v1_dense",
+      "text-generation",
+      "conversational",
+      "base_model:tencent/Hunyuan-4B-Pretrain",
+      "base_model:finetune:tencent/Hunyuan-4B-Pretrain",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 30,
+    "downloads": 749
+  },
+  "tencent/Hunyuan-0.5B-Pretrain": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "hunyuan_v1_dense",
+      "text-generation",
+      "conversational",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 10,
+    "downloads": 4198
+  },
+  "tencent/Hunyuan-1.8B-Pretrain": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "hunyuan_v1_dense",
+      "text-generation",
+      "conversational",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 10,
+    "downloads": 2825
+  },
+  "tencent/Hunyuan-4B-Pretrain": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "hunyuan_v1_dense",
+      "text-generation",
+      "conversational",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 7,
+    "downloads": 2690
+  },
+  "tencent/Hunyuan-0.5B-Instruct-FP8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "hunyuan_v1_dense",
+      "text-generation",
+      "conversational",
+      "base_model:tencent/Hunyuan-0.5B-Instruct",
+      "base_model:quantized:tencent/Hunyuan-0.5B-Instruct",
+      "endpoints_compatible",
+      "compressed-tensors",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 1,
+    "downloads": 15
+  },
+  "tencent/Hunyuan-1.8B-Instruct-FP8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "hunyuan_v1_dense",
+      "text-generation",
+      "conversational",
+      "base_model:tencent/Hunyuan-4B-Pretrain",
+      "base_model:quantized:tencent/Hunyuan-4B-Pretrain",
+      "endpoints_compatible",
+      "compressed-tensors",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 1,
+    "downloads": 30
+  },
+  "tencent/Hunyuan-4B-Instruct-FP8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "hunyuan_v1_dense",
+      "text-generation",
+      "conversational",
+      "base_model:tencent/Hunyuan-4B-Pretrain",
+      "base_model:quantized:tencent/Hunyuan-4B-Pretrain",
+      "endpoints_compatible",
+      "compressed-tensors",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 2,
+    "downloads": 45
+  },
+  "tencent/Hunyuan-0.5B-Instruct-AWQ-Int4": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "hunyuan_v1_dense",
+      "text-generation",
+      "conversational",
+      "base_model:tencent/Hunyuan-4B-Pretrain",
+      "base_model:quantized:tencent/Hunyuan-4B-Pretrain",
+      "endpoints_compatible",
+      "4-bit",
+      "awq",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 2,
+    "downloads": 40
+  },
+  "tencent/Hunyuan-1.8B-Instruct-AWQ-Int4": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "hunyuan_v1_dense",
+      "text-generation",
+      "conversational",
+      "base_model:tencent/Hunyuan-1.8B-Instruct",
+      "base_model:quantized:tencent/Hunyuan-1.8B-Instruct",
+      "endpoints_compatible",
+      "4-bit",
+      "awq",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 1,
+    "downloads": 31
+  },
+  "tencent/Hunyuan-4B-Instruct-AWQ-Int4": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "hunyuan_v1_dense",
+      "text-generation",
+      "conversational",
+      "base_model:tencent/Hunyuan-4B-Instruct",
+      "base_model:quantized:tencent/Hunyuan-4B-Instruct",
+      "endpoints_compatible",
+      "4-bit",
+      "awq",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 0,
+    "downloads": 70
+  },
+  "tencent/Hunyuan-0.5B-Instruct-GPTQ-Int4": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "hunyuan_v1_dense",
+      "text-generation",
+      "conversational",
+      "base_model:tencent/Hunyuan-0.5B-Instruct",
+      "base_model:quantized:tencent/Hunyuan-0.5B-Instruct",
+      "endpoints_compatible",
+      "4-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 2,
+    "downloads": 31
+  },
+  "tencent/Hunyuan-1.8B-Instruct-GPTQ-Int4": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "hunyuan_v1_dense",
+      "text-generation",
+      "conversational",
+      "base_model:tencent/Hunyuan-1.8B-Instruct",
+      "base_model:quantized:tencent/Hunyuan-1.8B-Instruct",
+      "endpoints_compatible",
+      "4-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 0,
+    "downloads": 51
+  },
+  "tencent/Hunyuan-4B-Instruct-GPTQ-Int4": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "hunyuan_v1_dense",
+      "text-generation",
+      "conversational",
+      "base_model:tencent/Hunyuan-4B-Instruct",
+      "base_model:quantized:tencent/Hunyuan-4B-Instruct",
+      "endpoints_compatible",
+      "4-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 1,
+    "downloads": 38
+  },
+  "tencent/Youtu-LLM-2B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "youtu",
+      "text-generation",
+      "conversational",
+      "arxiv:2512.24618",
+      "base_model:tencent/Youtu-LLM-2B-Base",
+      "base_model:finetune:tencent/Youtu-LLM-2B-Base",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 227,
+    "downloads": 743
+  },
+  "tencent/Youtu-LLM-2B-Base": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "youtu",
+      "text-generation",
+      "arxiv:2512.24618",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 42,
+    "downloads": 3291
+  },
+  "allenai/OLMoE-1B-7B-0125": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "olmoe",
+      "text-generation",
+      "moe",
+      "olmo",
+      "en",
+      "dataset:allenai/OLMoE-mix-0924",
+      "dataset:allenai/dolmino-mix-1124",
+      "arxiv:2409.02060",
+      "co2_eq_emissions",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 35,
+    "downloads": 27600
+  },
+  "allenai/OLMoE-1B-7B-0125-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "olmoe",
+      "text-generation",
+      "conversational",
+      "en",
+      "dataset:allenai/RLVR-GSM",
+      "arxiv:2409.02060",
+      "arxiv:2411.15124",
+      "base_model:allenai/OLMoE-1B-7B-0125-DPO",
+      "base_model:finetune:allenai/OLMoE-1B-7B-0125-DPO",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 61,
+    "downloads": 52836
+  },
+  "allenai/OLMoE-1B-7B-0924": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "olmoe",
+      "text-generation",
+      "moe",
+      "olmo",
+      "en",
+      "dataset:allenai/OLMoE-mix-0924",
+      "arxiv:2409.02060",
+      "co2_eq_emissions",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 143,
+    "downloads": 34717
+  },
+  "allenai/OLMoE-1B-7B-0924-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "olmoe",
+      "text-generation",
+      "moe",
+      "olmo",
+      "conversational",
+      "en",
+      "dataset:allenai/ultrafeedback_binarized_cleaned",
+      "arxiv:2409.02060",
+      "base_model:allenai/OLMoE-1B-7B-0924-SFT",
+      "base_model:finetune:allenai/OLMoE-1B-7B-0924-SFT",
+      "co2_eq_emissions",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 95,
+    "downloads": 18648
+  },
+  "allenai/OLMoE-1B-7B-0924-SFT": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "safetensors",
+      "olmoe",
+      "moe",
+      "olmo",
+      "en",
+      "dataset:allenai/tulu-v3.1-mix-preview-4096-OLMoE",
+      "arxiv:2409.02060",
+      "base_model:allenai/OLMoE-1B-7B-0924",
+      "base_model:finetune:allenai/OLMoE-1B-7B-0924",
+      "co2_eq_emissions",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 19,
+    "downloads": 80
+  },
+  "state-spaces/mamba-130m-hf": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "mamba",
+      "text-generation",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 68,
+    "downloads": 209613
+  },
+  "state-spaces/mamba-370m-hf": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "mamba",
+      "text-generation",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 16,
+    "downloads": 7787
+  },
+  "state-spaces/mamba-390m-hf": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "arxiv:1910.09700",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 0,
+    "downloads": 0
+  },
+  "state-spaces/mamba-790m-hf": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "mamba",
+      "text-generation",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 4,
+    "downloads": 5266
+  },
+  "state-spaces/mamba-1.4b-hf": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "mamba",
+      "text-generation",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 15,
+    "downloads": 8358
+  },
+  "state-spaces/mamba-2.8b-hf": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "mamba",
+      "text-generation",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 111,
+    "downloads": 12126
+  },
+  "openbmb/MiniCPM-2B-sft-fp32": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en",
+      "zh"
+    ],
+    "tags": [
+      "transformers",
+      "pytorch",
+      "text-generation",
+      "MiniCPM",
+      "ModelBest",
+      "THUNLP",
+      "conversational",
+      "custom_code",
+      "en",
+      "zh",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 296,
+    "downloads": 368
+  },
+  "openbmb/MiniCPM-2B-dpo-fp32": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en",
+      "zh"
+    ],
+    "tags": [
+      "transformers",
+      "pytorch",
+      "text-generation",
+      "MiniCPM",
+      "ModelBest",
+      "THUNLP",
+      "conversational",
+      "custom_code",
+      "en",
+      "zh",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 32,
+    "downloads": 38
+  },
+  "openbmb/MiniCPM-1B-sft-bf16": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en",
+      "zh"
+    ],
+    "tags": [
+      "transformers",
+      "pytorch",
+      "text-generation",
+      "MiniCPM",
+      "ModelBest",
+      "THUNLP",
+      "conversational",
+      "custom_code",
+      "en",
+      "zh",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 18,
+    "downloads": 11175
+  },
+  "openbmb/MiniCPM-2B-128k": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en",
+      "zh"
+    ],
+    "tags": [
+      "transformers",
+      "pytorch",
+      "text-generation",
+      "MiniCPM",
+      "ModelBest",
+      "THUNLP",
+      "conversational",
+      "custom_code",
+      "zh",
+      "en",
+      "dataset:stingning/ultrachat",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 43,
+    "downloads": 38
+  },
+  "openbmb/MiniCPM4-0.5B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en",
+      "zh"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "text-generation",
+      "conversational",
+      "custom_code",
+      "zh",
+      "en",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 77,
+    "downloads": 6763
+  },
+  "openbmb/MiniCPM3-4B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en",
+      "zh"
+    ],
+    "tags": [
+      "transformers",
+      "pytorch",
+      "minicpm3",
+      "text-generation",
+      "conversational",
+      "custom_code",
+      "zh",
+      "en",
+      "arxiv:2404.06395",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 419,
+    "downloads": 13731
+  },
+  "ISTA-DASLab/Mixtral-8x7b-AQLM-2Bit-1x16-hf": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "mixtral",
+      "text-generation",
+      "arxiv:2401.06118",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "aqlm",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 23,
+    "downloads": 65
+  },
+  "Qwen/Qwen1.5-0.5B-Chat": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2309.16609",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 93,
+    "downloads": 84740
+  },
+  "Qwen/Qwen1.5-1.8B-Chat": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2309.16609",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 73,
+    "downloads": 70178
+  },
+  "Qwen/Qwen1.5-4B-Chat": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2309.16609",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 45,
+    "downloads": 16054
+  },
+  "Qwen/Qwen1.5-0.5B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "pretrained",
+      "conversational",
+      "en",
+      "arxiv:2309.16609",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 173,
+    "downloads": 42343
+  },
+  "Qwen/Qwen1.5-1.8B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "pretrained",
+      "conversational",
+      "en",
+      "arxiv:2309.16609",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 58,
+    "downloads": 25504
+  },
+  "Qwen/Qwen1.5-4B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "pretrained",
+      "conversational",
+      "en",
+      "arxiv:2309.16609",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 36,
+    "downloads": 11420
+  },
+  "Qwen/Qwen1.5-0.5B-Chat-GPTQ-Int4": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2309.16609",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 14,
+    "downloads": 2193
+  },
+  "Qwen/Qwen1.5-1.8B-Chat-GPTQ-Int4": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2309.16609",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "gptq",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 7,
+    "downloads": 79
+  },
+  "Qwen/Qwen1.5-4B-Chat-GPTQ-Int4": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2309.16609",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 6,
+    "downloads": 63
+  },
+  "Qwen/Qwen1.5-0.5B-Chat-GPTQ-Int8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2309.16609",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "8-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 4,
+    "downloads": 25
+  },
+  "Qwen/Qwen1.5-1.8B-Chat-GPTQ-Int8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2309.16609",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "8-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 2,
+    "downloads": 55
+  },
+  "Qwen/Qwen1.5-4B-Chat-GPTQ-Int8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2309.16609",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "8-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 6,
+    "downloads": 29
+  },
+  "Qwen/Qwen1.5-0.5B-Chat-AWQ": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2309.16609",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "awq",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 7,
+    "downloads": 147
+  },
+  "Qwen/Qwen1.5-1.8B-Chat-AWQ": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2309.16609",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "awq",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 4,
+    "downloads": 97
+  },
+  "Qwen/Qwen1.5-4B-Chat-AWQ": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2309.16609",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "awq",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 3,
+    "downloads": 1635
+  },
+  "Qwen/Qwen2-0.5B-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "base_model:Qwen/Qwen2-0.5B",
+      "base_model:finetune:Qwen/Qwen2-0.5B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 200,
+    "downloads": 548413
+  },
+  "Qwen/Qwen2-1.5B-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 161,
+    "downloads": 2960209
+  },
+  "Qwen/Qwen2-0.5B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "pretrained",
+      "conversational",
+      "en",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 165,
+    "downloads": 473934
+  },
+  "Qwen/Qwen2-1.5B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "pretrained",
+      "conversational",
+      "en",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 100,
+    "downloads": 138204
+  },
+  "Qwen/Qwen2-0.5B-Instruct-GPTQ-Int4": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "base_model:Qwen/Qwen2-0.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2-0.5B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 15,
+    "downloads": 44
+  },
+  "Qwen/Qwen2-1.5B-Instruct-GPTQ-Int4": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "base_model:Qwen/Qwen2-1.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2-1.5B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "gptq",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 5,
+    "downloads": 20924
+  },
+  "Qwen/Qwen2-0.5B-Instruct-GPTQ-Int8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "base_model:Qwen/Qwen2-0.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2-0.5B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "8-bit",
+      "gptq",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 4,
+    "downloads": 41
+  },
+  "Qwen/Qwen2-1.5B-Instruct-GPTQ-Int8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "base_model:Qwen/Qwen2-1.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2-1.5B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "8-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 4,
+    "downloads": 44
+  },
+  "Qwen/Qwen2-0.5B-Instruct-AWQ": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "base_model:Qwen/Qwen2-0.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2-0.5B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "awq",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 5,
+    "downloads": 417
+  },
+  "Qwen/Qwen2-1.5B-Instruct-AWQ": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "base_model:Qwen/Qwen2-1.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2-1.5B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "awq",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 9,
+    "downloads": 21020
+  },
+  "Qwen/Qwen2-Math-1.5B-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "safetensors",
+      "qwen2",
+      "chat",
+      "text-generation",
+      "conversational",
+      "en",
+      "arxiv:2407.10671",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 21,
+    "downloads": 529
+  },
+  "Qwen/Qwen2-Math-1.5B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "safetensors",
+      "qwen2",
+      "chat",
+      "text-generation",
+      "conversational",
+      "en",
+      "arxiv:2407.10671",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 14,
+    "downloads": 428
+  },
+  "PowerInfer/SmallThinker-3B-Preview": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "conversational",
+      "en",
+      "dataset:PowerInfer/QWQ-LONGCOT-500K",
+      "dataset:PowerInfer/LONGCOT-Refine-500K",
+      "base_model:Qwen/Qwen2.5-3B-Instruct",
+      "base_model:finetune:Qwen/Qwen2.5-3B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 416,
+    "downloads": 583
+  },
+  "Qwen/Qwen2.5-0.5B-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-0.5B",
+      "base_model:finetune:Qwen/Qwen2.5-0.5B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 490,
+    "downloads": 6008480
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-1.5B",
+      "base_model:finetune:Qwen/Qwen2.5-1.5B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 651,
+    "downloads": 9995810
+  },
+  "Qwen/Qwen2.5-3B-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-3B",
+      "base_model:finetune:Qwen/Qwen2.5-3B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 429,
+    "downloads": 7684490
+  },
+  "Qwen/Qwen2.5-0.5B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "conversational",
+      "en",
+      "arxiv:2407.10671",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 388,
+    "downloads": 1893113
+  },
+  "Qwen/Qwen2.5-1.5B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "conversational",
+      "en",
+      "arxiv:2407.10671",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 173,
+    "downloads": 782172
+  },
+  "Qwen/Qwen2.5-3B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "conversational",
+      "en",
+      "arxiv:2407.10671",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 175,
+    "downloads": 488067
+  },
+  "Qwen/Qwen2.5-0.5B-Instruct-GPTQ-Int4": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "safetensors",
+      "qwen2",
+      "chat",
+      "text-generation",
+      "conversational",
+      "en",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-0.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-0.5B-Instruct",
+      "4-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 9,
+    "downloads": 974
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct-GPTQ-Int4": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-1.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-1.5B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 3,
+    "downloads": 3625
+  },
+  "Qwen/Qwen2.5-3B-Instruct-GPTQ-Int4": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-3B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-3B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 3,
+    "downloads": 3623
+  },
+  "Qwen/Qwen2.5-0.5B-Instruct-GPTQ-Int8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-0.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-0.5B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "8-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 10,
+    "downloads": 470
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct-GPTQ-Int8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-1.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-1.5B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "8-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 6,
+    "downloads": 1102
+  },
+  "Qwen/Qwen2.5-3B-Instruct-GPTQ-Int8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-3B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-3B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "8-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 3,
+    "downloads": 248
+  },
+  "Qwen/Qwen2.5-0.5B-Instruct-AWQ": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-0.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-0.5B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "awq",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 11,
+    "downloads": 3441
+  },
+  "Qwen/Qwen2.5-1.5B-Instruct-AWQ": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-1.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-1.5B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "awq",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 6,
+    "downloads": 663306
+  },
+  "Qwen/Qwen2.5-3B-Instruct-AWQ": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-3B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-3B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "awq",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 16,
+    "downloads": 101688
+  },
+  "Qwen/Qwen2.5-Coder-0.5B-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "code",
+      "codeqwen",
+      "chat",
+      "qwen",
+      "qwen-coder",
+      "conversational",
+      "en",
+      "arxiv:2409.12186",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-Coder-0.5B",
+      "base_model:finetune:Qwen/Qwen2.5-Coder-0.5B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 65,
+    "downloads": 425763
+  },
+  "Qwen/Qwen2.5-Coder-1.5B-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "code",
+      "codeqwen",
+      "chat",
+      "qwen",
+      "qwen-coder",
+      "conversational",
+      "en",
+      "arxiv:2409.12186",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-Coder-1.5B",
+      "base_model:finetune:Qwen/Qwen2.5-Coder-1.5B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 110,
+    "downloads": 779932
+  },
+  "Qwen/Qwen2.5-Coder-3B-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "code",
+      "codeqwen",
+      "chat",
+      "qwen",
+      "qwen-coder",
+      "conversational",
+      "en",
+      "arxiv:2409.12186",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-Coder-3B",
+      "base_model:finetune:Qwen/Qwen2.5-Coder-3B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 96,
+    "downloads": 135060
+  },
+  "Qwen/Qwen2.5-Coder-0.5B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "code",
+      "qwen",
+      "qwen-coder",
+      "codeqwen",
+      "conversational",
+      "en",
+      "arxiv:2409.12186",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-0.5B",
+      "base_model:finetune:Qwen/Qwen2.5-0.5B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 48,
+    "downloads": 39807
+  },
+  "Qwen/Qwen2.5-Coder-1.5B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "code",
+      "qwen",
+      "qwen-coder",
+      "codeqwen",
+      "conversational",
+      "en",
+      "arxiv:2409.12186",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-1.5B",
+      "base_model:finetune:Qwen/Qwen2.5-1.5B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 87,
+    "downloads": 282226
+  },
+  "Qwen/Qwen2.5-Coder-3B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "code",
+      "qwen",
+      "qwen-coder",
+      "codeqwen",
+      "conversational",
+      "en",
+      "arxiv:2409.12186",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-3B",
+      "base_model:finetune:Qwen/Qwen2.5-3B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 44,
+    "downloads": 46399
+  },
+  "Qwen/Qwen2.5-Coder-0.5B-Instruct-AWQ": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "code",
+      "codeqwen",
+      "chat",
+      "qwen",
+      "qwen-coder",
+      "conversational",
+      "en",
+      "arxiv:2409.12186",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-Coder-0.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-Coder-0.5B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "awq",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 3,
+    "downloads": 219
+  },
+  "Qwen/Qwen2.5-Coder-1.5B-Instruct-AWQ": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "code",
+      "codeqwen",
+      "chat",
+      "qwen",
+      "qwen-coder",
+      "conversational",
+      "en",
+      "arxiv:2409.12186",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "awq",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 4,
+    "downloads": 126244
+  },
+  "Qwen/Qwen2.5-Coder-3B-Instruct-AWQ": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "code",
+      "codeqwen",
+      "chat",
+      "qwen",
+      "qwen-coder",
+      "conversational",
+      "en",
+      "arxiv:2409.12186",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-Coder-3B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-Coder-3B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "awq",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 5,
+    "downloads": 6654
+  },
+  "Qwen/Qwen2.5-Coder-0.5B-Instruct-GPTQ-Int4": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "code",
+      "codeqwen",
+      "chat",
+      "qwen",
+      "qwen-coder",
+      "conversational",
+      "en",
+      "arxiv:2409.12186",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-Coder-0.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-Coder-0.5B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 1,
+    "downloads": 64
+  },
+  "Qwen/Qwen2.5-Coder-0.5B-Instruct-GPTQ-Int8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "code",
+      "codeqwen",
+      "chat",
+      "qwen",
+      "qwen-coder",
+      "conversational",
+      "en",
+      "arxiv:2409.12186",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-Coder-0.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-Coder-0.5B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "8-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 1,
+    "downloads": 70
+  },
+  "Qwen/Qwen2.5-Coder-1.5B-Instruct-GPTQ-Int4": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "code",
+      "codeqwen",
+      "chat",
+      "qwen",
+      "qwen-coder",
+      "conversational",
+      "en",
+      "arxiv:2409.12186",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 2,
+    "downloads": 106
+  },
+  "Qwen/Qwen2.5-Coder-1.5B-Instruct-GPTQ-Int8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "code",
+      "codeqwen",
+      "chat",
+      "qwen",
+      "qwen-coder",
+      "conversational",
+      "en",
+      "arxiv:2409.12186",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "8-bit",
+      "gptq",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 3,
+    "downloads": 43
+  },
+  "Qwen/Qwen2.5-Coder-3B-Instruct-GPTQ-Int4": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "code",
+      "codeqwen",
+      "chat",
+      "qwen",
+      "qwen-coder",
+      "conversational",
+      "en",
+      "arxiv:2409.12186",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-Coder-3B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-Coder-3B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 1,
+    "downloads": 333
+  },
+  "Qwen/Qwen2.5-Coder-3B-Instruct-GPTQ-Int8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "code",
+      "codeqwen",
+      "chat",
+      "qwen",
+      "qwen-coder",
+      "conversational",
+      "en",
+      "arxiv:2409.12186",
+      "arxiv:2407.10671",
+      "base_model:Qwen/Qwen2.5-Coder-3B-Instruct",
+      "base_model:quantized:Qwen/Qwen2.5-Coder-3B-Instruct",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "8-bit",
+      "gptq",
+      "region:us"
+    ],
+    "license": "other",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 1,
+    "downloads": 110
+  },
+  "Qwen/Qwen2.5-Math-1.5B-Instruct": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "chat",
+      "conversational",
+      "en",
+      "arxiv:2409.12122",
+      "base_model:Qwen/Qwen2.5-Math-1.5B",
+      "base_model:finetune:Qwen/Qwen2.5-Math-1.5B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 54,
+    "downloads": 92345
+  },
+  "Qwen/Qwen2.5-Math-1.5B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "conversational",
+      "en",
+      "arxiv:2409.12122",
+      "base_model:Qwen/Qwen2.5-1.5B",
+      "base_model:finetune:Qwen/Qwen2.5-1.5B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 105,
+    "downloads": 766821
+  },
+  "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen2",
+      "text-generation",
+      "conversational",
+      "arxiv:2501.12948",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "mit",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 1467,
+    "downloads": 798087
+  },
+  "Qwen/Qwen3-0.6B-Base": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "conversational",
+      "arxiv:2505.09388",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 158,
+    "downloads": 290477
+  },
+  "Qwen/Qwen3-1.7B-Base": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "conversational",
+      "arxiv:2505.09388",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 70,
+    "downloads": 381015
+  },
+  "Qwen/Qwen3-4B-Base": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "conversational",
+      "arxiv:2505.09388",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 83,
+    "downloads": 889812
+  },
+  "Qwen/Qwen3-0.6B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "conversational",
+      "arxiv:2505.09388",
+      "base_model:Qwen/Qwen3-0.6B-Base",
+      "base_model:finetune:Qwen/Qwen3-0.6B-Base",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 1165,
+    "downloads": 13936942
+  },
+  "Qwen/Qwen3-1.7B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "conversational",
+      "arxiv:2505.09388",
+      "base_model:Qwen/Qwen3-1.7B-Base",
+      "base_model:finetune:Qwen/Qwen3-1.7B-Base",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 437,
+    "downloads": 6996788
+  },
+  "Qwen/Qwen3-4B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "conversational",
+      "arxiv:2309.00071",
+      "arxiv:2505.09388",
+      "base_model:Qwen/Qwen3-4B-Base",
+      "base_model:finetune:Qwen/Qwen3-4B-Base",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 584,
+    "downloads": 7460166
+  },
+  "Qwen/Qwen3-0.6B-FP8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "conversational",
+      "arxiv:2505.09388",
+      "base_model:Qwen/Qwen3-0.6B",
+      "base_model:quantized:Qwen/Qwen3-0.6B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "fp8",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 57,
+    "downloads": 1720609
+  },
+  "Qwen/Qwen3-1.7B-FP8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "conversational",
+      "arxiv:2505.09388",
+      "base_model:Qwen/Qwen3-1.7B",
+      "base_model:quantized:Qwen/Qwen3-1.7B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "fp8",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 35,
+    "downloads": 37233
+  },
+  "Qwen/Qwen3-4B-FP8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "conversational",
+      "arxiv:2309.00071",
+      "arxiv:2505.09388",
+      "base_model:Qwen/Qwen3-4B",
+      "base_model:quantized:Qwen/Qwen3-4B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "fp8",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 38,
+    "downloads": 49246
+  },
+  "Qwen/Qwen3-4B-AWQ": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "conversational",
+      "arxiv:2309.00071",
+      "arxiv:2505.09388",
+      "base_model:Qwen/Qwen3-4B",
+      "base_model:quantized:Qwen/Qwen3-4B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "4-bit",
+      "awq",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 26,
+    "downloads": 459768
+  },
+  "Qwen/Qwen3Guard-Gen-0.6B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "conversational",
+      "arxiv:2510.14276",
+      "base_model:Qwen/Qwen3-0.6B",
+      "base_model:finetune:Qwen/Qwen3-0.6B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 64,
+    "downloads": 231266
+  },
+  "Qwen/Qwen3Guard-Gen-4B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "conversational",
+      "arxiv:2510.14276",
+      "base_model:Qwen/Qwen3-4B",
+      "base_model:finetune:Qwen/Qwen3-4B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 38,
+    "downloads": 4997
+  },
+  "Alibaba-AAIG/YuFeng-XGuard-Reason-0.6B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "safetensors",
+      "qwen3",
+      "arxiv:2601.15588",
+      "region:us"
+    ],
+    "license": "unknown",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 3,
+    "downloads": 127
+  },
+  "Qwen/Qwen3-4B-Thinking-2507": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "conversational",
+      "arxiv:2505.09388",
+      "eval-results",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 575,
+    "downloads": 1184597
+  },
+  "Qwen/Qwen3-4B-Thinking-2507-FP8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "conversational",
+      "arxiv:2505.09388",
+      "base_model:Qwen/Qwen3-4B-Thinking-2507",
+      "base_model:quantized:Qwen/Qwen3-4B-Thinking-2507",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "fp8",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 63,
+    "downloads": 182918
+  },
+  "Qwen/Qwen3-4B-Instruct-2507": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "conversational",
+      "arxiv:2505.09388",
+      "eval-results",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 792,
+    "downloads": 6336987
+  },
+  "Qwen/Qwen3-4B-Instruct-2507-FP8": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "conversational",
+      "arxiv:2505.09388",
+      "base_model:Qwen/Qwen3-4B-Instruct-2507",
+      "base_model:quantized:Qwen/Qwen3-4B-Instruct-2507",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "fp8",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 73,
+    "downloads": 666078
+  },
+  "Qwen/Qwen3-Embedding-0.6B": {
+    "pipeline_tag": "feature-extraction",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "sentence-transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "transformers",
+      "sentence-similarity",
+      "feature-extraction",
+      "text-embeddings-inference",
+      "arxiv:2506.05176",
+      "base_model:Qwen/Qwen3-0.6B-Base",
+      "base_model:finetune:Qwen/Qwen3-0.6B-Base",
+      "endpoints_compatible",
+      "deploy:azure",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 956,
+    "downloads": 5616861
+  },
+  "Qwen/Qwen3-Embedding-4B": {
+    "pipeline_tag": "feature-extraction",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "sentence-transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "transformers",
+      "sentence-similarity",
+      "feature-extraction",
+      "text-embeddings-inference",
+      "arxiv:2506.05176",
+      "base_model:Qwen/Qwen3-4B-Base",
+      "base_model:finetune:Qwen/Qwen3-4B-Base",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 241,
+    "downloads": 1624032
+  },
+  "Qwen/Qwen3-Reranker-0.6B": {
+    "pipeline_tag": "text-ranking",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "text-ranking",
+      "arxiv:2506.05176",
+      "base_model:Qwen/Qwen3-0.6B-Base",
+      "base_model:finetune:Qwen/Qwen3-0.6B-Base",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 327,
+    "downloads": 928813
+  },
+  "Qwen/Qwen3-Reranker-4B": {
+    "pipeline_tag": "text-ranking",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "qwen3",
+      "text-generation",
+      "text-ranking",
+      "arxiv:2506.05176",
+      "base_model:Qwen/Qwen3-4B-Base",
+      "base_model:finetune:Qwen/Qwen3-4B-Base",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 121,
+    "downloads": 687210
+  },
+  "Ray2333/GRM-llama3.2-3B-rewardmodel-ft": {
+    "pipeline_tag": "text-classification",
+    "supported_tasks": [
+      "classification",
+      "sentiment-analysis"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "safetensors",
+      "llama",
+      "text-classification",
+      "dataset:Skywork/Skywork-Reward-Preference-80K-v0.2",
+      "arxiv:2406.10216",
+      "base_model:Ray2333/GRM-llama3.2-3B-sftreg",
+      "base_model:finetune:Ray2333/GRM-llama3.2-3B-sftreg",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 13,
+    "downloads": 1560
+  },
+  "Tele-AI/TeleChat2-3B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "pytorch",
+      "telechat",
+      "custom_code",
+      "arxiv:2104.09864",
+      "arxiv:2002.05202",
+      "arxiv:1910.07467",
+      "arxiv:2507.18013",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 2,
+    "downloads": 11920
+  },
+  "01-ai/Yi-Coder-1.5B": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "safetensors",
+      "llama",
+      "arxiv:2403.04652",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 24,
+    "downloads": 150
+  },
+  "01-ai/Yi-Coder-1.5B-Chat": {
+    "pipeline_tag": "text-generation",
+    "supported_tasks": [
+      "text-generation",
+      "classification",
+      "summarization",
+      "question-answering",
+      "sentiment-analysis",
+      "ner"
+    ],
+    "supported_languages": [
+      "en"
+    ],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "llama",
+      "text-generation",
+      "conversational",
+      "arxiv:2403.04652",
+      "base_model:01-ai/Yi-Coder-1.5B",
+      "base_model:finetune:01-ai/Yi-Coder-1.5B",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "license": "apache-2.0",
+    "max_context_length": 32768,
+    "description": "",
+    "likes": 42,
+    "downloads": 79
+  }
+}

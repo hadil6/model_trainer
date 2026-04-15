@@ -1,0 +1,57 @@
+{
+  "job_metadata": {
+    "job_id": "a1fe3404-d684-4238-ba46-1bf59905677c",
+    "created_at": "2026-04-07T12:56:18.073120Z",
+    "total_files": 1,
+    "status": "success"
+  },
+  "per_file": [
+    {
+      "metadata": {
+        "filename": "rapport_deep_agent_claude_final.pdf",
+        "file_kind": "pdf",
+        "size_bytes": 25173,
+        "status": "success",
+        "duration_ms": 9618.32
+      },
+      "profile": {
+        "file_kind": "pdf",
+        "metadata": {
+          "filename": "rapport_deep_agent_claude_final.pdf",
+          "size_bytes": 25173,
+          "character_count": 14034,
+          "word_count": 2039,
+          "line_count": 329
+        },
+        "quality_checks": {
+          "garbled_ratio": 0.0,
+          "boilerplate_ratio": 0.0578,
+          "suspected_noise": [],
+          "structure_hints": [
+            "contains_heading_like_structure"
+          ]
+        },
+        "samples": {
+          "head": "RAPPORT TECHNIQUE Deep Agents & Fonctionnement de Claude Architecture, Processus Interne et Boucle Agentique Date : 02 April 2026 Sources : Anthropic Research & Engineering anthropic.com/research \u2014 anthropic.com/engineering Deep Agents & Fonctionnement de Claude \u2014 Rapport Technique Page 2 Table des mati\u00e8res 1 Qu'est-ce qu'un Deep Agent ? 2 Les quatre piliers fondamentaux 3 Comment Claude fonctionn",
+          "middle": "t 2) Detecter la langue et la tache 3) Chercher modele <= 4GB VRAM Je commence par le profiling.' }, { type: 'tool_use', name: 'profile_dataset', input: {file_path: 'dataset.csv'} } ] # Claude ecrit son plan ET appelle l'outil # dans la meme reponse API Deep Agents & Fonctionnement de Claude \u2014 Rapport Technique Page 7 3.4 La m\u00e9moire externe Pour les t\u00e2ches longues (plusieurs heures, plusieurs sess",
+          "tail": "form.claude.com/docs/en/agents-and-tools/agent-skills/overview Deep Agents & Fonctionnement de Claude \u2014 Rapport Technique Page 12 Ce rapport est bas\u00e9 exclusivement sur les publications officielles d'Anthropic. Toutes les donn\u00e9es chiffr\u00e9es proviennent de mesures r\u00e9elles sur l'utilisation de Claude Code en production, telles que publi\u00e9es dans les rapports de recherche d'Anthropic entre 2024 et 2026."
+        },
+        "warnings": [],
+        "risk_flags": []
+      },
+      "semantic_summary": "File type: pdf. Metadata keys: filename, size_bytes, character_count, word_count, line_count. Quality concerns: none.",
+      "warnings": [],
+      "risk_flags": []
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 0,
+    "total_columns_csv": 0,
+    "total_documents": 1,
+    "top_risk_flags": [],
+    "warnings": []
+  },
+  "semantic_summary": "Processed 1 documents. CSV rows total: 0, columns total: 0. Top risk flags: none.",
+  "warnings": [],
+  "risk_flags": []
+}

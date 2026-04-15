@@ -1,0 +1,22 @@
+{
+  "job_id": "cd3dd69a-0e82-41c0-9b42-75a8c927f6d0",
+  "status": "failed",
+  "total_files": 1,
+  "file_statuses": [
+    {
+      "filename": "rapport.pdf",
+      "status": "failed",
+      "file_kind": "pdf",
+      "warnings_count": 1,
+      "risk_count": 1
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 0,
+    "total_columns_csv": 0,
+    "total_documents": 1,
+    "top_risk_flags": [
+      "processing_exception"
+    ]
+  }
+}

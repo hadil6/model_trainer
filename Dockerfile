@@ -8,6 +8,14 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
+# Install DataFlow from local source
+COPY DataFlow/ ./DataFlow/
+RUN pip install --no-cache-dir -e ./DataFlow
+
+# Pre-download EasyOCR models so no network call is needed at runtime
+RUN python -c "import easyocr; easyocr.Reader(['en'], gpu=False, verbose=False)" \
+    || echo "EasyOCR model pre-download failed — will retry at runtime"
+
 COPY . .
 
 EXPOSE 8000

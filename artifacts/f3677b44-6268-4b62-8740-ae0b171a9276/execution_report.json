@@ -1,0 +1,31 @@
+{
+  "job_id": "f3677b44-6268-4b62-8740-ae0b171a9276",
+  "started_at": "2026-04-07T20:45:50.939508Z",
+  "finished_at": "2026-04-07T20:46:40.552875Z",
+  "status": "success",
+  "total_duration_ms": 49613.37,
+  "file_executions": [
+    {
+      "filename": "35383-Article Text-39450-1-2-20250410 (1).pdf",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 49618.41,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "openrouter",
+      "retries": 0,
+      "error": null
+    },
+    "per_file": [
+      {
+        "filename": "35383-Article Text-39450-1-2-20250410 (1).pdf",
+        "provider": "openrouter",
+        "retries": 0,
+        "error": null
+      }
+    ]
+  }
+}

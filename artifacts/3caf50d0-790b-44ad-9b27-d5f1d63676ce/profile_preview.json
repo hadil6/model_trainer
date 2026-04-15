@@ -1,0 +1,31 @@
+{
+  "job_id": "3caf50d0-790b-44ad-9b27-d5f1d63676ce",
+  "status": "success",
+  "total_files": 1,
+  "file_statuses": [
+    {
+      "filename": "clinical_trials_2025_2026.csv",
+      "status": "success",
+      "file_kind": "csv",
+      "warnings_count": 14,
+      "risk_count": 13
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 5000,
+    "total_columns_csv": 22,
+    "total_documents": 1,
+    "top_risk_flags": [
+      "high_missing_ratio:intervention",
+      "high_missing_ratio:phase_numeric",
+      "near_constant_column:condition_category",
+      "near_constant_column:enrollment_bucket",
+      "near_constant_column:has_results",
+      "near_constant_column:intervention",
+      "near_constant_column:is_industry_sponsored",
+      "near_constant_column:multi_country",
+      "near_constant_column:phase",
+      "near_constant_column:phase_numeric"
+    ]
+  }
+}

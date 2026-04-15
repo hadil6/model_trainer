@@ -1,0 +1,23 @@
+{
+  "job_id": "c6ca66b0-6a70-4d04-8921-49eb14bf758e",
+  "status": "success",
+  "total_files": 1,
+  "file_statuses": [
+    {
+      "filename": "sample.csv",
+      "status": "success",
+      "file_kind": "csv",
+      "warnings_count": 4,
+      "risk_count": 2
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 6,
+    "total_columns_csv": 4,
+    "total_documents": 1,
+    "top_risk_flags": [
+      "high_duplicate_row_ratio",
+      "high_missing_ratio:income"
+    ]
+  }
+}

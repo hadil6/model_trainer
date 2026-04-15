@@ -1,0 +1,31 @@
+{
+  "job_id": "3d9aeae0-41ad-4d04-9b28-eab1a7995aad",
+  "started_at": "2026-04-02T14:58:35.553500Z",
+  "finished_at": "2026-04-02T14:58:52.199803Z",
+  "status": "success",
+  "total_duration_ms": 16646.3,
+  "file_executions": [
+    {
+      "filename": "job_salary_prediction_dataset.csv",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 16646.26,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "openrouter",
+      "retries": 0,
+      "error": null
+    },
+    "per_file": [
+      {
+        "filename": "job_salary_prediction_dataset.csv",
+        "provider": "openrouter",
+        "retries": 0,
+        "error": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "job_id": "759380ac-d218-4e06-b487-b747aa302b2c",
+  "status": "failed",
+  "profile_artifact": {
+    "job_metadata": {
+      "job_id": "759380ac-d218-4e06-b487-b747aa302b2c",
+      "created_at": "2026-04-07T15:23:39.157305Z",
+      "total_files": 1,
+      "status": "failed"
+    },
+    "per_file": [
+      {
+        "metadata": {
+          "filename": "rapport.pdf",
+          "file_kind": "pdf",
+          "size_bytes": 1519999,
+          "status": "failed",
+          "duration_ms": 4799.18
+        },
+        "profile": {
+          "error": "<urlopen error [Errno -5] No address associated with hostname>"
+        },
+        "semantic_summary": "Profiling failed for this file.",
+        "warnings": [
+          "<urlopen error [Errno -5] No address associated with hostname>"
+        ],
+        "risk_flags": [
+          "processing_exception"
+        ]
+      }
+    ],
+    "merged_summary": {
+      "total_rows_csv": 0,
+      "total_columns_csv": 0,
+      "total_documents": 1,
+      "top_risk_flags": [
+        "processing_exception"
+      ],
+      "warnings": [
+        "rapport.pdf:<urlopen error [Errno -5] No address associated with hostname>"
+      ]
+    },
+    "semantic_summary": "Processed 1 documents. CSV rows total: 0, columns total: 0. Top risk flags: processing_exception.",
+    "warnings": [
+      "rapport.pdf:<urlopen error [Errno -5] No address associated with hostname>"
+    ],
+    "risk_flags": [
+      "processing_exception"
+    ]
+  },
+  "cleaned_data_metadata": {
+    "original_row_count": 0,
+    "cleaned_row_count": 0,
+    "rows_removed": 0,
+    "removal_reason_counts": {},
+    "null_values_filled": 0,
+    "duplicates_removed": 0,
+    "quality_improvement_score": 1.0
+  },
+  "qa_pairs": [],
+  "total_qa_pairs_generated": 0,
+  "data_cleaning_summary": "Cleaned 0 rows \u2192 0 rows. Removed 0 rows ({}). Generated 0 Q&A pairs."
+}

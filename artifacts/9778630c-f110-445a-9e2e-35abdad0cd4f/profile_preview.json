@@ -1,0 +1,20 @@
+{
+  "job_id": "9778630c-f110-445a-9e2e-35abdad0cd4f",
+  "status": "success",
+  "total_files": 1,
+  "file_statuses": [
+    {
+      "filename": "rapport_deep_agent_claude_final.pdf",
+      "status": "success",
+      "file_kind": "pdf",
+      "warnings_count": 0,
+      "risk_count": 0
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 0,
+    "total_columns_csv": 0,
+    "total_documents": 1,
+    "top_risk_flags": []
+  }
+}

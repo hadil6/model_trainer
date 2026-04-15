@@ -1,0 +1,31 @@
+{
+  "job_id": "3caf50d0-790b-44ad-9b27-d5f1d63676ce",
+  "started_at": "2026-03-31T15:54:02.404487Z",
+  "finished_at": "2026-03-31T15:54:10.032275Z",
+  "status": "success",
+  "total_duration_ms": 7627.79,
+  "file_executions": [
+    {
+      "filename": "clinical_trials_2025_2026.csv",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 7627.76,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "openrouter",
+      "retries": 0,
+      "error": null
+    },
+    "per_file": [
+      {
+        "filename": "clinical_trials_2025_2026.csv",
+        "provider": "openrouter",
+        "retries": 0,
+        "error": null
+      }
+    ]
+  }
+}

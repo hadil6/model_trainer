@@ -1,0 +1,44 @@
+{
+  "job_id": "f808aa9d-1cd6-4ea0-86f3-73e240d4e904",
+  "started_at": "2026-04-06T22:43:14.753727Z",
+  "finished_at": "2026-04-06T22:43:25.211148Z",
+  "status": "success",
+  "total_duration_ms": 10457.42,
+  "file_executions": [
+    {
+      "filename": "test_data.csv",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 5963.9,
+      "error": null
+    },
+    {
+      "filename": "test_doc.txt",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 4493.47,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "openrouter",
+      "retries": 0,
+      "error": null
+    },
+    "per_file": [
+      {
+        "filename": "test_data.csv",
+        "provider": "openrouter",
+        "retries": 0,
+        "error": null
+      },
+      {
+        "filename": "test_doc.txt",
+        "provider": "openrouter",
+        "retries": 0,
+        "error": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "instruction": "What is the average salary for roles with a Master's degree across all industries in this dataset?",
+    "input": "",
+    "output": "The average salary for roles with a Master's degree is **$171,576**. This is calculated from the salaries of **Frontend Developer ($166,626)**, **Cybersecurity Analyst ($260,612)**, **Data Scientist ($186,339)**, and **Data Analyst ($145,000)**—all of whom hold a Master's degree in the dataset.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the salary range for Cloud Engineers compare to that of Data Scientists?",
+    "input": "",
+    "output": "Cloud Engineers have a salary range of **$163,964 to $220,520**, with a mean of **$195,474**. In contrast, Data Scientists range from **$125,540 to $165,567**, averaging **$141,712**. Cloud Engineers earn **~38% more on average** than Data Scientists, despite overlapping industries like Technology and Healthcare.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the correlation between years of experience and salary for roles with remote work options?",
+    "input": "",
+    "output": "For roles with **remote work (Yes)**, experience ranges from **1 to 19 years**, while salaries range from **$126,097 to $260,612**. Notably, the **Cybersecurity Analyst (19 years, $260,612)** and **Frontend Developer (18 years, $166,626)** show a strong positive trend: higher experience correlates with higher salaries, though outliers like the **Cloud Engineer (13 years, $220,520)** suggest skill specialization also plays a role.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Are there any anomalies in the salary data for roles with a High School education?",
+    "input": "",
+    "output": "Yes, the **Backend Developer with 7 years of experience ($101,899)** and **Software Engineer with 2 years of experience ($90,286)** appear low compared to others with High School degrees. However, the **Cloud Engineer with 12 years of experience ($163,964)** and **Software Engineer with 9 years ($107,979)** show that experience significantly impacts salary, even without advanced degrees.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does the data imply about the value of certifications in the job market?",
+    "input": "",
+    "output": "Roles with **5 certifications** (e.g., **Cybersecurity Analyst, $260,612**) tend to earn higher salaries than those with fewer certifications. For example, a **Data Scientist with 5 certifications ($165,567)** earns **~15% more** than a **Data Scientist with 2 certifications ($153,129)**. However, the **Cloud Engineer with 3 certifications ($191,948)** suggests certifications alone aren’t the sole driver—skills and experience also matter.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the salary distribution differ between roles in the Technology and Finance industries?",
+    "input": "",
+    "output": "In **Technology**, salaries range from **$101,899 (Backend Developer)** to **$220,520 (Cloud Engineer)**, averaging **$150,000**. Meanwhile, **Finance** has only one entry—a **Cloud Engineer earning $220,520**—but this aligns with the higher end of the Technology range. The Finance role also has **13 years of experience**, suggesting specialized roles in Finance may command premium salaries despite fewer data points.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the highest-paid job title in this dataset, and what factors contribute to its salary?",
+    "input": "",
+    "output": "The **Cybersecurity Analyst** earns the highest salary at **$260,612**, with **19 years of experience**, a **Master’s degree**, **19 skills**, and **5 certifications**. This aligns with the trend that **high experience, advanced education, and specialization** (e.g., cybersecurity) drive top salaries, even in non-Technology industries like Education.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does remote work impact salary expectations for roles with similar experience levels?",
+    "input": "",
+    "output": "For **12 years of experience**, a **Cloud Engineer in Canada (remote: No) earns $191,948**, while a **Cloud Engineer in Singapore (remote: No) earns $163,964**. However, a **Frontend Developer with 11 years (remote: Yes) earns $138,067**, showing that **remote roles may not always correlate with higher salaries**—instead, **industry, company size, and specialization** play bigger roles.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the lowest salary in this dataset, and what factors might explain it?",
+    "input": "",
+    "output": "The lowest salary is **$90,286** for a **Software Engineer with 2 years of experience**, a **High School education**, **4 skills**, and **0 certifications**. This aligns with the pattern that **entry-level roles, minimal qualifications, and lack of certifications** significantly suppress earnings, even in stable industries like Government.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the salary for a role with a PhD compare to those with a Master’s or Bachelor’s?",
+    "input": "",
+    "output": "The **Data Scientist with a PhD ($165,567)** earns **~10% more** than the average **Master’s holder ($171,576)** but **~15% less** than the **Cybersecurity Analyst with a Master’s ($260,612)**. This suggests that **PhDs may not always translate to higher salaries**—instead, **role specialization and industry demand** (e.g., cybersecurity) drive premium compensation.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What insights can we derive about the relationship between skills count and salary?",
+    "input": "",
+    "output": "Roles with **19 skills** (e.g., **Cybersecurity Analyst, $260,612**) earn significantly more than those with **3–5 skills** (e.g., **Cloud Engineer, $191,948**). However, a **Frontend Developer with 19 skills ($137,186)** earns less than expected, indicating that **skills alone aren’t the sole determinant**—**job title, industry, and experience** also heavily influence salary outcomes.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the average salary for roles in the Manufacturing industry, and how does it compare to other industries?",
+    "input": "",
+    "output": "The **Manufacturing industry** has an average salary of **$160,800** (calculated from **Frontend Developer, $166,626**; **Cloud Engineer, $163,964**; and **Data Scientist, $165,567**). This is **~10% higher** than the overall average salary of **$145,718**, suggesting that **Manufacturing roles may offer competitive pay**, possibly due to specialized technical demands.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  }
+]

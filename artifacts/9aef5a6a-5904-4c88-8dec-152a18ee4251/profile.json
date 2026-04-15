@@ -1,0 +1,85 @@
+{
+  "job_metadata": {
+    "job_id": "9aef5a6a-5904-4c88-8dec-152a18ee4251",
+    "created_at": "2026-04-07T21:19:26.733593Z",
+    "total_files": 1,
+    "status": "success"
+  },
+  "per_file": [
+    {
+      "metadata": {
+        "filename": "pdf-exemple.pdf",
+        "file_kind": "pdf",
+        "size_bytes": 131213,
+        "status": "success",
+        "duration_ms": 18810.9
+      },
+      "profile": {
+        "file_kind": "pdf",
+        "metadata": {
+          "filename": "pdf-exemple.pdf",
+          "size_bytes": 131213,
+          "page_count": 1,
+          "character_count": 2603,
+          "word_count": 398,
+          "line_count": 34,
+          "has_images": true,
+          "total_images": 1,
+          "pages_with_images": [
+            1
+          ],
+          "has_tables": false,
+          "pages_with_tables": [],
+          "content_structure": "sparse_text",
+          "text_extraction_ratio": 0.0205,
+          "ocr_used": false
+        },
+        "quality_checks": {
+          "garbled_ratio": 0.0,
+          "boilerplate_ratio": 0.0,
+          "suspected_noise": [],
+          "structure_hints": [
+            "unstructured_or_light_structure"
+          ]
+        },
+        "samples": {
+          "head": "Fichier PDF d'exemple Le Portable Document Format (qui se traduit de l'anglais en \u00ab format de document portable \u00bb), g\u00e9n\u00e9ralement abr\u00e9g\u00e9 PDF, est un format de fichier informatique cr\u00e9\u00e9 par Adobe Systems. C'est un format ouvert dont les sp\u00e9cifications sont publiques et utilisables librement (certains \u00e9l\u00e9ments sont \u00e0 disposition sur le site Adobe). Il est d\u00e9riv\u00e9 du format PostScript et contient des d",
+          "middle": " universel PDF : on parle alors de formulaire PDF. Le PDF est consultable sur de tr\u00e8s nombreux appareils communicants (ordinateurs, assistants personnels num\u00e9riques / PDA, nouveaux t\u00e9l\u00e9phones hybrides...). En effet, le lecteur gratuit, nomm\u00e9 \u00ab Adobe Reader \u00bb est disponible sur de tr\u00e8s nombreuses plateformes et syst\u00e8mes d'exploitations : Mac OS, Windows, Linux, Palm OS, Pocket PC, Symbian OS, Sun S",
+          "tail": "IT et PDF-X. Cette version est principallement utilis\u00e9e dans l'industrie graphique lors de la s\u00e9paration des couleurs en quadrichromie, au niveau du RIP. Une nouvelle forme de fichiers PDF voit actuellement le jour. Dans ce dernier, le fichier image du texte est transform\u00e9 en vecteurs au lieu d'un fichier bitmap, ce qui permet l'all\u00e9gement du fichier ainsi que la capacit\u00e9 d'\u00eatre agrandi \u00e0 l'envie."
+        },
+        "full_text": "Fichier PDF d'exemple Le Portable Document Format (qui se traduit de l'anglais en \u00ab format de document portable \u00bb), g\u00e9n\u00e9ralement abr\u00e9g\u00e9 PDF, est un format de fichier informatique cr\u00e9\u00e9 par Adobe Systems. C'est un format ouvert dont les sp\u00e9cifications sont publiques et utilisables librement (certains \u00e9l\u00e9ments sont \u00e0 disposition sur le site Adobe). Il est d\u00e9riv\u00e9 du format PostScript et contient des donn\u00e9es au format XML. Le format PDF est un format de fichier qui pr\u00e9serve les polices, les images, les objets graphiques et la mise en forme de tout document source, quelles que soient l'application et la plate-forme utilis\u00e9es pour le cr\u00e9er. Les fichiers PDF peuvent \u00eatre cr\u00e9\u00e9s avec des options personnalis\u00e9es, tant aux niveaux de la compression des images et des textes, de la qualit\u00e9 d'impression du fichier, ainsi que du verrouillage (interdiction d'impression, de modification...). Le format PDF n'est pas un format statique mais un format interactif. Il est en effet possible (gr\u00e2ce \u00e0 Acrobat Pro) d'incorporer des champs de textes, des menus d\u00e9roulants, des choix, des calculs... sur un document universel PDF : on parle alors de formulaire PDF. Le PDF est consultable sur de tr\u00e8s nombreux appareils communicants (ordinateurs, assistants personnels num\u00e9riques / PDA, nouveaux t\u00e9l\u00e9phones hybrides...). En effet, le lecteur gratuit, nomm\u00e9 \u00ab Adobe Reader \u00bb est disponible sur de tr\u00e8s nombreuses plateformes et syst\u00e8mes d'exploitations : Mac OS, Windows, Linux, Palm OS, Pocket PC, Symbian OS, Sun Solaris Sparc, IBM AIX, HP-UX, OS/2 / Warp... De nombreux autes lecteurs dont certains sont des logiciels libres, existent \u00e9galement. La g\u00e9n\u00e9ration de documents dans ce format est possible \u00e0 l'aide de logiciels sp\u00e9cialis\u00e9s, d'imprimantes virtuelles mais elle est \u00e9galement possible automatiquement dans certaines suites bureautiques. C'est ainsi que ce format universel est consid\u00e9r\u00e9 comme le format mondial d'\u00e9change (et d'archivage) de documents \u00e9lectroniques. Il existe des variantes du format PDF de base, dit PDF 1.3 ou 1.4, des versions \u00ab rast\u00e9ris\u00e9es \u00bb (la rast\u00e9risation consiste \u00e0 transformer les textes modifiables en images matricielles fig\u00e9es accompagn\u00e9es des images d'illustration) dites PDF-IT et PDF-X. Cette version est principallement utilis\u00e9e dans l'industrie graphique lors de la s\u00e9paration des couleurs en quadrichromie, au niveau du RIP. Une nouvelle forme de fichiers PDF voit actuellement le jour. Dans ce dernier, le fichier image du texte est transform\u00e9 en vecteurs au lieu d'un fichier bitmap, ce qui permet l'all\u00e9gement du fichier ainsi que la capacit\u00e9 d'\u00eatre agrandi \u00e0 l'envie.",
+        "warnings": [
+          "ocr_failed:document closed"
+        ],
+        "risk_flags": [
+          "very_low_text_content"
+        ]
+      },
+      "semantic_summary": "### Semantic Profile for Orchestration\n\n**Modeling Use Cases:**\n1. **Workflow Automation:** Streamlining processes across multiple systems and applications.\n2. **Microservices Coordination:** Managing interactions between microservices in a cloud-native architecture.\n3. **Data Integration:** Consolidating data from various sources for analytics and reporting.\n4. **API Management:** Orchestrating API calls and responses for seamless integration.\n5. **Event-Driven Architectures:** Handling events and triggers to initiate workflows dynamically.\n\n**Risks:**\n1. **Complexity Management:** Increased complexity can lead to difficulties in troubleshooting and maintenance.\n2. **Dependency Issues:** Changes in one service may impact others, leading to cascading failures.\n3. **Performance Bottlenecks:** Over-reliance on orchestration can create performance issues if not optimized.\n4. **Security Vulnerabilities:** Exposed APIs and services may become targets for attacks if not properly secured.\n\n**Readiness:**\n- **Technical Infrastructure:** Ensure robust infrastructure capable of supporting orchestration tools.\n- **Skill Set:** Teams should possess knowledge of orchestration frameworks and best practices.\n- **Integration Capabilities:** Existing systems must be compatible with orchestration solutions.\n- **Monitoring and Governance:** Implement monitoring tools to track performance and compliance.\n\n### Summary\nOrchestration is vital for automating workflows and integrating services, particularly in microservices and cloud environments. While it offers significant benefits, organizations must be aware of the associated risks and ensure they have the necessary infrastructure and skills for successful implementation.",
+      "warnings": [
+        "ocr_failed:document closed"
+      ],
+      "risk_flags": [
+        "very_low_text_content"
+      ]
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 0,
+    "total_columns_csv": 0,
+    "total_documents": 1,
+    "top_risk_flags": [
+      "very_low_text_content"
+    ],
+    "warnings": [
+      "ocr_failed:document closed"
+    ]
+  },
+  "semantic_summary": "**Executive Semantic Summary for Multi-File Profiling Job**\n\n**Readiness:** The profiling job has identified a single document, but it contains no rows or columns, indicating a lack of usable data for analysis.\n\n**ML Objective Fit:** Given the absence of content, the current dataset does not support any machine learning objectives. Further data collection or sourcing is necessary to align with potential ML applications.\n\n**Blocking Risks:** The primary risk identified is \"very_low_text_content,\" which severely limits the dataset's utility. Additionally, the warning \"ocr_failed: document closed\" suggests issues with document processing that need to be addressed to ensure data accessibility.\n\n**Actionable Recommendations:**\n1. Investigate the source of the document to retrieve or generate usable data.\n2. Resolve OCR issues to enable successful text extraction.\n3. Consider alternative data sources to meet ML objectives.",
+  "warnings": [
+    "ocr_failed:document closed"
+  ],
+  "risk_flags": [
+    "very_low_text_content"
+  ]
+}

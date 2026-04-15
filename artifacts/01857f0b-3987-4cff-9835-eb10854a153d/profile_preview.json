@@ -1,0 +1,38 @@
+{
+  "job_id": "01857f0b-3987-4cff-9835-eb10854a153d",
+  "status": "success",
+  "total_files": 2,
+  "file_statuses": [
+    {
+      "filename": "35383-Article Text-39450-1-2-20250410 (3).pdf",
+      "status": "success",
+      "file_kind": "pdf",
+      "warnings_count": 0,
+      "risk_count": 0
+    },
+    {
+      "filename": "WA_Fn-UseC_-Telco-Customer-Churn.csv",
+      "status": "success",
+      "file_kind": "csv",
+      "warnings_count": 17,
+      "risk_count": 17
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 7043,
+    "total_columns_csv": 21,
+    "total_documents": 2,
+    "top_risk_flags": [
+      "near_constant_column:Churn",
+      "near_constant_column:Contract",
+      "near_constant_column:Dependents",
+      "near_constant_column:DeviceProtection",
+      "near_constant_column:InternetService",
+      "near_constant_column:MultipleLines",
+      "near_constant_column:OnlineBackup",
+      "near_constant_column:OnlineSecurity",
+      "near_constant_column:PaperlessBilling",
+      "near_constant_column:Partner"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "job_id": "39aede16-7450-4402-a322-802b1fa385a2",
+  "started_at": "2026-04-09T12:30:03.787997Z",
+  "finished_at": "2026-04-09T12:30:10.336824Z",
+  "status": "success",
+  "total_duration_ms": 6548.83,
+  "file_executions": [
+    {
+      "filename": "rapport_deep_agent_claude_final.pdf",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 6538.87,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "openrouter",
+      "retries": 0,
+      "error": null
+    }
+  }
+}

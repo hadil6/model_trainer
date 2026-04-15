@@ -1,0 +1,101 @@
+{
+  "job_id": "f3677b44-6268-4b62-8740-ae0b171a9276",
+  "status": "success",
+  "profile_artifact": {
+    "job_metadata": {
+      "job_id": "f3677b44-6268-4b62-8740-ae0b171a9276",
+      "created_at": "2026-04-07T20:45:50.939508Z",
+      "total_files": 1,
+      "status": "success"
+    },
+    "per_file": [
+      {
+        "metadata": {
+          "filename": "35383-Article Text-39450-1-2-20250410 (1).pdf",
+          "file_kind": "pdf",
+          "size_bytes": 603085,
+          "status": "success",
+          "duration_ms": 49618.29
+        },
+        "profile": {
+          "file_kind": "pdf",
+          "metadata": {
+            "filename": "35383-Article Text-39450-1-2-20250410 (1).pdf",
+            "size_bytes": 603085,
+            "page_count": 3,
+            "character_count": 12712,
+            "word_count": 1968,
+            "line_count": 256,
+            "has_images": true,
+            "total_images": 1,
+            "pages_with_images": [
+              2
+            ],
+            "has_tables": false,
+            "pages_with_tables": [],
+            "content_structure": "sparse_text",
+            "text_extraction_ratio": 0.0211,
+            "ocr_used": false
+          },
+          "quality_checks": {
+            "garbled_ratio": 0.0,
+            "boilerplate_ratio": 0.0,
+            "suspected_noise": [],
+            "structure_hints": [
+              "contains_heading_like_structure"
+            ]
+          },
+          "samples": {
+            "head": "SWIFT: A Scalable Lightweight Infrastructure for Fine-Tuning Yuze Zhao, Jintao Huang, Jinghan Hu, Xingjun Wang, Yunlin Mao, Daoze Zhang, Zeyinzi Jiang, Zhikai Wu, Baole Ai, Ang Wang, Wenmeng Zhou, Yingda Chen ModelScope Team, Alibaba Group {yuze.zyz, huangjintao.hjt, hujinghan.hjh, xingjun.wxj, maoyunlin.myl, zhangdaoze.zdz, zeyinzi.jzyz, wuzhikai.wzk, baole.abl, wangang.wa, wenmeng.zwm, yingda.ch",
+            "middle": "Face, and user-customized datasets. It can also pre-process the input data, including converting different datasets into a standard format. Tuners. Tuners can incorporate various tuning techniques in PEFT library to ensure compatibility and seamless op- eration. Additionally, SWIFT supports a much wider range of tuners than those in PEFT, including SCEdit (Jiang et al. 2023b), ResTuning (Jiang et ",
+            "tail": "and Stoica, I. 2024a. Judging LLM-as-a- judge with MT-bench and Chatbot Arena. In Proceedings of the 37th International Conference on Neural Information Processing Systems, NIPS \u201923. Red Hook, NY , USA: Curran Associates Inc. Zheng, Y .; Zhang, R.; Zhang, J.; Ye, Y .; Luo, Z.; Feng, Z.; and Ma, Y . 2024b. LlamaFactory: Unified Efficient Fine- Tuning of 100+ Language Models. arXiv:2403.13372. 29735"
+          },
+          "full_text": "SWIFT: A Scalable Lightweight Infrastructure for Fine-Tuning Yuze Zhao, Jintao Huang, Jinghan Hu, Xingjun Wang, Yunlin Mao, Daoze Zhang, Zeyinzi Jiang, Zhikai Wu, Baole Ai, Ang Wang, Wenmeng Zhou, Yingda Chen ModelScope Team, Alibaba Group {yuze.zyz, huangjintao.hjt, hujinghan.hjh, xingjun.wxj, maoyunlin.myl, zhangdaoze.zdz, zeyinzi.jzyz, wuzhikai.wzk, baole.abl, wangang.wa, wenmeng.zwm, yingda.chen}@alibaba-inc.com, Abstract Recent development in Large Language Models (LLMs) and Multi-modal Large Language Models (MLLMs) have achieved superior performance and generalization capabili- ties, covered extensive areas of traditional tasks. However, existing large model training frameworks support only a lim- ited number of models and techniques, particularly lacking in support for new models, which makes fine-tuning LLMs chal- lenging for most developers. Therefore, we develop SWIFT, a customizable one-stop infrastructure for large models. With support of over 350+ LLMs and 80+ MLLMs, SWIFT stands as the open-source framework that provide the most compre- hensive supportfor fine-tuning large models. In particular, it is the first training framework that provides systematic sup- port for MLLMs. Moreover, SWIFT integrates post-training processes such as inference, evaluation, and quantization, to facilitate fast adoptions of large models in various application scenarios, offering helpful utilities like benchmark compar- isons among different training techniques. Code \u2014 https://github.com/modelscope/ms-swift Introduction As the number of parameters and memory consumption of large models continue to rise, researchers have pro- posed numerous resource-efficient training techniques, such as LoRA (Hu et al. 2021), rsLoRA (Kalajdzievski 2023), DoRA (Liu et al. 2024b), and LLaMA-Pro (Wu et al. 2024). Additionally, quantization stands as another solution for re- ducing memory usage during training. Due to the vast dif- ferences and poor adaptability to different models of these techniques, efforts begin to emerge to unify these training interfaces. As a notable example, Hugging Face1 introduced the PEFT2, aiming at standardizing interfaces for efficient fine-tuning algorithms; and for quantization, it also devel- oped the Optimum3 library as a unified framework for vari- ous quantization methods. However, fine-tuning large mod- els still remains formidable for most developers, mainly be- cause these aforementioned solutions support only a limited Copyright \u00a9 2025, Association for the Advancement of Artificial Intelligence (www.aaai.org). All rights reserved. 1https://huggingface.co and https://github.com/huggingface 2https://github.com/huggingface/peft 3https://github.com/huggingface/optimum number of models and techniques, and especially lack sup- port for new models. Furthermore, to effectively ensure the model deployment, the post-training, such as inference and evaluation, are also steps in utilization of large models. To address these issues, we present SWIFT, an open- source framework to facilitate lightweight training and post- training of large models, with the following properties: \u2022 Comprehensiveness. SWIFT supports the pre-training, fine-tuning, and human alignment for 350+ LLM models and 80+ MLLM models, including all major open-source models and 160+ pure text and multi-modal datasets. Be- sides Transformer-based models, other model structures such as Mamba (Gu and Dao 2024) are also supported. \u2022 Flexible Usage.To enhance lightweight training, we im- plement or plant several SOTA tuners in SWIFT, which are designed to be used independent of our SWIFT train- ing loop to allow more flexible usage. \u2022 Full-chain Capability.SWIFT also integrate numerous post-training processes, including quantization, LoRA merging, evaluation (140+ pure text and multi-modal evaluation sets), as well as inference and deployment ca- pabilities against most LLMs and MLLMs. To our knowledge, SWIFT is the most comprehensive training framework and end-to-end solution for large mod- els so far, with the widest support for models and datasets (especially for MLLMs) and the fullest-chain capabilities. Related Works As the most popular instance of versatile training frame- works for large models, LLaMA-Factory (Zheng et al. 2024b) supports the training and human alignment of 100+ text LLMs. However, LLaMA-Factory support only a few multi-modal models, including LLaV A (Liu et al. 2024a), PaliGemma (Beyer et al. 2024), YI-VL (AI et al. 2024), and Qwen2-VL (Yang et al. 2024), which presents a notable limitation compared to SWIFT\u2019s support for 80+ MLLMs. The comparisons between other existing works, including Firefly4, FastChat (Zheng et al. 2024a), Axolotl 5, and LM- Flow (Diao et al. 2023), and SWIFT are given in Tab. 1. 4https://github.com/yangjianxin1/Firefly 5https://github.com/axolotl-ai-cloud/axolotl The Thirty-Ninth AAAI Conference on Artificial Intelligence (AAAI-25) 29733 LLaMA- Factory FireFly FastChat Axolotl LMFlow SWIFT (ours) LoRA, QLoRA \u2713 \u2713 \u2713 \u2713 \u2713 \u2713 LLaMA-Pro \u2713 \u2713 LongLoRA \u2713 \u2713 \u2713 \u2713 GaLore \u2713 \u2713 \u2713 Q-GaLore \u2713 \u2713 FourierFt \u2713 LoRA+ \u2713 \u2713 \u2713 LISA \u2713 \u2713 \u2713 DoRA, rsLoRA \u2713 \u2713 \u2713 UnSloth \u2713 \u2713 \u2713 \u2713 LLM-Pretrain \u2713 \u2713 \u2713 \u2713 \u2713 \u2713 LLM-Pretrain (Megatron) \u2713 LLM-SFT \u2713 \u2713 \u2713 \u2713 \u2713 \u2713 LLM-DPO \u2713 \u2713 \u2713 \u2713 \u2713 LLM-CPO \u2713 \u2713 LLM-ORPO \u2713 \u2713 \u2713 LLM-KTO \u2713 \u2713 \u2713 LLM-SimPO \u2713 \u2713 \u2713 MLLM-Pretrain 4 50+ MLLM-SFT 4 50+ MLLM-RLHF 4 50+ vLLM \u2713 \u2713 \u2713 \u2713 LMDeploy \u2713 LLM Evaluation 4 \u2713 \u2713 50 MLLM Evaluation 95 WEB-UI \u2713 \u2713 \u2713 Table 1: The comparison of supported training capabilities. Design and Implementations In this section, we introduce the architecture design of our SWIFT framework (shown in Fig. 1). Models. The model module includes a basic model loader that allows for flexible customization of model configura- tions. The patcher module is used to address various compat- ibility issues, ensuring smooth operation in different scenar- ios like single-GPU, multi-GPU, full-parameter, or LoRA training. The template module ensures that various models can correctly convert the actual coordinate values of the data into the coordinate values required by models. Datasets. The dataset module can load data by three ways: from ModelScope 6, Hugging Face, and user-customized datasets. It can also pre-process the input data, including converting different datasets into a standard format. Tuners. Tuners can incorporate various tuning techniques in PEFT library to ensure compatibility and seamless op- eration. Additionally, SWIFT supports a much wider range of tuners than those in PEFT, including SCEdit (Jiang et al. 2023b), ResTuning (Jiang et al. 2023a), LLaMA-Pro (Wu et al. 2024), LongLoRA (Chen et al. 2024), and LISA (Pan et al. 2024). These tuners can be used in combination and support offloading of deactivated tuners to CPU or meta de- vices. This integration allows tuners to be applied to not only models supported within SWIFT, but also external models. 6https://modelscope.cn and https://github.com/modelscope Figure 1: The framework of SWIFT. Trainer. Trainer module includes both the SFT/PT trainer and the human alignment trainer. The former is used for pre- dicting and training the cross-entropy of the next token; and the latter is used for training various RLHF algorithms. For RLHF of multi-modal models, we made additional modifi- cations and adaptations to ensure that all models can use any compliant alignment dataset. For pre-training, SWIFT sup- ports Megatron architecture models. Post-training. The inference and deployment are built on three backends: PyTorch Native (PT), vLLM, and LMDe- ploy, sharing identical arguments. For evaluation, SWIFT rely on the EvalScope7 framework from ModelScope Com- munity, supporting 140+ text and multi-modal evaluation sets, as well as custom evaluation datasets, covering most of the popular evaluation datasets. Various quantization meth- ods and exporting to Ollama are also supported. CLI and Web UI.To facilitate the use of SWIFT in actual production environments, we released SWIFT on PYPI and supported various functionalities via the command line. The highest-level interface is the web UI, where users can select different training stages and adjust various training hyper- parameters directly. After training starts, the UI will display training logs and loss or accuracy charts. The inference and deployment are also supported in web UI. This workflow is applicable to both pure text models and multi-modal models. Conclusion and Future Work This paper presents SWIFT, the most comprehensive multi- task training framework and end-to-end solution for large models to date. To continually track the advancements in large models, SWIFT is an ongoing project that is contin- uously maintained and updated. SWIFT fosters unprece- dented levels of scalability, efficiency, and adaptability, thereby pushing the boundaries of large model development. 7https://github.com/modelscope/evalscope 29734 References AI, .; :; Young, A.; Chen, B.; Li, C.; Huang, C.; Zhang, G.; Zhang, G.; Li, H.; Zhu, J.; Chen, J.; Chang, J.; Yu, K.; Liu, P.; Liu, Q.; Yue, S.; Yang, S.; Yang, S.; Yu, T.; Xie, W.; Huang, W.; Hu, X.; Ren, X.; Niu, X.; Nie, P.; Xu, Y .; Liu, Y .; Wang, Y .; Cai, Y .; Gu, Z.; Liu, Z.; and Dai, Z. 2024. Yi: Open Foundation Models by 01.AI. arXiv:2403.04652. Beyer, L.; Steiner, A.; Pinto, A. S.; Kolesnikov, A.; Wang, X.; Salz, D.; Neumann, M.; Alabdulmohsin, I.; Tschan- nen, M.; Bugliarello, E.; Unterthiner, T.; Keysers, D.; Kop- pula, S.; Liu, F.; Grycner, A.; Gritsenko, A.; Houlsby, N.; Kumar, M.; Rong, K.; Eisenschlos, J.; Kabra, R.; Bauer, M.; Bo \u02c7snjak, M.; Chen, X.; Minderer, M.; V oigtlaender, P.; Bica, I.; Balazevic, I.; Puigcerver, J.; Papalampidi, P.; Henaff, O.; Xiong, X.; Soricut, R.; Harmsen, J.; and Zhai, X. 2024. PaliGemma: A versatile 3B VLM for transfer. arXiv:2407.07726. Chen, Y .; Qian, S.; Tang, H.; Lai, X.; Liu, Z.; Han, S.; and Jia, J. 2024. LongLoRA: Efficient Fine-tuning of Long- Context Large Language Models. arXiv:2309.12307. Diao, S.; Pan, R.; Dong, H.; Shum, K. S.; Zhang, J.; Xiong, W.; and Zhang, T. 2023. Lmflow: An extensible toolkit for finetuning and inference of large foundation models. arXiv preprint arXiv:2306.12420. Gu, A.; and Dao, T. 2024. Mamba: Linear-Time Sequence Modeling with Selective State Spaces. arXiv:2312.00752. Hu, E. J.; Shen, Y .; Wallis, P.; Allen-Zhu, Z.; Li, Y .; Wang, S.; Wang, L.; and Chen, W. 2021. LoRA: Low-Rank Adap- tation of Large Language Models. arXiv:2106.09685. Jiang, Z.; Mao, C.; Huang, Z.; Ma, A.; Lv, Y .; Shen, Y .; Zhao, D.; and Zhou, J. 2023a. Res-Tuning: A Flexible and Efficient Tuning Paradigm via Unbinding Tuner from Back- bone. arXiv:2310.19859. Jiang, Z.; Mao, C.; Pan, Y .; Han, Z.; and Zhang, J. 2023b. SCEdit: Efficient and Controllable Image Diffusion Genera- tion via Skip Connection Editing. arXiv:2312.11392. Kalajdzievski, D. 2023. A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA. arXiv:2312.03732. Liu, H.; Li, C.; Li, Y .; and Lee, Y . J. 2024a. Improved Base- lines with Visual Instruction Tuning. arXiv:2310.03744. Liu, S.-Y .; Wang, C.-Y .; Yin, H.; Molchanov, P.; Wang, Y .-C. F.; Cheng, K.-T.; and Chen, M.-H. 2024b. DoRA: Weight-Decomposed Low-Rank Adaptation. arXiv:2402.09353. Pan, R.; Liu, X.; Diao, S.; Pi, R.; Zhang, J.; Han, C.; and Zhang, T. 2024. LISA: Layerwise Importance Sampling for Memory-Efficient Large Language Model Fine-Tuning. arXiv:2403.17919. Wu, C.; Gan, Y .; Ge, Y .; Lu, Z.; Wang, J.; Feng, Y .; Shan, Y .; and Luo, P. 2024. LLaMA Pro: Progressive LLaMA with Block Expansion. arXiv:2401.02415. Yang, A.; Yang, B.; Hui, B.; Zheng, B.; Yu, B.; Zhou, C.; Li, C.; Li, C.; Liu, D.; Huang, F.; Dong, G.; Wei, H.; Lin, H.; Tang, J.; Wang, J.; Yang, J.; Tu, J.; Zhang, J.; Ma, J.; Yang, J.; Xu, J.; Zhou, J.; Bai, J.; He, J.; Lin, J.; Dang, K.; Lu, K.; Chen, K.; Yang, K.; Li, M.; Xue, M.; Ni, N.; Zhang, P.; Wang, P.; Peng, R.; Men, R.; Gao, R.; Lin, R.; Wang, S.; Bai, S.; Tan, S.; Zhu, T.; Li, T.; Liu, T.; Ge, W.; Deng, X.; Zhou, X.; Ren, X.; Zhang, X.; Wei, X.; Ren, X.; Liu, X.; Fan, Y .; Yao, Y .; Zhang, Y .; Wan, Y .; Chu, Y .; Liu, Y .; Cui, Z.; Zhang, Z.; Guo, Z.; and Fan, Z. 2024. Qwen2 Technical Report. arXiv:2407.10671. Zheng, L.; Chiang, W.-L.; Sheng, Y .; Zhuang, S.; Wu, Z.; Zhuang, Y .; Lin, Z.; Li, Z.; Li, D.; Xing, E. P.; Zhang, H.; Gonzalez, J. E.; and Stoica, I. 2024a. Judging LLM-as-a- judge with MT-bench and Chatbot Arena. In Proceedings of the 37th International Conference on Neural Information Processing Systems, NIPS \u201923. Red Hook, NY , USA: Curran Associates Inc. Zheng, Y .; Zhang, R.; Zhang, J.; Ye, Y .; Luo, Z.; Feng, Z.; and Ma, Y . 2024b. LlamaFactory: Unified Efficient Fine- Tuning of 100+ Language Models. arXiv:2403.13372. 29735",
+          "warnings": [
+            "ocr_failed:document closed"
+          ],
+          "risk_flags": [
+            "very_low_text_content"
+          ]
+        },
+        "semantic_summary": "### Semantic Profile for Orchestration\n\n**Definition:**\nOrchestration refers to the automated arrangement, coordination, and management of complex computer systems, middleware, and services. It is essential for integrating various components in cloud computing, microservices, and data workflows.\n\n**Modeling Use Cases:**\n1. **Cloud Resource Management:** Automating the deployment and scaling of cloud resources based on demand.\n2. **Microservices Coordination:** Managing interactions between microservices to ensure seamless communication and data flow.\n3. **Data Pipeline Automation:** Orchestrating data ingestion, transformation, and loading processes in ETL (Extract, Transform, Load) workflows.\n4. **CI/CD Pipelines:** Automating software development processes, including testing and deployment.\n5. **Event-Driven Architectures:** Coordinating responses to events across distributed systems.\n\n**Risks:**\n1. **Complexity:** Increased complexity can lead to difficulties in troubleshooting and maintenance.\n2. **Single Point of Failure:** Centralized orchestration can create vulnerabilities if the orchestrator fails.\n3. **Performance Bottlenecks:** Inefficient orchestration can slow down system performance and responsiveness.\n4. **Security Vulnerabilities:** Improperly configured orchestration can expose systems to security threats.\n\n**Readiness:**\n- **Technical Infrastructure:** Ensure robust infrastructure capable of supporting orchestration tools and frameworks.\n- **Skill Set:** Teams should possess knowledge in orchestration tools (e.g., Kubernetes, Apache Airflow) and best practices.\n- **Integration Capability:** Systems should be designed for easy integration with orchestration solutions.\n- **Monitoring and Logging:** Implement comprehensive monitoring and logging to track orchestration processes and identify issues promptly.\n\n### Summary\nOrchestration is crucial for managing complex systems and workflows, with applications in cloud management, microservices, and data processing. While it offers significant benefits, organizations must be aware of the associated risks and ensure they have the necessary infrastructure and skills for effective implementation.",
+        "warnings": [
+          "ocr_failed:document closed"
+        ],
+        "risk_flags": [
+          "very_low_text_content"
+        ]
+      }
+    ],
+    "merged_summary": {
+      "total_rows_csv": 0,
+      "total_columns_csv": 0,
+      "total_documents": 1,
+      "top_risk_flags": [
+        "very_low_text_content"
+      ],
+      "warnings": [
+        "ocr_failed:document closed"
+      ]
+    },
+    "semantic_summary": "**Executive Semantic Summary for Multi-File Profiling Job**\n\n**Readiness:** The profiling job has encountered significant issues, with no rows or columns available for analysis. The presence of only one document suggests limited data for meaningful insights.\n\n**Likely ML Objective Fit:** Given the lack of content (very low text content), the current dataset is not suitable for machine learning objectives. Further data collection or document processing is necessary to establish a viable foundation for ML applications.\n\n**Blocking Risks:** The primary risk identified is the \"very low text content,\" which severely limits the potential for analysis. Additionally, the warning regarding \"ocr_failed: document closed\" indicates that the document was not successfully processed, further hindering readiness for any analytical tasks. Immediate attention is required to resolve these issues before proceeding.",
+    "warnings": [
+      "ocr_failed:document closed"
+    ],
+    "risk_flags": [
+      "very_low_text_content"
+    ]
+  },
+  "cleaned_data_metadata": {
+    "original_row_count": 12712,
+    "cleaned_row_count": 0,
+    "rows_removed": 12712,
+    "removal_reason_counts": {},
+    "null_values_filled": 0,
+    "duplicates_removed": 0,
+    "quality_improvement_score": 0.0
+  },
+  "qa_pairs": [],
+  "total_qa_pairs_generated": 0,
+  "data_cleaning_summary": "Cleaned 12712 rows \u2192 0 rows. Removed 12712 rows ({}). Generated 0 Q&A pairs."
+}

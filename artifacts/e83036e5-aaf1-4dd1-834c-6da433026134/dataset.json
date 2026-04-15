@@ -1,0 +1,188 @@
+[
+  {
+    "instruction": "What is the primary role of the backend in an AI-driven application?",
+    "input": "",
+    "output": "The backend acts as the central processing unit, connecting frontend user requests, AI agent execution, and database storage without performing machine learning itself—it coordinates, routes, and orchestrates workflows.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which technologies form the backend’s technical stack for this project?",
+    "input": "",
+    "output": "The backend stack includes FastAPI (Python), LangGraph (orchestrator), REST API, and WebSocket for seamless communication and workflow management.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the backend handle user authentication and security?",
+    "input": "",
+    "output": "Authentication is managed via JWT tokens: users register/login via `/auth/register` or `/auth/login`, receiving a token; all protected routes verify this token before processing requests.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What API endpoints are used for user registration and login?",
+    "input": "",
+    "output": "The `/auth/register` endpoint creates a user account, while `/auth/login` authenticates users and returns a JWT token for subsequent requests.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the backend process uploaded files like CSV or PDFs?",
+    "input": "",
+    "output": "The backend receives files via FastAPI, validates their format/size/extension, stores them in MinIO (S3-compatible), logs metadata in PostgreSQL, and returns a unique `dataset_id` to the frontend.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Where are uploaded file metadata stored, and what details are recorded?",
+    "input": "",
+    "output": "Metadata is stored in PostgreSQL and includes `user_id`, filename, size, file type, storage path, and upload timestamp for traceability and retrieval.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why does the backend use MinIO for file storage instead of a traditional database?",
+    "input": "",
+    "output": "MinIO is an S3-compatible object storage solution optimized for scalability and cost-efficiency, ideal for handling large files like CSVs or audio data without overloading a relational database.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What happens if a user uploads a file with an unsupported extension?",
+    "input": "",
+    "output": "The backend’s validation step rejects the upload immediately, preventing storage, and likely returns an error to the frontend to notify the user of the invalid format.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Where are file backups stored in this system, and what type of storage is used?",
+    "input": "",
+    "output": "File backups are stored in **MinIO**, which is an **S3-compatible object storage** solution designed for scalable and durable file storage.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What metadata about files is recorded in PostgreSQL, and why is this important?",
+    "input": "",
+    "output": "PostgreSQL records **user_id, nom (filename), taille (size), type (file format), chemin (path), and date**—this ensures traceability, versioning, and efficient retrieval for analytics or auditing.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the backend handle the launch of a pipeline, and what API endpoint is used?",
+    "input": "",
+    "output": "When a user clicks *Lancer Pipeline*, the backend receives a POST request to **`/api/pipeline/start`** with `dataset_id`, `task_type`, `langue`, and `budget_gpu`, then generates a **unique `run_id`** and delegates execution to LangGraph’s orchestrator.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What agents (C1–C5) are dispatched during pipeline execution, and in what order?",
+    "input": "",
+    "output": "The orchestrator dispatches agents sequentially: **C1 → C2 → C3 → C4 → C5**, where each handles stages like file detection, model selection, hyperparameter tuning, and validation before final evaluation.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the frontend receive real-time updates during pipeline execution?",
+    "input": "",
+    "output": "The backend streams logs from agents via **WebSocket** to the frontend, enabling live progress updates (e.g., token counts, model scores) without manual page refreshes—critical for user transparency.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What specific metrics or logs are shown to users during streaming, and why are they useful?",
+    "input": "",
+    "output": "Users see logs like **file type detection, token conversion stats, FAISS model selection scores, F1 metrics, and error rates**—these provide visibility into pipeline health, debugging clues, and validation confidence.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What happens if a model’s F1 score drops below a threshold during C3’s hyperparameter trials?",
+    "input": "",
+    "output": "If F1 scores (e.g., 0.81) are suboptimal, the system continues trials (e.g., adjusting `lr` or `rank`) until a threshold is met or explicitly stops—like in the example where **STOP** is triggered after F1=0.87.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the backend validate a model’s performance before returning results?",
+    "input": "",
+    "output": "The backend evaluates the model on a **test set of 120 pairs**, checks the error rate (e.g., 8%), and only marks it as **VALIDÉ** if performance meets predefined criteria—ensuring reliability before frontend display.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the error rate percentage reported for the validated model in the Backend Rapport?",
+    "input": "",
+    "output": "The error rate for the validated model is explicitly stated as 8 percent in the document.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the Backend retrieve and return aggregated results to the Frontend?",
+    "input": "",
+    "output": "The Backend aggregates results from PostgreSQL and MLflow, then returns them as a structured JSON via the GET endpoint `/api/results/{run_id}`.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What specific parameters are included in the JSON response for a model run?",
+    "input": "",
+    "output": "The JSON response includes `modele_selectionne`, `methode_peft`, `learning_rate`, `lora_rank`, `F1_final`, `taux_erreur`, `statut`, and `rapport_pdf` as key-value pairs.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What does the `statut` field indicate when set to 'VALIDE' for a model run?",
+    "input": "",
+    "output": "The `statut: 'VALIDE'` field confirms the model run has passed validation and is considered officially approved or correct.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the Backend handle the storage and retrieval of PDF reports for model runs?",
+    "input": "",
+    "output": "The Backend stores PDF reports (e.g., `/files/rapport_123.pdf`) and includes a `rapport_pdf` field in the JSON response to reference them.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What type of API routes does the Backend provide for managing historical model runs?",
+    "input": "",
+    "output": "The Backend provides CRUD (Create, Read, Update, Delete) API routes to let users view, compare, and manage past model runs.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What is the F1 score reported for the model run described in the Backend Rapport?",
+    "input": "",
+    "output": "The final F1 score for the model run is explicitly listed as 0.87 in the provided JSON response structure.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why is the `QLoRA` method mentioned alongside the `modele_selectionne` parameter?",
+    "input": "",
+    "output": "The `QLoRA` method is specified as the `methode_peft` (PEFT technique) used during training or fine-tuning of the selected `Qwen2.5-7B` model.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What are the primary CRUD operations available for managing user runs in the backend?",
+    "input": "",
+    "output": "The backend supports listing all runs via `GET /api/runs`, retrieving a single run’s details with `GET /api/runs/{id}`, and deleting a run (including associated files) with `DELETE /api/runs/{id}`.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What technologies are used to store and manage uploaded files in the backend?",
+    "input": "",
+    "output": "Uploaded files are validated by FastAPI, then stored in **MinIO** (S3-compatible) for binary data and **PostgreSQL** for metadata, ensuring scalability and reliability.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How can a user retrieve detailed logs for a specific run in the backend?",
+    "input": "",
+    "output": "Users can fetch complete logs for a run by calling `GET /api/runs/{id}/logs`, which streams real-time log data via WebSocket for live monitoring or historical analysis.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What role does the backend play in the AI pipeline orchestration?",
+    "input": "",
+    "output": "The backend triggers AI agents via **LangGraph** (orchestrator) and **MCP**, coordinating workflows without performing ML itself—it only validates inputs, stores outputs, and returns aggregated results.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does the backend ensure real-time updates for run metrics and logs?",
+    "input": "",
+    "output": "Real-time updates are pushed via **WebSocket**, allowing clients to stream logs and metrics dynamically without polling, improving responsiveness for live monitoring.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Where are generated PDF reports stored, and how can they be accessed?",
+    "input": "",
+    "output": "PDF reports are stored in **MinIO** (S3-compatible storage) and can be downloaded via the endpoint `GET /api/runs/{id}/rapport`, which triggers a direct file retrieval.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Why does the backend avoid performing machine learning tasks itself?",
+    "input": "",
+    "output": "The backend acts as a central orchestrator—it receives inputs, validates them, stores results in **PostgreSQL/MLflow**, and returns aggregated data, delegating ML execution to specialized agents via **LangGraph**.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  }
+]

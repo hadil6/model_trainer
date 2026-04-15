@@ -1,0 +1,391 @@
+{
+  "job_metadata": {
+    "job_id": "0b848474-8477-4472-bb40-040a0f187fc4",
+    "created_at": "2026-04-06T22:31:27.946077Z",
+    "total_files": 2,
+    "status": "success"
+  },
+  "per_file": [
+    {
+      "metadata": {
+        "filename": "test_data.csv",
+        "file_kind": "csv",
+        "size_bytes": 694,
+        "status": "success",
+        "duration_ms": 5742.48
+      },
+      "profile": {
+        "file_kind": "csv",
+        "metadata": {
+          "filename": "test_data.csv",
+          "size_bytes": 694,
+          "row_count": 20,
+          "column_count": 6,
+          "delimiter": ",",
+          "encoding": "ascii"
+        },
+        "quality_checks": {
+          "total_missing_values": 0,
+          "total_sentinel_values": 0,
+          "duplicate_row_count": 0,
+          "duplicate_row_ratio": 0.0,
+          "columns_with_sentinel_values": [],
+          "columns_with_whitespace_issues": [],
+          "columns_with_case_inconsistency": [],
+          "short_text_columns": [
+            "name",
+            "department"
+          ],
+          "columns_with_outliers": [],
+          "likely_id_columns": [
+            "name",
+            "salary"
+          ],
+          "possible_target_candidates": [
+            "age",
+            "department",
+            "name",
+            "performance_score",
+            "salary",
+            "years_experience"
+          ],
+          "high_null_columns": [],
+          "near_constant_columns": []
+        },
+        "columns": [
+          {
+            "name": "name",
+            "inferred_type": "String",
+            "null_ratio": 0.0,
+            "unique_ratio": 1.0,
+            "numeric_stats": null,
+            "sentinel_count": 0,
+            "has_whitespace_issues": false,
+            "has_case_inconsistency": false,
+            "avg_word_count": 1.0,
+            "outlier_count": null
+          },
+          {
+            "name": "age",
+            "inferred_type": "Int64",
+            "null_ratio": 0.0,
+            "unique_ratio": 0.95,
+            "numeric_stats": {
+              "min": 25,
+              "max": 45,
+              "mean": 34.05,
+              "std": 6.1599299380841375,
+              "q25": 29.0,
+              "q50": 34.0,
+              "q75": 38.0
+            },
+            "sentinel_count": 0,
+            "has_whitespace_issues": false,
+            "has_case_inconsistency": false,
+            "avg_word_count": null,
+            "outlier_count": 0
+          },
+          {
+            "name": "salary",
+            "inferred_type": "Int64",
+            "null_ratio": 0.0,
+            "unique_ratio": 1.0,
+            "numeric_stats": {
+              "min": 39000,
+              "max": 85000,
+              "mean": 60250.0,
+              "std": 14563.382342819881,
+              "q25": 47000.0,
+              "q50": 59000.0,
+              "q75": 71000.0
+            },
+            "sentinel_count": 0,
+            "has_whitespace_issues": false,
+            "has_case_inconsistency": false,
+            "avg_word_count": null,
+            "outlier_count": 0
+          },
+          {
+            "name": "department",
+            "inferred_type": "String",
+            "null_ratio": 0.0,
+            "unique_ratio": 0.2,
+            "numeric_stats": null,
+            "sentinel_count": 0,
+            "has_whitespace_issues": false,
+            "has_case_inconsistency": false,
+            "avg_word_count": 1.0,
+            "outlier_count": null
+          },
+          {
+            "name": "performance_score",
+            "inferred_type": "Float64",
+            "null_ratio": 0.0,
+            "unique_ratio": 1.0,
+            "numeric_stats": {
+              "min": 6.2,
+              "max": 9.3,
+              "mean": 7.9350000000000005,
+              "std": 0.9337389469507158,
+              "q25": 7.2,
+              "q50": 8.0,
+              "q75": 8.7
+            },
+            "sentinel_count": 0,
+            "has_whitespace_issues": false,
+            "has_case_inconsistency": false,
+            "avg_word_count": null,
+            "outlier_count": 0
+          },
+          {
+            "name": "years_experience",
+            "inferred_type": "Int64",
+            "null_ratio": 0.0,
+            "unique_ratio": 0.8,
+            "numeric_stats": {
+              "min": 1,
+              "max": 20,
+              "mean": 8.5,
+              "std": 5.880386668274549,
+              "q25": 4.0,
+              "q50": 7.0,
+              "q75": 12.0
+            },
+            "sentinel_count": 0,
+            "has_whitespace_issues": false,
+            "has_case_inconsistency": false,
+            "avg_word_count": null,
+            "outlier_count": 0
+          }
+        ],
+        "samples": {
+          "random_rows_seed": 42,
+          "rows": [
+            {
+              "name": "Quentin",
+              "age": 32,
+              "salary": 56000,
+              "department": "Engineering",
+              "performance_score": 8.6,
+              "years_experience": 6
+            },
+            {
+              "name": "Charlie",
+              "age": 42,
+              "salary": 78000,
+              "department": "Engineering",
+              "performance_score": 9.1,
+              "years_experience": 15
+            },
+            {
+              "name": "Frank",
+              "age": 45,
+              "salary": 85000,
+              "department": "Management",
+              "performance_score": 7.5,
+              "years_experience": 20
+            },
+            {
+              "name": "Olivia",
+              "age": 44,
+              "salary": 82000,
+              "department": "Management",
+              "performance_score": 9.0,
+              "years_experience": 18
+            },
+            {
+              "name": "Bob",
+              "age": 35,
+              "salary": 62000,
+              "department": "Marketing",
+              "performance_score": 7.2,
+              "years_experience": 8
+            },
+            {
+              "name": "Marie",
+              "age": 30,
+              "salary": 52000,
+              "department": "Engineering",
+              "performance_score": 8.4,
+              "years_experience": 5
+            },
+            {
+              "name": "Luc",
+              "age": 34,
+              "salary": 59000,
+              "department": "Sales",
+              "performance_score": 7.1,
+              "years_experience": 6
+            },
+            {
+              "name": "Thomas",
+              "age": 28,
+              "salary": 46000,
+              "department": "Sales",
+              "performance_score": 7.0,
+              "years_experience": 3
+            },
+            {
+              "name": "Rosa",
+              "age": 37,
+              "salary": 67000,
+              "department": "Marketing",
+              "performance_score": 7.4,
+              "years_experience": 10
+            },
+            {
+              "name": "Pierre",
+              "age": 25,
+              "salary": 39000,
+              "department": "Sales",
+              "performance_score": 6.2,
+              "years_experience": 1
+            },
+            {
+              "name": "Eve",
+              "age": 26,
+              "salary": 41000,
+              "department": "Engineering",
+              "performance_score": 8.9,
+              "years_experience": 2
+            },
+            {
+              "name": "Jacques",
+              "age": 27,
+              "salary": 43000,
+              "department": "Marketing",
+              "performance_score": 6.5,
+              "years_experience": 3
+            },
+            {
+              "name": "Henri",
+              "age": 29,
+              "salary": 47000,
+              "department": "Sales",
+              "performance_score": 7.8,
+              "years_experience": 4
+            },
+            {
+              "name": "Sophie",
+              "age": 41,
+              "salary": 79000,
+              "department": "Management",
+              "performance_score": 8.8,
+              "years_experience": 17
+            },
+            {
+              "name": "Nicolas",
+              "age": 36,
+              "salary": 64000,
+              "department": "Marketing",
+              "performance_score": 7.9,
+              "years_experience": 9
+            },
+            {
+              "name": "Grace",
+              "age": 33,
+              "salary": 58000,
+              "department": "Marketing",
+              "performance_score": 8.0,
+              "years_experience": 7
+            },
+            {
+              "name": "Alice",
+              "age": 28,
+              "salary": 45000,
+              "department": "Engineering",
+              "performance_score": 8.5,
+              "years_experience": 3
+            },
+            {
+              "name": "Isabelle",
+              "age": 38,
+              "salary": 71000,
+              "department": "Engineering",
+              "performance_score": 9.3,
+              "years_experience": 12
+            },
+            {
+              "name": "Karine",
+              "age": 40,
+              "salary": 76000,
+              "department": "Management",
+              "performance_score": 8.7,
+              "years_experience": 16
+            },
+            {
+              "name": "Diana",
+              "age": 31,
+              "salary": 55000,
+              "department": "Sales",
+              "performance_score": 6.8,
+              "years_experience": 5
+            }
+          ]
+        },
+        "warnings": [
+          "small_dataset_rows:20"
+        ],
+        "risk_flags": []
+      },
+      "semantic_summary": "### Semantic Profile for Orchestration\n\n**Modeling Use Cases:**\n1. **Data Integration:** Combining data from multiple sources for comprehensive analysis.\n2. **Workflow Automation:** Streamlining processes across departments (e.g., HR, Finance).\n3. **Performance Monitoring:** Tracking employee metrics (e.g., performance scores, salary trends).\n4. **Predictive Analytics:** Forecasting employee performance based on historical data.\n\n**Risks:**\n1. **Data Quality Issues:** Although current data shows no missing values or duplicates, future data integration may introduce inconsistencies.\n2. **Privacy Concerns:** Handling sensitive employee data (e.g., salary, performance) requires strict compliance with data protection regulations.\n3. **Model Bias:** Predictive models may inadvertently favor certain demographics if not carefully monitored.\n\n**Readiness:**\n- **Data Quality:** High readiness due to zero missing values, duplicates, or sentinel values.\n- **Data Structure:** Well-defined schema with clear types and relationships, facilitating effective modeling.\n- **Analytical Capability:** Sufficient historical data available for robust analysis and model training.\n\n### Summary\nThe dataset is well-prepared for orchestration tasks, with clear use cases in data integration and performance monitoring. However, attention must be paid to potential data quality issues and privacy risks as the orchestration processes scale.",
+      "warnings": [
+        "small_dataset_rows:20"
+      ],
+      "risk_flags": []
+    },
+    {
+      "metadata": {
+        "filename": "test_doc.txt",
+        "file_kind": "txt",
+        "size_bytes": 1976,
+        "status": "success",
+        "duration_ms": 7151.73
+      },
+      "profile": {
+        "file_kind": "txt",
+        "metadata": {
+          "filename": "test_doc.txt",
+          "size_bytes": 1976,
+          "encoding": "ascii",
+          "character_count": 1966,
+          "word_count": 269,
+          "line_count": 10
+        },
+        "quality_checks": {
+          "garbled_ratio": 0.0,
+          "boilerplate_ratio": 0.0,
+          "suspected_noise": [],
+          "structure_hints": [
+            "unstructured_or_light_structure"
+          ]
+        },
+        "samples": {
+          "head": "Introduction to Machine Learning in Healthcare Machine learning has revolutionized the healthcare industry by enabling faster and more accurate diagnoses. Deep learning algorithms can now detect diseases from medical imaging with accuracy comparable to experienced radiologists. This transformation began in the early 2010s when convolutional neural networks first demonstrated superhuman performance",
+          "middle": "tive Analytics for Patient Outcomes Hospitals use predictive models to identify patients at risk of readmission within 30 days. These models typically use features such as age, diagnosis codes, length of stay, and previous admission history. Random forests and gradient boosting machines have shown strong performance for this task, achieving AUC scores above 0.80 in multiple studies. Challenges and",
+          "tail": "opulations. Future Directions The future of healthcare AI lies in personalized medicine, where treatments are tailored to individual genetic profiles. Federated learning offers a promising approach to training models across multiple hospitals without sharing sensitive patient data. Furthermore, explainable AI techniques are being developed to help clinicians understand and trust model predictions."
+        },
+        "full_text": "Introduction to Machine Learning in Healthcare Machine learning has revolutionized the healthcare industry by enabling faster and more accurate diagnoses. Deep learning algorithms can now detect diseases from medical imaging with accuracy comparable to experienced radiologists. This transformation began in the early 2010s when convolutional neural networks first demonstrated superhuman performance on image classification tasks. Natural Language Processing in Clinical Settings Electronic health records contain vast amounts of unstructured text that can be analyzed using NLP techniques. Named entity recognition helps extract medication names, dosages, and diagnoses from clinical notes. Sentiment analysis can even be applied to patient feedback to improve care quality. Predictive Analytics for Patient Outcomes Hospitals use predictive models to identify patients at risk of readmission within 30 days. These models typically use features such as age, diagnosis codes, length of stay, and previous admission history. Random forests and gradient boosting machines have shown strong performance for this task, achieving AUC scores above 0.80 in multiple studies. Challenges and Ethical Considerations Despite the promise of AI in healthcare, several challenges remain. Data privacy is paramount when dealing with patient information. The HIPAA regulations in the United States and GDPR in Europe impose strict requirements on data handling. Additionally, algorithmic bias can lead to disparities in care if training data does not adequately represent diverse populations. Future Directions The future of healthcare AI lies in personalized medicine, where treatments are tailored to individual genetic profiles. Federated learning offers a promising approach to training models across multiple hospitals without sharing sensitive patient data. Furthermore, explainable AI techniques are being developed to help clinicians understand and trust model predictions.",
+        "warnings": [],
+        "risk_flags": []
+      },
+      "semantic_summary": "### Semantic Profile for Orchestration\n\n**Modeling Use Cases:**\n1. **Healthcare AI Integration**: Streamlining machine learning models for diagnostics and predictive analytics in healthcare settings.\n2. **Data Processing Pipelines**: Automating workflows for data ingestion, transformation, and analysis, particularly in environments with unstructured data (e.g., electronic health records).\n3. **Federated Learning**: Coordinating model training across multiple institutions while maintaining data privacy and compliance with regulations like HIPAA and GDPR.\n4. **Explainable AI**: Implementing orchestration to facilitate the integration of explainability frameworks into AI models, enhancing clinician trust and understanding.\n\n**Risks:**\n1. **Data Privacy Concerns**: Ensuring compliance with regulations when orchestrating data across different entities.\n2. **Algorithmic Bias**: Risk of perpetuating disparities in healthcare outcomes if training datasets are not representative.\n3. **Integration Complexity**: Challenges in harmonizing diverse data sources and systems can lead to operational inefficiencies.\n4. **Model Interpretability**: Difficulty in explaining model predictions may hinder clinician adoption and trust.\n\n**Readiness:**\n- **Data Quality**: High-quality, structured data is essential for effective orchestration; current data shows no garbled or boilerplate content.\n- **Infrastructure**: Organizations must have robust IT infrastructure to support orchestration tools and frameworks.\n- **Stakeholder Engagement**: Involvement of clinicians and data scientists is crucial for successful implementation and acceptance of orchestrated solutions.\n- **Regulatory Compliance**: Organizations must be prepared to navigate complex legal frameworks governing patient data usage. \n\n### Summary\nOrchestration in healthcare AI focuses on integrating machine learning models and data workflows while addressing risks related to privacy, bias, and complexity. Organizations should ensure data quality and compliance readiness to leverage orchestration effectively.",
+      "warnings": [],
+      "risk_flags": []
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 20,
+    "total_columns_csv": 6,
+    "total_documents": 2,
+    "top_risk_flags": [],
+    "warnings": [
+      "small_dataset_rows:20"
+    ]
+  },
+  "semantic_summary": "**Executive Semantic Summary for Multi-File Profiling Job**\n\n**Readiness:**  \nThe dataset comprises 20 rows and 6 columns across 2 documents. While the structure is established, the small size of the dataset may limit its effectiveness for robust analysis.\n\n**Likely ML Objective Fit:**  \nGiven the limited data volume, potential machine learning objectives may be constrained. However, exploratory analysis could still yield insights, particularly if the focus is on understanding relationships within a small dataset.\n\n**Blocking Risks:**  \nCurrently, there are no significant risk flags identified. However, the small dataset size is a notable warning, which may hinder model training and generalization capabilities. Further data collection is recommended to enhance the dataset's viability for machine learning applications.",
+  "warnings": [
+    "small_dataset_rows:20"
+  ],
+  "risk_flags": []
+}

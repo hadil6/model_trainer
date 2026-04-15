@@ -1,0 +1,47 @@
+{
+  "job_metadata": {
+    "job_id": "c90415b5-0f03-46a8-b1b8-11ca09c94ea8",
+    "created_at": "2026-04-07T21:35:54.889635Z",
+    "total_files": 1,
+    "status": "failed"
+  },
+  "per_file": [
+    {
+      "metadata": {
+        "filename": "rapport.pdf",
+        "file_kind": "pdf",
+        "size_bytes": 1519999,
+        "status": "failed",
+        "duration_ms": 204049.52
+      },
+      "profile": {
+        "error": "<urlopen error retrieval incomplete: got only 10928128 out of 77251756 bytes>"
+      },
+      "semantic_summary": "Profiling failed for this file.",
+      "warnings": [
+        "<urlopen error retrieval incomplete: got only 10928128 out of 77251756 bytes>"
+      ],
+      "risk_flags": [
+        "processing_exception"
+      ]
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 0,
+    "total_columns_csv": 0,
+    "total_documents": 1,
+    "top_risk_flags": [
+      "processing_exception"
+    ],
+    "warnings": [
+      "rapport.pdf:<urlopen error retrieval incomplete: got only 10928128 out of 77251756 bytes>"
+    ]
+  },
+  "semantic_summary": "**Executive Semantic Summary for Multi-File Profiling Job**\n\n**Readiness:**  \nThe profiling job has encountered significant issues, with no rows or columns available for analysis from the CSV files. Only one document (rapport.pdf) was processed, but it faced retrieval errors, indicating incomplete data.\n\n**Likely ML Objective Fit:**  \nDue to the absence of structured data from the CSV files, the potential for machine learning objectives is currently unfit. The incomplete document may not provide sufficient insights for model training or analysis.\n\n**Blocking Risks:**  \n- **Processing Exception:** The primary risk identified is a processing exception, which has halted the profiling job.\n- **Data Retrieval Warning:** The warning indicates that the document retrieval was incomplete, which could lead to further data integrity issues.\n\n**Actionable Recommendations:**  \n1. Investigate the retrieval error for rapport.pdf to ensure complete data access.\n2. Assess the CSV files for any underlying issues that may have led to zero rows and columns.\n3. Consider alternative data sources or formats to ensure readiness for ML objectives.",
+  "warnings": [
+    "rapport.pdf:<urlopen error retrieval incomplete: got only 10928128 out of 77251756 bytes>"
+  ],
+  "risk_flags": [
+    "processing_exception"
+  ]
+}

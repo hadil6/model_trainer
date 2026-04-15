@@ -1,0 +1,23 @@
+{
+  "job_id": "5c0fd523-bc6a-45b8-8395-89b319148ed9",
+  "status": "success",
+  "total_files": 1,
+  "file_statuses": [
+    {
+      "filename": "rapport.pdf",
+      "status": "success",
+      "file_kind": "pdf",
+      "warnings_count": 2,
+      "risk_count": 2
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 0,
+    "total_columns_csv": 0,
+    "total_documents": 1,
+    "top_risk_flags": [
+      "scanned_pdf_no_text",
+      "very_low_text_content"
+    ]
+  }
+}

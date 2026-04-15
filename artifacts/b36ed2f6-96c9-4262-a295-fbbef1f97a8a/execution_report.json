@@ -1,0 +1,31 @@
+{
+  "job_id": "b36ed2f6-96c9-4262-a295-fbbef1f97a8a",
+  "started_at": "2026-04-07T12:52:04.742235Z",
+  "finished_at": "2026-04-07T12:52:05.145748Z",
+  "status": "success",
+  "total_duration_ms": 403.51,
+  "file_executions": [
+    {
+      "filename": "rapport_deep_agent_claude_final.pdf",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 403.39,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "fallback",
+      "retries": 0,
+      "error": "[Errno 2] No such file or directory"
+    },
+    "per_file": [
+      {
+        "filename": "rapport_deep_agent_claude_final.pdf",
+        "provider": "fallback",
+        "retries": 0,
+        "error": "[Errno 2] No such file or directory"
+      }
+    ]
+  }
+}

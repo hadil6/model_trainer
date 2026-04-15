@@ -2,10 +2,10 @@ from pathlib import Path
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
-from fastapi.responses import FileResponse
+from fastapi.responses import JSONResponse, FileResponse
 from fastapi.staticfiles import StaticFiles
 
+from app.api.routes.orchestrator import router as orchestrator_router
 from app.api.routes.profiling import router as profiling_router
 from app.core.config import get_settings
 from app.core.logging_config import configure_logging
@@ -24,6 +24,7 @@ app.add_middleware(
 )
 
 app.include_router(profiling_router)
+app.include_router(orchestrator_router)
 
 frontend_dir = Path("frontend")
 if frontend_dir.exists():
@@ -35,7 +36,7 @@ def root():
     index = frontend_dir / "index.html"
     if index.exists():
         return FileResponse(str(index))
-    return JSONResponse({"message": "Profiling Agent API is running"})
+    return JSONResponse({"message": "Fine-Tuning Pipeline API is running"})
 
 
 @app.get("/health")

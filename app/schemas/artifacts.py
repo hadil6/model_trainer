@@ -90,9 +90,9 @@ class CleanedDataMetadata(StrictBaseModel):
     cleaned_row_count: int
     rows_removed: int
     removal_reason_counts: dict[str, int] = Field(default_factory=dict)
-    null_values_filled: int
-    duplicates_removed: int
-    quality_improvement_score: float = Field(ge=0.0, le=1.0)
+    null_values_filled: int = 0
+    duplicates_removed: int = 0
+    quality_improvement_score: float = Field(default=1.0, ge=0.0, le=1.0)
 
 
 class ProfilingOutput(StrictBaseModel):

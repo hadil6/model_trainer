@@ -1,0 +1,27 @@
+{
+  "job_id": "18e92d7b-cef6-4037-8fe9-2294ebca6e11",
+  "status": "success",
+  "total_files": 2,
+  "file_statuses": [
+    {
+      "filename": "35383-Article Text-39450-1-2-20250410 (2).pdf",
+      "status": "success",
+      "file_kind": "pdf",
+      "warnings_count": 0,
+      "risk_count": 0
+    },
+    {
+      "filename": "job_salary_prediction_dataset.csv",
+      "status": "success",
+      "file_kind": "csv",
+      "warnings_count": 0,
+      "risk_count": 0
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 250000,
+    "total_columns_csv": 10,
+    "total_documents": 2,
+    "top_risk_flags": []
+  }
+}

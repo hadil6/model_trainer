@@ -1,0 +1,31 @@
+{
+  "job_id": "8a3f347d-560d-4f72-a68a-6d44da89b7c5",
+  "started_at": "2026-03-30T22:21:49.939540Z",
+  "finished_at": "2026-03-30T22:21:55.836928Z",
+  "status": "success",
+  "total_duration_ms": 5897.39,
+  "file_executions": [
+    {
+      "filename": "sample.csv",
+      "status": "success",
+      "retries": 0,
+      "duration_ms": 5897.33,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "openrouter",
+      "retries": 0,
+      "error": null
+    },
+    "per_file": [
+      {
+        "filename": "sample.csv",
+        "provider": "openrouter",
+        "retries": 0,
+        "error": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "job_id": "a1fe3404-d684-4238-ba46-1bf59905677c",
+  "started_at": "2026-04-07T12:56:18.073120Z",
+  "finished_at": "2026-04-07T12:56:27.691488Z",
+  "status": "success",
+  "total_duration_ms": 9618.37,
+  "file_executions": [
+    {
+      "filename": "rapport_deep_agent_claude_final.pdf",
+      "status": "success",
+      "retries": 2,
+      "duration_ms": 9618.35,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "fallback",
+      "retries": 2,
+      "error": "[Errno -2] Name or service not known"
+    },
+    "per_file": [
+      {
+        "filename": "rapport_deep_agent_claude_final.pdf",
+        "provider": "fallback",
+        "retries": 2,
+        "error": "[Errno -5] No address associated with hostname"
+      }
+    ]
+  }
+}

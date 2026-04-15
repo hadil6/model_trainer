@@ -1,0 +1,158 @@
+{
+  "job_id": "3d9aeae0-41ad-4d04-9b28-eab1a7995aad",
+  "timestamp": "2026-04-02T15:00:10.810045+00:00",
+  "query_metadata": {
+    "task": "regression",
+    "domain": "salary prediction",
+    "description": "L'utilisateur souhaite prédire les salaires (colonne 'salary') en utilisant une régression sur les autres caractéristiques du dataset.",
+    "prompt_language": "fr",
+    "data_language": "en",
+    "modality": "tabular",
+    "total_rows": 250002,
+    "total_size_bytes": 17139137,
+    "quality_score": 0.7,
+    "num_classes": null,
+    "has_label_column": true,
+    "gpu_vram_gb": 4,
+    "max_model_params": "7B",
+    "quantization_required": true,
+    "preferred_finetuning_method": "lora",
+    "query_text": "Task: regression. Domain: salary prediction. Description: L'utilisateur souhaite prédire les salaires (colonne 'salary') en utilisant une régression sur les autres caractéristiques du dataset.. Data language: en. Modality: tabular. Dataset: 250002 rows. Quality: 0.70. VRAM: 4GB. Method: lora. quantization required."
+  },
+  "top_candidates": [
+    {
+      "model_id": "tencent/Hunyuan-1.8B-Instruct-FP8",
+      "swift_model_type": "hunyuan_v1_dense",
+      "family": "hunyuan_v1_dense",
+      "parameters_b": 1.8,
+      "similarity_score": 0.3174,
+      "supported_tasks": [
+        "text-generation",
+        "classification",
+        "summarization",
+        "question-answering",
+        "sentiment-analysis",
+        "ner"
+      ],
+      "supported_languages": [
+        "en"
+      ],
+      "max_context_length": 32768,
+      "min_vram_gb_qlora": 2.5,
+      "quantization_support": [
+        "bnb-4bit",
+        "bnb-8bit"
+      ],
+      "strengths": "1.8B SWIFT-compatible model (hunyuan_v1_dense)",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "hunyuan_v1_dense",
+        "text-generation",
+        "conversational",
+        "base_model:tencent/Hunyuan-4B-Pretrain",
+        "base_model:quantized:tencent/Hunyuan-4B-Pretrain",
+        "endpoints_compatible",
+        "compressed-tensors",
+        "region:us"
+      ]
+    },
+    {
+      "model_id": "tencent/Hunyuan-4B-Instruct-FP8",
+      "swift_model_type": "hunyuan_v1_dense",
+      "family": "hunyuan_v1_dense",
+      "parameters_b": 4.0,
+      "similarity_score": 0.3124,
+      "supported_tasks": [
+        "text-generation",
+        "classification",
+        "summarization",
+        "question-answering",
+        "sentiment-analysis",
+        "ner"
+      ],
+      "supported_languages": [
+        "en"
+      ],
+      "max_context_length": 32768,
+      "min_vram_gb_qlora": 4.0,
+      "quantization_support": [
+        "bnb-4bit",
+        "bnb-8bit"
+      ],
+      "strengths": "4.0B SWIFT-compatible model (hunyuan_v1_dense)",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "hunyuan_v1_dense",
+        "text-generation",
+        "conversational",
+        "base_model:tencent/Hunyuan-4B-Pretrain",
+        "base_model:quantized:tencent/Hunyuan-4B-Pretrain",
+        "endpoints_compatible",
+        "compressed-tensors",
+        "region:us"
+      ]
+    },
+    {
+      "model_id": "tencent/Hunyuan-0.5B-Instruct-FP8",
+      "swift_model_type": "hunyuan_v1_dense",
+      "family": "hunyuan_v1_dense",
+      "parameters_b": 0.5,
+      "similarity_score": 0.3019,
+      "supported_tasks": [
+        "text-generation",
+        "classification",
+        "summarization",
+        "question-answering",
+        "sentiment-analysis",
+        "ner"
+      ],
+      "supported_languages": [
+        "en"
+      ],
+      "max_context_length": 32768,
+      "min_vram_gb_qlora": 1.5,
+      "quantization_support": [
+        "bnb-4bit",
+        "bnb-8bit"
+      ],
+      "strengths": "0.5B SWIFT-compatible model (hunyuan_v1_dense)",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "hunyuan_v1_dense",
+        "text-generation",
+        "conversational",
+        "base_model:tencent/Hunyuan-0.5B-Instruct",
+        "base_model:quantized:tencent/Hunyuan-0.5B-Instruct",
+        "endpoints_compatible",
+        "compressed-tensors",
+        "region:us"
+      ]
+    }
+  ],
+  "selected_model": {
+    "model_id": "tencent/Hunyuan-1.8B-Instruct-FP8",
+    "swift_model_type": "hunyuan_v1_dense",
+    "parameters_b": 1.8,
+    "selection_reasoning": "Le modèle tencent/Hunyuan-1.8B-Instruct-FP8 a été sélectionné car il est le meilleur compromis entre performance et contraintes matérielles. Avec 1.8B de paramètres et une VRAM QLoRA de 2.5 GB, il tient confortablement dans les 4 GB de VRAM disponibles, contrairement au modèle 4B qui dépasse cette limite. Bien que le modèle 0.5B soit plus léger, sa capacité inférieure pourrait limiter ses performances sur une tâche de régression complexe comme la prédiction de salaires. De plus, tous les modèles supportent l'anglais, qui est la langue des données, et ont une longueur de contexte suffisante pour cette tâche."
+  },
+  "swift_config": {
+    "model_id": "tencent/Hunyuan-1.8B-Instruct-FP8",
+    "swift_model_type": "hunyuan_v1_dense",
+    "tuner_type": "lora",
+    "quant_method": "bnb",
+    "quant_bits": 4,
+    "lora_rank": 8,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": "all-linear",
+    "gradient_checkpointing": true,
+    "per_device_train_batch_size": 1,
+    "max_length": 512,
+    "num_train_epochs": 1,
+    "learning_rate": 0.0001,
+    "swift_cli_command": "swift sft --model tencent/Hunyuan-1.8B-Instruct-FP8 --tuner_type lora --quant_method bnb --quant_bits 4 --lora_rank 8 --lora_alpha 32 --lora_dropout 0.05 --target_modules all-linear --gradient_checkpointing true --per_device_train_batch_size 1 --max_length 512 --num_train_epochs 1 --learning_rate 1e-4"
+  }
+}

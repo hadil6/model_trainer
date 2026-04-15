@@ -1,0 +1,31 @@
+{
+  "job_id": "8bf8dda8-27d7-4f24-b549-95e418ae85fa",
+  "started_at": "2026-03-30T23:44:04.495872Z",
+  "finished_at": "2026-03-30T23:44:06.117485Z",
+  "status": "success",
+  "total_duration_ms": 1621.61,
+  "file_executions": [
+    {
+      "filename": "35383-Article Text-39450-1-2-20250410 (3).pdf",
+      "status": "success",
+      "retries": 2,
+      "duration_ms": 1621.59,
+      "error": null
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "fallback",
+      "retries": 2,
+      "error": "[Errno -2] Name or service not known"
+    },
+    "per_file": [
+      {
+        "filename": "35383-Article Text-39450-1-2-20250410 (3).pdf",
+        "provider": "fallback",
+        "retries": 2,
+        "error": "[Errno -2] Name or service not known"
+      }
+    ]
+  }
+}

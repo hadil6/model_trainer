@@ -1,0 +1,269 @@
+{
+  "job_metadata": {
+    "job_id": "9abedf73-7cac-4818-8208-1963a770bbae",
+    "created_at": "2026-03-30T15:14:23.089976Z",
+    "total_files": 3,
+    "status": "success"
+  },
+  "per_file": [
+    {
+      "metadata": {
+        "filename": "sample.csv",
+        "file_kind": "csv",
+        "size_bytes": 99,
+        "status": "success",
+        "duration_ms": 7043.92
+      },
+      "profile": {
+        "file_kind": "csv",
+        "metadata": {
+          "filename": "sample.csv",
+          "size_bytes": 99,
+          "row_count": 6,
+          "column_count": 4,
+          "delimiter": ",",
+          "encoding": "ascii"
+        },
+        "quality_checks": {
+          "duplicate_row_ratio": 0.3333,
+          "likely_id_columns": [],
+          "possible_target_candidates": [
+            "age",
+            "income",
+            "target",
+            "user_id"
+          ],
+          "high_null_columns": [
+            "income"
+          ],
+          "near_constant_columns": []
+        },
+        "columns": [
+          {
+            "name": "user_id",
+            "inferred_type": "Int64",
+            "null_ratio": 0.0,
+            "unique_ratio": 0.8333,
+            "numeric_stats": {
+              "min": 1,
+              "max": 5,
+              "mean": 3.0,
+              "std": 1.4142135623730951,
+              "q25": 2.0,
+              "q50": 3.0,
+              "q75": 4.0
+            }
+          },
+          {
+            "name": "age",
+            "inferred_type": "Int64",
+            "null_ratio": 0.1667,
+            "unique_ratio": 0.8333,
+            "numeric_stats": {
+              "min": 23,
+              "max": 41,
+              "mean": 31.4,
+              "std": 6.841052550594828,
+              "q25": 29.0,
+              "q50": 29.0,
+              "q75": 35.0
+            }
+          },
+          {
+            "name": "income",
+            "inferred_type": "Int64",
+            "null_ratio": 0.3333,
+            "unique_ratio": 0.8333,
+            "numeric_stats": {
+              "min": 42000,
+              "max": 98000,
+              "mean": 67750.0,
+              "std": 24554.361459151543,
+              "q25": 55000.0,
+              "q50": 76000.0,
+              "q75": 76000.0
+            }
+          },
+          {
+            "name": "target",
+            "inferred_type": "Int64",
+            "null_ratio": 0.0,
+            "unique_ratio": 0.3333,
+            "numeric_stats": {
+              "min": 0,
+              "max": 1,
+              "mean": 0.3333333333333333,
+              "std": 0.5163977794943223,
+              "q25": 0.0,
+              "q50": 0.0,
+              "q75": 1.0
+            }
+          }
+        ],
+        "samples": {
+          "random_rows_seed": 42,
+          "rows": [
+            {
+              "user_id": 3,
+              "age": 29,
+              "income": null,
+              "target": 0
+            },
+            {
+              "user_id": 2,
+              "age": 35,
+              "income": 76000,
+              "target": 1
+            },
+            {
+              "user_id": 4,
+              "age": 41,
+              "income": 98000,
+              "target": 1
+            },
+            {
+              "user_id": 3,
+              "age": 29,
+              "income": null,
+              "target": 0
+            },
+            {
+              "user_id": 1,
+              "age": 23,
+              "income": 42000,
+              "target": 0
+            },
+            {
+              "user_id": 5,
+              "age": null,
+              "income": 55000,
+              "target": 0
+            }
+          ]
+        },
+        "warnings": [
+          "duplicate_rows_detected:0.3333",
+          "missing_values:age:0.1667",
+          "missing_values:income:0.3333",
+          "small_dataset_rows:6"
+        ],
+        "risk_flags": [
+          "high_duplicate_row_ratio",
+          "high_missing_ratio:income"
+        ]
+      },
+      "semantic_summary": "### Semantic Profile for Orchestration\n\n**Modeling Use Cases:**\n1. **User Segmentation:** Analyze user demographics (age, income) to create targeted marketing strategies.\n2. **Predictive Modeling:** Use 'target' as a label for classification tasks to predict user behavior based on age and income.\n3. **Data Enrichment:** Integrate additional datasets to fill in missing values, particularly for income.\n\n**Risks:**\n1. **High Duplicate Row Ratio (33.33%):** May skew analysis and model training, leading to biased results.\n2. **High Missing Values in Income (33.33%):** Impacts the reliability of income-related insights and predictions.\n3. **Small Dataset Size (6 rows):** Limits the robustness of any model developed and may lead to overfitting.\n\n**Readiness:**\n- **Data Quality Issues:** Address duplicate rows and missing values before modeling.\n- **Data Enrichment Needed:** Consider augmenting the dataset to improve completeness and variability.\n- **Limited Usefulness for Complex Models:** Given the small size and quality issues, focus on simpler models or exploratory analysis until more data is available. \n\n### Action Items:\n1. Clean the dataset to remove duplicates.\n2. Impute or collect missing income values.\n3. Expand the dataset for more reliable modeling outcomes.",
+      "warnings": [
+        "duplicate_rows_detected:0.3333",
+        "missing_values:age:0.1667",
+        "missing_values:income:0.3333",
+        "small_dataset_rows:6"
+      ],
+      "risk_flags": [
+        "high_duplicate_row_ratio",
+        "high_missing_ratio:income"
+      ]
+    },
+    {
+      "metadata": {
+        "filename": "sample.txt",
+        "file_kind": "txt",
+        "size_bytes": 223,
+        "status": "success",
+        "duration_ms": 6272.09
+      },
+      "profile": {
+        "file_kind": "txt",
+        "metadata": {
+          "filename": "sample.txt",
+          "size_bytes": 223,
+          "encoding": "ascii",
+          "character_count": 213,
+          "word_count": 32,
+          "line_count": 7
+        },
+        "quality_checks": {
+          "garbled_ratio": 0.0359,
+          "boilerplate_ratio": 0.2857,
+          "suspected_noise": [],
+          "structure_hints": [
+            "contains_heading_like_structure"
+          ]
+        },
+        "samples": {
+          "head": "MODEL TRAINING NOTES 1. DATA OVERVIEW This document describes the training corpus and labels. 2. QUALITY NOTES Most entries are clean. Most entries are clean. Potential boilerplate appears in repeated footer text.",
+          "middle": "MODEL TRAINING NOTES 1. DATA OVERVIEW This document describes the training corpus and labels. 2. QUALITY NOTES Most entries are clean. Most entries are clean. Potential boilerplate appears in repeated footer text.",
+          "tail": "MODEL TRAINING NOTES 1. DATA OVERVIEW This document describes the training corpus and labels. 2. QUALITY NOTES Most entries are clean. Most entries are clean. Potential boilerplate appears in repeated footer text."
+        },
+        "warnings": [],
+        "risk_flags": []
+      },
+      "semantic_summary": "**Semantic Profile for Orchestration**\n\n**Modeling Use Cases:**\n1. **Workflow Automation:** Streamlining processes across multiple systems and applications.\n2. **Data Integration:** Coordinating data flows between disparate sources for unified analytics.\n3. **Microservices Management:** Orchestrating interactions between microservices in cloud environments.\n4. **Resource Allocation:** Dynamically managing resources in response to workload demands.\n\n**Risks:**\n1. **Complexity:** Increased orchestration complexity can lead to higher failure rates and maintenance challenges.\n2. **Dependency Management:** Mismanagement of dependencies can cause cascading failures across services.\n3. **Security Vulnerabilities:** Orchestration layers may introduce new attack vectors if not properly secured.\n4. **Performance Bottlenecks:** Inefficient orchestration can lead to latency and reduced system performance.\n\n**Readiness:**\n- **Current State:** The orchestration framework is operational with a moderate level of complexity.\n- **Quality Checks:** \n  - Garbled Ratio: 3.59% (acceptable)\n  - Boilerplate Ratio: 28.57% (potential concern)\n- **Actionable Insights:** \n  - Address boilerplate content to improve clarity and reduce redundancy.\n  - Regularly review and refine orchestration processes to mitigate risks and enhance performance. \n\nOverall, orchestration is poised for effective implementation but requires ongoing attention to quality and risk management.",
+      "warnings": [],
+      "risk_flags": []
+    },
+    {
+      "metadata": {
+        "filename": "sample.pdf",
+        "file_kind": "pdf",
+        "size_bytes": 686,
+        "status": "success",
+        "duration_ms": 5620.22
+      },
+      "profile": {
+        "file_kind": "pdf",
+        "metadata": {
+          "filename": "sample.pdf",
+          "size_bytes": 686,
+          "character_count": 59,
+          "word_count": 8,
+          "line_count": 2
+        },
+        "quality_checks": {
+          "garbled_ratio": 0.0,
+          "boilerplate_ratio": 0.0,
+          "suspected_noise": [],
+          "structure_hints": [
+            "unstructured_or_light_structure"
+          ]
+        },
+        "samples": {
+          "head": "Profiling Agent PDF Fixture Structured content for testing.",
+          "middle": "Profiling Agent PDF Fixture Structured content for testing.",
+          "tail": "Profiling Agent PDF Fixture Structured content for testing."
+        },
+        "warnings": [],
+        "risk_flags": []
+      },
+      "semantic_summary": "**Semantic Profile for Orchestration**\n\n**Modeling Use Cases:**\n1. **Workflow Automation**: Streamlining processes across multiple systems and applications.\n2. **Microservices Coordination**: Managing interactions and data flow between microservices in a distributed architecture.\n3. **Data Integration**: Combining data from various sources for unified access and analysis.\n4. **Event-Driven Architectures**: Responding to events in real-time to trigger workflows or processes.\n\n**Risks:**\n1. **Complexity Management**: Increased complexity can lead to difficulties in troubleshooting and maintenance.\n2. **Dependency Issues**: Reliance on multiple services can create points of failure.\n3. **Performance Bottlenecks**: Inefficient orchestration can slow down overall system performance.\n4. **Security Vulnerabilities**: Exposed interfaces may introduce security risks if not properly managed.\n\n**Readiness:**\n- **Infrastructure**: Ensure robust infrastructure capable of supporting orchestration tools.\n- **Skill Set**: Teams should possess skills in orchestration technologies and best practices.\n- **Integration Capabilities**: Assess existing systems for compatibility with orchestration frameworks.\n- **Monitoring Tools**: Implement monitoring solutions to track orchestration performance and health. \n\nThis profile provides a foundational understanding of orchestration, highlighting its applications, potential risks, and necessary preparations for effective implementation.",
+      "warnings": [],
+      "risk_flags": []
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 6,
+    "total_columns_csv": 4,
+    "total_documents": 3,
+    "top_risk_flags": [
+      "high_duplicate_row_ratio",
+      "high_missing_ratio:income"
+    ],
+    "warnings": [
+      "duplicate_rows_detected:0.3333",
+      "missing_values:age:0.1667",
+      "missing_values:income:0.3333",
+      "small_dataset_rows:6"
+    ]
+  },
+  "semantic_summary": "**Executive Semantic Summary: Multi-File Profiling Job**\n\n**Readiness:**\nThe dataset comprises 6 rows and 4 columns across 3 documents, indicating a small sample size that may limit comprehensive analysis. \n\n**ML Objective Fit:**\nGiven the presence of demographic features such as age and income, the dataset could potentially support predictive modeling, particularly in areas like customer segmentation or income prediction. However, the small size and data quality issues must be addressed first.\n\n**Blocking Risks:**\n1. **High Duplicate Row Ratio:** Approximately 33% of the rows are duplicates, which can skew analysis and model training.\n2. **High Missing Ratio for Income:** 33% of income values are missing, posing a significant risk for any income-related modeling.\n3. **Missing Values in Age:** 16.67% of age data is missing, which may affect demographic analysis.\n\n**Warnings:**\n- Duplicate rows detected at a rate of 33%.\n- Missing values in age (16.67%) and income (33%).\n- The small dataset size (6 rows) raises concerns about statistical validity.\n\n**Actionable Recommendations:**\n- Address duplicate rows to enhance data integrity.\n- Implement strategies to handle missing values, particularly for income, before proceeding with ML modeling.\n- Consider augmenting the dataset to improve robustness and reliability for analysis.",
+  "warnings": [
+    "duplicate_rows_detected:0.3333",
+    "missing_values:age:0.1667",
+    "missing_values:income:0.3333",
+    "small_dataset_rows:6"
+  ],
+  "risk_flags": [
+    "high_duplicate_row_ratio",
+    "high_missing_ratio:income"
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "job_metadata": {
+    "job_id": "c6ca66b0-6a70-4d04-8921-49eb14bf758e",
+    "created_at": "2026-03-30T21:54:39.269703Z",
+    "total_files": 1,
+    "status": "success"
+  },
+  "per_file": [
+    {
+      "metadata": {
+        "filename": "sample.csv",
+        "file_kind": "csv",
+        "size_bytes": 99,
+        "status": "success",
+        "duration_ms": 6036.53
+      },
+      "profile": {
+        "file_kind": "csv",
+        "metadata": {
+          "filename": "sample.csv",
+          "size_bytes": 99,
+          "row_count": 6,
+          "column_count": 4,
+          "delimiter": ",",
+          "encoding": "ascii"
+        },
+        "quality_checks": {
+          "duplicate_row_ratio": 0.3333,
+          "likely_id_columns": [],
+          "possible_target_candidates": [
+            "age",
+            "income",
+            "target",
+            "user_id"
+          ],
+          "high_null_columns": [
+            "income"
+          ],
+          "near_constant_columns": []
+        },
+        "columns": [
+          {
+            "name": "user_id",
+            "inferred_type": "Int64",
+            "null_ratio": 0.0,
+            "unique_ratio": 0.8333,
+            "numeric_stats": {
+              "min": 1,
+              "max": 5,
+              "mean": 3.0,
+              "std": 1.4142135623730951,
+              "q25": 2.0,
+              "q50": 3.0,
+              "q75": 4.0
+            }
+          },
+          {
+            "name": "age",
+            "inferred_type": "Int64",
+            "null_ratio": 0.1667,
+            "unique_ratio": 0.8333,
+            "numeric_stats": {
+              "min": 23,
+              "max": 41,
+              "mean": 31.4,
+              "std": 6.841052550594828,
+              "q25": 29.0,
+              "q50": 29.0,
+              "q75": 35.0
+            }
+          },
+          {
+            "name": "income",
+            "inferred_type": "Int64",
+            "null_ratio": 0.3333,
+            "unique_ratio": 0.8333,
+            "numeric_stats": {
+              "min": 42000,
+              "max": 98000,
+              "mean": 67750.0,
+              "std": 24554.361459151543,
+              "q25": 55000.0,
+              "q50": 76000.0,
+              "q75": 76000.0
+            }
+          },
+          {
+            "name": "target",
+            "inferred_type": "Int64",
+            "null_ratio": 0.0,
+            "unique_ratio": 0.3333,
+            "numeric_stats": {
+              "min": 0,
+              "max": 1,
+              "mean": 0.3333333333333333,
+              "std": 0.5163977794943223,
+              "q25": 0.0,
+              "q50": 0.0,
+              "q75": 1.0
+            }
+          }
+        ],
+        "samples": {
+          "random_rows_seed": 42,
+          "rows": [
+            {
+              "user_id": 5,
+              "age": null,
+              "income": 55000,
+              "target": 0
+            },
+            {
+              "user_id": 3,
+              "age": 29,
+              "income": null,
+              "target": 0
+            },
+            {
+              "user_id": 3,
+              "age": 29,
+              "income": null,
+              "target": 0
+            },
+            {
+              "user_id": 1,
+              "age": 23,
+              "income": 42000,
+              "target": 0
+            },
+            {
+              "user_id": 2,
+              "age": 35,
+              "income": 76000,
+              "target": 1
+            },
+            {
+              "user_id": 4,
+              "age": 41,
+              "income": 98000,
+              "target": 1
+            }
+          ]
+        },
+        "warnings": [
+          "duplicate_rows_detected:0.3333",
+          "missing_values:age:0.1667",
+          "missing_values:income:0.3333",
+          "small_dataset_rows:6"
+        ],
+        "risk_flags": [
+          "high_duplicate_row_ratio",
+          "high_missing_ratio:income"
+        ]
+      },
+      "semantic_summary": "### Semantic Profile for Orchestration\n\n**Modeling Use Cases:**\n- **User Segmentation:** Utilizing `age`, `income`, and `target` for demographic analysis and targeted marketing.\n- **Predictive Modeling:** Building models to predict `target` based on `user_id`, `age`, and `income`.\n- **Data Enrichment:** Integrating additional datasets to fill gaps in `income` and enhance user profiles.\n\n**Risks:**\n- **High Duplicate Row Ratio (33.33%):** May skew analysis and model training, leading to biased results.\n- **High Missing Values in `income` (33.33%) and `age` (16.67%):** Could impact model accuracy and reliability.\n- **Small Dataset Size (6 rows):** Limits generalizability of findings and model performance.\n\n**Readiness:**\n- **Data Quality Concerns:** Address duplicates and missing values before proceeding with modeling.\n- **Potential for Improvement:** Consider data augmentation or collection of additional data to enhance dataset size and completeness.\n- **Immediate Actions:** Clean the dataset by removing duplicates and imputing or removing missing values to ensure robust analysis.",
+      "warnings": [
+        "duplicate_rows_detected:0.3333",
+        "missing_values:age:0.1667",
+        "missing_values:income:0.3333",
+        "small_dataset_rows:6"
+      ],
+      "risk_flags": [
+        "high_duplicate_row_ratio",
+        "high_missing_ratio:income"
+      ]
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 6,
+    "total_columns_csv": 4,
+    "total_documents": 1,
+    "top_risk_flags": [
+      "high_duplicate_row_ratio",
+      "high_missing_ratio:income"
+    ],
+    "warnings": [
+      "duplicate_rows_detected:0.3333",
+      "missing_values:age:0.1667",
+      "missing_values:income:0.3333",
+      "small_dataset_rows:6"
+    ]
+  },
+  "semantic_summary": "**Executive Semantic Summary for Multi-File Profiling Job**\n\n**Readiness Assessment:**\nThe dataset comprises 6 rows and 4 columns, indicating a small sample size that may limit analytical robustness. The presence of only one document suggests a lack of diversity in the data source.\n\n**ML Objective Fit:**\nGiven the current structure, the dataset may be suitable for preliminary exploratory analysis or proof-of-concept machine learning tasks. However, the high ratio of missing values, particularly in the 'income' column (33.33%), and the presence of duplicate rows (33.33%) could hinder model training and predictive accuracy.\n\n**Blocking Risks:**\n1. **High Duplicate Row Ratio**: A significant portion of the dataset consists of duplicate entries, which can skew results and affect model performance.\n2. **High Missing Ratio in Income**: The substantial missing data in the 'income' field poses a critical risk for any analysis or modeling efforts, potentially leading to biased outcomes.\n\n**Recommendations:**\n- Address duplicate rows to ensure data integrity.\n- Implement strategies to handle missing values, particularly in the 'income' column, before proceeding with any machine learning initiatives. \n- Consider augmenting the dataset to enhance its size and diversity for more robust analysis.",
+  "warnings": [
+    "duplicate_rows_detected:0.3333",
+    "missing_values:age:0.1667",
+    "missing_values:income:0.3333",
+    "small_dataset_rows:6"
+  ],
+  "risk_flags": [
+    "high_duplicate_row_ratio",
+    "high_missing_ratio:income"
+  ]
+}

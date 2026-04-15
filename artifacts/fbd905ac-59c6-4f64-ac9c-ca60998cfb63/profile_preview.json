@@ -1,0 +1,20 @@
+{
+  "job_id": "fbd905ac-59c6-4f64-ac9c-ca60998cfb63",
+  "status": "success",
+  "total_files": 1,
+  "file_statuses": [
+    {
+      "filename": "marketing_campaign.csv",
+      "status": "success",
+      "file_kind": "csv",
+      "warnings_count": 0,
+      "risk_count": 0
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 2240,
+    "total_columns_csv": 1,
+    "total_documents": 1,
+    "top_risk_flags": []
+  }
+}

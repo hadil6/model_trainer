@@ -1,0 +1,287 @@
+{
+  "job_id": "e83036e5-aaf1-4dd1-834c-6da433026134",
+  "status": "success",
+  "profile_artifact": {
+    "job_metadata": {
+      "job_id": "e83036e5-aaf1-4dd1-834c-6da433026134",
+      "created_at": "2026-04-13T10:27:42.412873Z",
+      "total_files": 1,
+      "status": "success"
+    },
+    "per_file": [
+      {
+        "metadata": {
+          "filename": "Backend_Rapport (1).pdf",
+          "file_kind": "pdf",
+          "size_bytes": 9805,
+          "status": "success",
+          "duration_ms": 0.0
+        },
+        "profile": {
+          "file_kind": "pdf",
+          "metadata": {
+            "filename": "Backend_Rapport (1).pdf",
+            "size_bytes": 9805,
+            "page_count": 3,
+            "character_count": 4513,
+            "word_count": 688,
+            "line_count": 100,
+            "detected_language": "fr",
+            "has_images": false,
+            "total_images": 0,
+            "pages_with_images": [],
+            "has_tables": false,
+            "pages_with_tables": [],
+            "content_structure": "prose",
+            "text_extraction_ratio": 0.4626,
+            "ocr_used": false
+          },
+          "quality_checks": {
+            "garbled_ratio": 0.0,
+            "boilerplate_ratio": 0.03,
+            "suspected_noise": [],
+            "training_readiness": {
+              "language": "fr",
+              "sentence_count": 29,
+              "avg_sentence_length": 23.72,
+              "lexical_diversity": 0.574,
+              "short_sentence_ratio": 0.069,
+              "long_sentence_ratio": 0.069,
+              "training_suitability": 1.0,
+              "suitability_warnings": []
+            },
+            "structure_hints": [
+              "unstructured_or_light_structure"
+            ]
+          },
+          "samples": {
+            "head": "AI Model Trainer | Backend \u2014 R\u00f4le et Responsabilit\u00e9s Page 1 Le Backend \u2014 R\u00f4le et Responsabilit\u00e9s Techniques Plateforme AI Model Trainer | TALAN Tunisie Consulting Projet PFE \u00b7 DATA&AI-2025-06; \u00b7 Hadil SOUILEM \u00b7 ENICarthage Le Backend est le cerveau de l'application. Il fait le lien entre ce que l'utilisateur demande via le Frontend, ce que les agents IA ex\u00e9cutent, et ce qui est stock\u00e9 dans les bas",
+            "middle": "R\u00f4le et Responsabilit\u00e9s Page 2 4. Streaming en Temps R\u00e9el \u2014 WebSocket Pendant l'ex\u00e9cution du pipeline, le Backend re\u00e7oit les logs des agents via l'Orchestrateur et les pousse en temps r\u00e9el au Frontend via WebSocket. L'utilisateur voit la progression sans rafra\u00eechir la page. [C1] D\u00e9tection type fichier... PDF natif \u25a0 [C1] Conversion PyMuPDF... 1240 tokens \u25a0 [C2] Recherche FAISS Top-20 modeles candi",
+            "tail": "omplet des runs et configurations PostgreSQL Fichiers T\u00e9l\u00e9chargement rapports PDF et mod\u00e8les MinIO S3 Conclusion : Le Backend ne fait jamais de Machine Learning lui-m\u00eame. Son r\u00f4le est de recevoir, valider, stocker, coordonner et retourner. Il est le point central de l'application \u2014 REST pour les actions ponctuelles, WebSocket pour le streaming temps r\u00e9el, MCP pour la communication avec les agents."
+          },
+          "full_text": "Le Backend \u2014 R\u00f4le et Responsabilit\u00e9s\nTechniques\nPlateforme AI Model Trainer | TALAN Tunisie Consulting\nProjet PFE \u00b7 DATA&AI-2025-06; \u00b7 Hadil SOUILEM \u00b7 ENICarthage\nLe Backend est le cerveau de l'application. Il fait le lien entre ce que l'utilisateur demande via le\nFrontend, ce que les agents IA ex\u00e9cutent, et ce qui est stock\u00e9 dans les bases de donn\u00e9es. Il ne fait jamais\nde Machine Learning lui-m\u00eame \u2014 il coordonne, route et orchestre.\nStack technique : FastAPI (Python) + LangGraph (Orchestrateur) + REST API + WebSocket\n1. Gestion des Utilisateurs\nLe Backend g\u00e8re l'authentification et la s\u00e9curisation de toutes les routes via des tokens JWT (JSON Web\nToken). Chaque requ\u00eate entrante est v\u00e9rifi\u00e9e avant d'\u00eatre trait\u00e9e.\nPOST /auth/register \u2192 cr\u00e9er un compte utilisateur POST /auth/login \u2192\nauthentification \u2192 retourne token JWT GET /auth/me \u2192 r\u00e9cup\u00e9rer le profil connect\u00e9 \u2192\ntoutes les routes prot\u00e9g\u00e9es v\u00e9rifient le token JWT\n2. Gestion des Fichiers Upload\u00e9s\nQuand l'utilisateur uploade un fichier (CSV, PDF, audio\u2026), le Backend orchestre toute la cha\u00eene de\nr\u00e9ception, validation et stockage.\n\u00c9tape\nAction Backend\n1. R\u00e9ception\nFastAPI re\u00e7oit le fichier multipart/form-data\n2. Validation\nV\u00e9rifie format, taille, extension autoris\u00e9e\n3. Stockage fichier\nSauvegarde dans MinIO (stockage objet S3)\n4. M\u00e9tadonn\u00e9es\nEnregistre dans PostgreSQL : user_id, nom, taille, type, chemin, date\n5. Retour\nRetourne un dataset_id unique au Frontend\n3. Lancement et Gestion du Pipeline\nQuand l'utilisateur clique \"Lancer Pipeline\", le Backend re\u00e7oit la configuration, cr\u00e9e un run unique, et\nd\u00e9l\u00e8gue l'ex\u00e9cution \u00e0 l'Orchestrateur LangGraph qui dispatche les agents C1 \u00e0 C5.\nPOST /api/pipeline/start { dataset_id : 'abc123', task_type : 'classification',\nlangue : 'fr+ar', budget_gpu : '16GB' } \u2192 Backend cr\u00e9e un run_id unique \u2192 Enregistre\nla config dans PostgreSQL \u2192 Appelle l'Orchestrateur LangGraph \u2192 Orchestrateur\ndispatche : C1 \u2192 C2 \u2192 C3 \u2192 C4 \u2192 C5 \u2192 Retourne le run_id au Frontend\n\n4. Streaming en Temps R\u00e9el \u2014 WebSocket\nPendant l'ex\u00e9cution du pipeline, le Backend re\u00e7oit les logs des agents via l'Orchestrateur et les pousse en\ntemps r\u00e9el au Frontend via WebSocket. L'utilisateur voit la progression sans rafra\u00eechir la page.\n[C1] D\u00e9tection type fichier... PDF natif \u25a0 [C1] Conversion PyMuPDF... 1240 tokens \u25a0\n[C2] Recherche FAISS Top-20 modeles candidats... [C2] Modele selectionne : Qwen2.5-7B\nscore=0.924 [C3] Essai 1/3 \u2014 lr=2e-4, rank=16 \u2014 F1=0.81 \u25a0 [C3] Essai 2/3 \u2014 lr=1e-4,\nrank=32 \u2014 F1=0.87 \u25a0 STOP [C4] Evaluation sur 120 paires test set... [C4] Taux erreur\n= 8% \u2014 Modele VALIDE \u25a0\n5. R\u00e9cup\u00e9ration des R\u00e9sultats\nUne fois le pipeline termin\u00e9, le Backend agr\u00e8ge les r\u00e9sultats depuis PostgreSQL et MLflow et les\nretourne au Frontend sous forme JSON structur\u00e9.\nGET /api/results/{run_id} { modele_selectionne : 'Qwen2.5-7B', methode_peft :\n'QLoRA', learning_rate : 1e-4, lora_rank : 32, F1_final : 0.87, taux_erreur : 8%,\nstatut : 'VALIDE', rapport_pdf : '/files/rapport_123.pdf' }\n6. Gestion de l'Historique des Runs\nLe Backend expose un ensemble de routes CRUD permettant \u00e0 l'utilisateur de consulter, comparer et\ng\u00e9rer tous ses runs pass\u00e9s.\nRoute\nDescription\nGET /api/runs\nListe tous les runs de l'utilisateur\nGET /api/runs/{id}\nD\u00e9tail complet d'un run (config + m\u00e9triques)\nDELETE /api/runs/{id}\nSupprimer un run et ses fichiers associ\u00e9s\nGET /api/runs/{id}/logs\nR\u00e9cup\u00e9rer les logs complets du run\nGET /api/runs/{id}/rapport\nT\u00e9l\u00e9charger le rapport PDF g\u00e9n\u00e9r\u00e9 automatiquement\nTableau R\u00e9capitulatif \u2014 Responsabilit\u00e9s du Backend\nResponsabilit\u00e9\nCe que le Backend fait\nTechnologie\nAuth & S\u00e9curit\u00e9\nJWT \u2014 prot\u00e8ge toutes les routes API\nFastAPI Security\nUpload Fichiers\nRe\u00e7oit \u2192 valide \u2192 MinIO + PostgreSQL\nFastAPI UploadFile\nPipeline IA\nLance les agents via Orchestrateur LangGraph\nLangGraph / MCP\nStreaming Logs\nPousse logs et m\u00e9triques en temps r\u00e9el\nWebSocket\nR\u00e9sultats\nAgr\u00e8ge et retourne les donn\u00e9es finales\nPostgreSQL + MLflow\n\nHistorique Runs\nCRUD complet des runs et configurations\nPostgreSQL\nFichiers\nT\u00e9l\u00e9chargement rapports PDF et mod\u00e8les\nMinIO S3\nConclusion : Le Backend ne fait jamais de Machine Learning lui-m\u00eame. Son r\u00f4le est de recevoir,\nvalider, stocker, coordonner et retourner. Il est le point central de l'application \u2014 REST pour les\nactions ponctuelles, WebSocket pour le streaming temps r\u00e9el, MCP pour la communication avec les\nagents.",
+          "warnings": [],
+          "risk_flags": [],
+          "cleaning": {
+            "original_chars": 4536,
+            "cleaned_chars": 4333,
+            "removed_chars": 203,
+            "cleanup_ratio": 0.0448
+          }
+        },
+        "semantic_summary": "### **Semantic Profile: Orchestration (from Backend Context)**\n\n#### **Core Definition**\nOrchestration in this system refers to the **centralized coordination** of AI agent workflows (C1\u2013C5) via **LangGraph**, enabling:\n- **Task dispatching** (sequential/parallel execution).\n- **Real-time log streaming** (WebSocket) for frontend visibility.\n- **State management** (run_id, configs, metadata in PostgreSQL).\n\n---\n\n### **Key Characteristics**\n| **Aspect**          | **Details**                                                                 |\n|----------------------|-----------------------------------------------------------------------------|\n| **Technology**       | LangGraph (orchestrator), FastAPI (backend), WebSocket (streaming).         |\n| **Data Flow**        | Backend \u2192 Orchestrator \u2192 Agents \u2192 Logs \u2192 Frontend (real-time updates).      |\n| **Purpose**          | Coordinate complex pipelines (e.g., file processing, model inference).      |\n| **Dependencies**     | PostgreSQL (metadata), MinIO (storage), JWT (auth).                         |\n\n---\n\n### **Modeling Use Cases**\n1. **Workflow Automation**\n   - Model orchestration pipelines for multi-agent tasks (e.g., data preprocessing \u2192 model training \u2192 evaluation).\n   - *Example*: Dispatch agents C1 (file detection) \u2192 C2 (conversion) \u2192 C3 (FAISS search).\n\n2. **Real-Time Monitoring**\n   - Stream logs/progress to frontend via WebSocket for dynamic UX (e.g., progress bars, error alerts).\n\n3. **Resource Optimization**\n   - Allocate GPU/budget dynamically (e.g., `budget_gpu: '16GB'` in API calls) and track usage in PostgreSQL.\n\n4. **Audit & Reproducibility**\n   - Log all runs/configs (run_id, dataset_id, timestamps) for compliance/debugging.\n\n---\n\n### **Risks**\n| **Risk**                     | **Mitigation**                                                                 |\n|------------------------------|-------------------------------------------------------------------------------|\n| **Orchestrator Bottleneck**  | Monitor LangGraph latency; scale horizontally if needed.                       |\n| **Log Overload**             | Implement log compression/retention policies (e.g., PostgreSQL partitioning). |\n| **Agent Failures**           | Retry mechanisms + dead-letter queues for failed tasks.                       |\n| **Security Gaps**            | Validate all inputs (e.g., file formats) and restrict agent permissions.     |\n\n---\n\n### **Readiness Assessment**\n| **Criteria**               | **Status**       | **Notes**                                                                 |\n|-----------------------------|------------------|---------------------------------------------------------------------------|\n| **Data Quality**            | High             | Structured logs (PostgreSQL), clear API contracts (FastAPI).              |\n| **Tooling Maturity**        | Medium           | LangGraph is niche; vendor lock-in risk if proprietary.                   |\n| **Scalability**             | Low-Medium       | Vertical scaling tested; horizontal scaling unproven.                      |\n| **Documentation**           | Low              | Code snippets exist; lacks architectural diagrams or failure modes.        |\n| **Integration Readiness**   | High             | REST/WebSocket APIs well-defined; MinIO/PostgreSQL are standard.           |\n\n---\n### **Actionable Recommendations**\n1. **Document Orchestration Logic**\n   - Create a sequence diagram for C1\u2013C5 workflows and failure paths.\n2. **Benchmark Performance**\n   - Test LangGraph under load (e.g., 100 concurrent pipelines) and log throughput.\n3. **Add Circuit Breakers**\n   - Implement timeouts for agent calls to prevent cascading failures.\n4. **Enhance Observability**\n   - Add Prometheus metrics for pipeline duration, agent success rates, and WebSocket latency.\n5. **Plan for Failure Modes**\n   - Design a \"retry with fallback\" strategy (e.g., if C2 fails, reroute to C2-alt).\n\n---\n**Key Insight**: Orchestration here is **tightly coupled with backend state management** (PostgreSQL). Decoupling (e.g., via event-driven queues) could improve resilience.",
+        "warnings": [],
+        "risk_flags": []
+      }
+    ],
+    "merged_summary": {
+      "total_rows_csv": 0,
+      "total_columns_csv": 0,
+      "total_documents": 1,
+      "top_risk_flags": [],
+      "warnings": []
+    },
+    "semantic_summary": "**Executive Semantic Summary \u2013 Data Profiling Job**\n\n**Key Findings:**\n- **Single Document Processed:** Only **1 file** (not CSV) was analyzed, with **no row/column data** extracted.\n- **No Immediate Risks:** No critical risk flags detected.\n- **No Warnings:** No anomalies or issues flagged during profiling.\n\n**Actionable Recommendations:**\n1. **Verify File Scope:** Confirm if this was intentional (e.g., testing) or if additional files were missed. If not, reprocess the full dataset.\n2. **Check File Format:** Since no CSV data was parsed, ensure the analyzed file is the correct format (e.g., JSON, XML, or another structure).\n3. **Expand Profiling:** If this was a test, scale to full datasets to identify patterns, missing data, or inconsistencies.\n4. **Monitor for Risks:** With no flags, maintain vigilance for emerging issues in future runs.\n\n**Next Steps:**\n- Validate file inclusion criteria.\n- Re-run profiling with the complete dataset if needed.\n\n*Status: Complete (with caveats).*",
+    "warnings": [],
+    "risk_flags": []
+  },
+  "cleaned_data_metadata": {
+    "original_row_count": 4333,
+    "cleaned_row_count": 4333,
+    "rows_removed": 0,
+    "removal_reason_counts": {},
+    "null_values_filled": 0,
+    "duplicates_removed": 0,
+    "quality_improvement_score": 1.0
+  },
+  "qa_pairs": [
+    {
+      "question": "What is the primary role of the backend in an AI-driven application?",
+      "answer": "The backend acts as the central processing unit, connecting frontend user requests, AI agent execution, and database storage without performing machine learning itself\u2014it coordinates, routes, and orchestrates workflows.",
+      "source_file": "Backend_Rapport (1).pdf (seg 1)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Which technologies form the backend\u2019s technical stack for this project?",
+      "answer": "The backend stack includes FastAPI (Python), LangGraph (orchestrator), REST API, and WebSocket for seamless communication and workflow management.",
+      "source_file": "Backend_Rapport (1).pdf (seg 1)",
+      "confidence": 0.99
+    },
+    {
+      "question": "How does the backend handle user authentication and security?",
+      "answer": "Authentication is managed via JWT tokens: users register/login via `/auth/register` or `/auth/login`, receiving a token; all protected routes verify this token before processing requests.",
+      "source_file": "Backend_Rapport (1).pdf (seg 1)",
+      "confidence": 0.99
+    },
+    {
+      "question": "What API endpoints are used for user registration and login?",
+      "answer": "The `/auth/register` endpoint creates a user account, while `/auth/login` authenticates users and returns a JWT token for subsequent requests.",
+      "source_file": "Backend_Rapport (1).pdf (seg 1)",
+      "confidence": 0.99
+    },
+    {
+      "question": "How does the backend process uploaded files like CSV or PDFs?",
+      "answer": "The backend receives files via FastAPI, validates their format/size/extension, stores them in MinIO (S3-compatible), logs metadata in PostgreSQL, and returns a unique `dataset_id` to the frontend.",
+      "source_file": "Backend_Rapport (1).pdf (seg 1)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Where are uploaded file metadata stored, and what details are recorded?",
+      "answer": "Metadata is stored in PostgreSQL and includes `user_id`, filename, size, file type, storage path, and upload timestamp for traceability and retrieval.",
+      "source_file": "Backend_Rapport (1).pdf (seg 1)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Why does the backend use MinIO for file storage instead of a traditional database?",
+      "answer": "MinIO is an S3-compatible object storage solution optimized for scalability and cost-efficiency, ideal for handling large files like CSVs or audio data without overloading a relational database.",
+      "source_file": "Backend_Rapport (1).pdf (seg 1)",
+      "confidence": 0.98
+    },
+    {
+      "question": "What happens if a user uploads a file with an unsupported extension?",
+      "answer": "The backend\u2019s validation step rejects the upload immediately, preventing storage, and likely returns an error to the frontend to notify the user of the invalid format.",
+      "source_file": "Backend_Rapport (1).pdf (seg 1)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Where are file backups stored in this system, and what type of storage is used?",
+      "answer": "File backups are stored in **MinIO**, which is an **S3-compatible object storage** solution designed for scalable and durable file storage.",
+      "source_file": "Backend_Rapport (1).pdf (seg 2)",
+      "confidence": 0.99
+    },
+    {
+      "question": "What metadata about files is recorded in PostgreSQL, and why is this important?",
+      "answer": "PostgreSQL records **user_id, nom (filename), taille (size), type (file format), chemin (path), and date**\u2014this ensures traceability, versioning, and efficient retrieval for analytics or auditing.",
+      "source_file": "Backend_Rapport (1).pdf (seg 2)",
+      "confidence": 0.99
+    },
+    {
+      "question": "How does the backend handle the launch of a pipeline, and what API endpoint is used?",
+      "answer": "When a user clicks *Lancer Pipeline*, the backend receives a POST request to **`/api/pipeline/start`** with `dataset_id`, `task_type`, `langue`, and `budget_gpu`, then generates a **unique `run_id`** and delegates execution to LangGraph\u2019s orchestrator.",
+      "source_file": "Backend_Rapport (1).pdf (seg 2)",
+      "confidence": 0.99
+    },
+    {
+      "question": "What agents (C1\u2013C5) are dispatched during pipeline execution, and in what order?",
+      "answer": "The orchestrator dispatches agents sequentially: **C1 \u2192 C2 \u2192 C3 \u2192 C4 \u2192 C5**, where each handles stages like file detection, model selection, hyperparameter tuning, and validation before final evaluation.",
+      "source_file": "Backend_Rapport (1).pdf (seg 2)",
+      "confidence": 0.99
+    },
+    {
+      "question": "How does the frontend receive real-time updates during pipeline execution?",
+      "answer": "The backend streams logs from agents via **WebSocket** to the frontend, enabling live progress updates (e.g., token counts, model scores) without manual page refreshes\u2014critical for user transparency.",
+      "source_file": "Backend_Rapport (1).pdf (seg 2)",
+      "confidence": 0.99
+    },
+    {
+      "question": "What specific metrics or logs are shown to users during streaming, and why are they useful?",
+      "answer": "Users see logs like **file type detection, token conversion stats, FAISS model selection scores, F1 metrics, and error rates**\u2014these provide visibility into pipeline health, debugging clues, and validation confidence.",
+      "source_file": "Backend_Rapport (1).pdf (seg 2)",
+      "confidence": 0.99
+    },
+    {
+      "question": "What happens if a model\u2019s F1 score drops below a threshold during C3\u2019s hyperparameter trials?",
+      "answer": "If F1 scores (e.g., 0.81) are suboptimal, the system continues trials (e.g., adjusting `lr` or `rank`) until a threshold is met or explicitly stops\u2014like in the example where **STOP** is triggered after F1=0.87.",
+      "source_file": "Backend_Rapport (1).pdf (seg 2)",
+      "confidence": 0.98
+    },
+    {
+      "question": "How does the backend validate a model\u2019s performance before returning results?",
+      "answer": "The backend evaluates the model on a **test set of 120 pairs**, checks the error rate (e.g., 8%), and only marks it as **VALID\u00c9** if performance meets predefined criteria\u2014ensuring reliability before frontend display.",
+      "source_file": "Backend_Rapport (1).pdf (seg 2)",
+      "confidence": 0.99
+    },
+    {
+      "question": "What is the error rate percentage reported for the validated model in the Backend Rapport?",
+      "answer": "The error rate for the validated model is explicitly stated as 8 percent in the document.",
+      "source_file": "Backend_Rapport (1).pdf (seg 3)",
+      "confidence": 0.99
+    },
+    {
+      "question": "How does the Backend retrieve and return aggregated results to the Frontend?",
+      "answer": "The Backend aggregates results from PostgreSQL and MLflow, then returns them as a structured JSON via the GET endpoint `/api/results/{run_id}`.",
+      "source_file": "Backend_Rapport (1).pdf (seg 3)",
+      "confidence": 0.99
+    },
+    {
+      "question": "What specific parameters are included in the JSON response for a model run?",
+      "answer": "The JSON response includes `modele_selectionne`, `methode_peft`, `learning_rate`, `lora_rank`, `F1_final`, `taux_erreur`, `statut`, and `rapport_pdf` as key-value pairs.",
+      "source_file": "Backend_Rapport (1).pdf (seg 3)",
+      "confidence": 0.99
+    },
+    {
+      "question": "What does the `statut` field indicate when set to 'VALIDE' for a model run?",
+      "answer": "The `statut: 'VALIDE'` field confirms the model run has passed validation and is considered officially approved or correct.",
+      "source_file": "Backend_Rapport (1).pdf (seg 3)",
+      "confidence": 0.99
+    },
+    {
+      "question": "How does the Backend handle the storage and retrieval of PDF reports for model runs?",
+      "answer": "The Backend stores PDF reports (e.g., `/files/rapport_123.pdf`) and includes a `rapport_pdf` field in the JSON response to reference them.",
+      "source_file": "Backend_Rapport (1).pdf (seg 3)",
+      "confidence": 0.98
+    },
+    {
+      "question": "What type of API routes does the Backend provide for managing historical model runs?",
+      "answer": "The Backend provides CRUD (Create, Read, Update, Delete) API routes to let users view, compare, and manage past model runs.",
+      "source_file": "Backend_Rapport (1).pdf (seg 3)",
+      "confidence": 0.99
+    },
+    {
+      "question": "What is the F1 score reported for the model run described in the Backend Rapport?",
+      "answer": "The final F1 score for the model run is explicitly listed as 0.87 in the provided JSON response structure.",
+      "source_file": "Backend_Rapport (1).pdf (seg 3)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Why is the `QLoRA` method mentioned alongside the `modele_selectionne` parameter?",
+      "answer": "The `QLoRA` method is specified as the `methode_peft` (PEFT technique) used during training or fine-tuning of the selected `Qwen2.5-7B` model.",
+      "source_file": "Backend_Rapport (1).pdf (seg 3)",
+      "confidence": 0.97
+    },
+    {
+      "question": "What are the primary CRUD operations available for managing user runs in the backend?",
+      "answer": "The backend supports listing all runs via `GET /api/runs`, retrieving a single run\u2019s details with `GET /api/runs/{id}`, and deleting a run (including associated files) with `DELETE /api/runs/{id}`.",
+      "source_file": "Backend_Rapport (1).pdf (seg 4)",
+      "confidence": 0.99
+    },
+    {
+      "question": "What technologies are used to store and manage uploaded files in the backend?",
+      "answer": "Uploaded files are validated by FastAPI, then stored in **MinIO** (S3-compatible) for binary data and **PostgreSQL** for metadata, ensuring scalability and reliability.",
+      "source_file": "Backend_Rapport (1).pdf (seg 4)",
+      "confidence": 0.99
+    },
+    {
+      "question": "How can a user retrieve detailed logs for a specific run in the backend?",
+      "answer": "Users can fetch complete logs for a run by calling `GET /api/runs/{id}/logs`, which streams real-time log data via WebSocket for live monitoring or historical analysis.",
+      "source_file": "Backend_Rapport (1).pdf (seg 4)",
+      "confidence": 0.99
+    },
+    {
+      "question": "What role does the backend play in the AI pipeline orchestration?",
+      "answer": "The backend triggers AI agents via **LangGraph** (orchestrator) and **MCP**, coordinating workflows without performing ML itself\u2014it only validates inputs, stores outputs, and returns aggregated results.",
+      "source_file": "Backend_Rapport (1).pdf (seg 4)",
+      "confidence": 0.99
+    },
+    {
+      "question": "How does the backend ensure real-time updates for run metrics and logs?",
+      "answer": "Real-time updates are pushed via **WebSocket**, allowing clients to stream logs and metrics dynamically without polling, improving responsiveness for live monitoring.",
+      "source_file": "Backend_Rapport (1).pdf (seg 4)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Where are generated PDF reports stored, and how can they be accessed?",
+      "answer": "PDF reports are stored in **MinIO** (S3-compatible storage) and can be downloaded via the endpoint `GET /api/runs/{id}/rapport`, which triggers a direct file retrieval.",
+      "source_file": "Backend_Rapport (1).pdf (seg 4)",
+      "confidence": 0.99
+    },
+    {
+      "question": "Why does the backend avoid performing machine learning tasks itself?",
+      "answer": "The backend acts as a central orchestrator\u2014it receives inputs, validates them, stores results in **PostgreSQL/MLflow**, and returns aggregated data, delegating ML execution to specialized agents via **LangGraph**.",
+      "source_file": "Backend_Rapport (1).pdf (seg 4)",
+      "confidence": 0.99
+    }
+  ],
+  "total_qa_pairs_generated": 31,
+  "data_cleaning_summary": "Generated 31 Q&A pairs across 1 files in 16 agent iterations."
+}

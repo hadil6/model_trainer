@@ -1,17 +1,25 @@
 from __future__ import annotations
 
-from fastapi import APIRouter, File, HTTPException, UploadFile
+import asyncio
+
+from fastapi import APIRouter, File, Form, HTTPException, UploadFile
 
 from app.core.config import get_settings
-from app.domain.services.profiling_agent import ProfilingAgentService
+from app.domain.services.data_agent import DataAgent
 
 router = APIRouter(prefix="/api/v1/profiling", tags=["profiling"])
 settings = get_settings()
-service = ProfilingAgentService()
+service = DataAgent()
 
 
 @router.post("/run")
-async def run_profiling(files: list[UploadFile] = File(...)) -> dict:
+async def run_profiling(
+    files: list[UploadFile] = File(...),
+    user_context: str = Form(default=""),
+    output_lang: str = Form(default=""),
+    tone: str = Form(default="conversational"),
+    task_type: str = Form(default="question-answering"),
+) -> dict:
     if not files:
         raise HTTPException(status_code=400, detail="No files provided")
 
@@ -27,4 +35,6 @@ async def run_profiling(files: list[UploadFile] = File(...)) -> dict:
             )
         loaded.append((file.filename, content))
 
-    return service.profile_files(loaded)
+    return await asyncio.to_thread(
+        service.profile_files, loaded, user_context, output_lang, tone, task_type,
+    )

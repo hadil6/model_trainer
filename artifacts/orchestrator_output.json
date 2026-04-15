@@ -1,0 +1,50 @@
+{
+  "job_id": "5adbc614-f72d-41e4-9fe7-bd2d5fcc368c",
+  "timestamp": "2026-04-09T13:33:13.956024+00:00",
+  "user_intent": {
+    "raw_prompt": "je veux faire un chatbot sur ce pdf",
+    "detected_language": "fr",
+    "detected_task": "question-answering",
+    "domain": "technical",
+    "task_confidence": 0.8,
+    "short_description": "Créer un chatbot pour répondre à des questions basées sur le contenu du PDF"
+  },
+  "dataset_summary": {
+    "modality": "text",
+    "total_files": 1,
+    "total_rows": null,
+    "total_size_bytes": 25173,
+    "quality_score": 0.9,
+    "detected_language_in_data": "fr",
+    "avg_text_length": 2039,
+    "num_classes": null,
+    "has_label_column": false,
+    "label_column_name": null
+  },
+  "constraints": {
+    "execution_env": "local",
+    "max_model_params": "7B",
+    "gpu_vram_gb": 4,
+    "quantization_required": true,
+    "preferred_finetuning_method": "lora"
+  },
+  "routing": {
+    "next_agents": [
+      "data_prep"
+    ],
+    "priority_agent": "data_prep",
+    "warnings": [
+      "Le volume de données est relativement faible"
+    ]
+  },
+  "feasibility": {
+    "status": "warning",
+    "blocking_reasons": [],
+    "warnings": [
+      "Le PDF contient des tables et des structures tabulaires qui peuvent rendre difficile l'extraction de l'information pertinente"
+    ],
+    "alternative_task": null,
+    "user_message": "La création d'un chatbot est possible, mais il est important de prendre en compte les limites du volume de données et de la structure du PDF"
+  },
+  "profiling_summary": null
+}

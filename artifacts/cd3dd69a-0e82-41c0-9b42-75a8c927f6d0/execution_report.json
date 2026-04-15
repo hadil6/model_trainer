@@ -1,0 +1,24 @@
+{
+  "job_id": "cd3dd69a-0e82-41c0-9b42-75a8c927f6d0",
+  "started_at": "2026-04-07T15:12:20.995805Z",
+  "finished_at": "2026-04-07T15:12:21.802938Z",
+  "status": "failed",
+  "total_duration_ms": 807.13,
+  "file_executions": [
+    {
+      "filename": "rapport.pdf",
+      "status": "failed",
+      "retries": 0,
+      "duration_ms": 807.11,
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    }
+  ],
+  "llm": {
+    "global": {
+      "provider": "fallback",
+      "retries": 2,
+      "error": "[Errno -2] Name or service not known"
+    },
+    "per_file": []
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "job_id": "dd4ee6fc-0648-4ba3-8914-6cff4c745ed0",
+  "status": "success",
+  "profile_artifact": {
+    "job_metadata": {
+      "job_id": "dd4ee6fc-0648-4ba3-8914-6cff4c745ed0",
+      "created_at": "2026-04-08T09:50:41.036442Z",
+      "total_files": 1,
+      "status": "success"
+    },
+    "per_file": [
+      {
+        "metadata": {
+          "filename": "pdf-exemple.pdf",
+          "file_kind": "pdf",
+          "size_bytes": 131213,
+          "status": "success",
+          "duration_ms": 90003.85
+        },
+        "profile": {
+          "file_kind": "pdf",
+          "metadata": {
+            "filename": "pdf-exemple.pdf",
+            "size_bytes": 131213,
+            "page_count": 1,
+            "character_count": 5195,
+            "word_count": 796,
+            "line_count": 41,
+            "has_images": true,
+            "total_images": 1,
+            "pages_with_images": [
+              1
+            ],
+            "has_tables": false,
+            "pages_with_tables": [],
+            "content_structure": "mixed_text_and_images",
+            "text_extraction_ratio": 0.0403,
+            "ocr_used": true
+          },
+          "quality_checks": {
+            "garbled_ratio": 0.0,
+            "boilerplate_ratio": 0.0,
+            "suspected_noise": [],
+            "structure_hints": [
+              "unstructured_or_light_structure"
+            ]
+          },
+          "samples": {
+            "head": "Fichier PDF d'exemple Le Portable Document Format (qui se traduit de l'anglais en \u00ab format de document portable \u00bb), g\u00e9n\u00e9ralement abr\u00e9g\u00e9 PDF, est un format de fichier informatique cr\u00e9\u00e9 par Adobe Systems. C'est un format ouvert dont les sp\u00e9cifications sont publiques et utilisables librement (certains \u00e9l\u00e9ments sont \u00e0 disposition sur le site Adobe). Il est d\u00e9riv\u00e9 du format PostScript et contient des d",
+            "middle": "actuellement le jour. Dans ce dernier, le fichier image du texte est transform\u00e9 en vecteurs au lieu d'un fichier bitmap, ce qui permet l'all\u00e9gement du fichier ainsi que la capacit\u00e9 d'\u00eatre agrandi \u00e0 l'envie. Iooways Fichier PDF d'exemple Le Portable Document Format (qui se traduit de l'anglais en format de document portable >) g\u00e9n\u00e9ralement abr\u00e9g\u00e9 PDF , est un format de fichier informatique cr\u00e9\u00e9 par",
+            "tail": "-IT et PDF-X. Cette version est principallement utilis\u00e9e dans l'industrie graphique lors de la s\u00e9paration des couleurs en quadrichromie, au niveau du RIP Une nouvelle forme de fichiers PDF voit actuellement le jour. Dans ce dernier, le fichier image du texte est transform\u00e9 en vecteurs au lieu d'un fichier bitmap, ce qui permet l'all\u00e9gement du fichier ainsi que la capacit\u00e9 d'\u00eatre agrandi \u00e0 I'envie."
+          },
+          "full_text": "Fichier PDF d'exemple \nLe Portable Document Format (qui se traduit de l'anglais en \u00ab format de document \nportable \u00bb), g\u00e9n\u00e9ralement abr\u00e9g\u00e9 PDF, est un format de fichier informatique cr\u00e9\u00e9 par \nAdobe  Systems.  C'est  un  format  ouvert  dont  les  sp\u00e9cifications  sont  publiques  et \nutilisables librement (certains \u00e9l\u00e9ments sont \u00e0 disposition sur le site Adobe). Il est \nd\u00e9riv\u00e9 du format PostScript et contient des donn\u00e9es au format XML.\nLe format PDF est un format de fichier qui pr\u00e9serve les polices, les images, les objets \ngraphiques et la mise en forme de tout document source, quelles que soient l'application \net la plate-forme utilis\u00e9es pour le cr\u00e9er. Les fichiers PDF peuvent \u00eatre cr\u00e9\u00e9s avec des \noptions personnalis\u00e9es, tant aux niveaux de la compression des images et des textes, \nde la qualit\u00e9 d'impression du fichier, ainsi que du verrouillage (interdiction d'impression, \nde modification...).\nLe format PDF n'est pas un format statique mais un format interactif. Il est en effet \npossible  (gr\u00e2ce  \u00e0  Acrobat  Pro)  d'incorporer  des  champs  de  textes,  des  menus \nd\u00e9roulants, des choix, des calculs... sur un document universel PDF : on parle alors de \nformulaire PDF.\nLe PDF est consultable sur de tr\u00e8s nombreux appareils communicants (ordinateurs, \nassistants personnels num\u00e9riques / PDA, nouveaux t\u00e9l\u00e9phones hybrides...). En effet, le \nlecteur  gratuit,  nomm\u00e9  \u00ab  Adobe  Reader  \u00bb  est disponible  sur  de  tr\u00e8s  nombreuses \nplateformes et syst\u00e8mes d'exploitations : Mac OS, Windows, Linux, Palm OS, Pocket PC, \nSymbian OS, Sun Solaris Sparc, IBM AIX, HP-UX, OS/2 / Warp... De nombreux autes \nlecteurs dont certains sont des logiciels libres, existent \u00e9galement. La g\u00e9n\u00e9ration de \ndocuments dans ce format est possible \u00e0 l'aide de logiciels sp\u00e9cialis\u00e9s, d'imprimantes \nvirtuelles  mais  elle  est  \u00e9galement  possible  automatiquement  dans  certaines  suites \nbureautiques.  C'est  ainsi  que  ce  format  universel  est  consid\u00e9r\u00e9  comme  le  format \nmondial d'\u00e9change (et d'archivage) de documents \u00e9lectroniques.\nIl existe des variantes du format PDF de base, dit PDF 1.3 ou 1.4, des versions \u00ab \nrast\u00e9ris\u00e9es \u00bb (la rast\u00e9risation consiste \u00e0 transformer les textes modifiables en images \nmatricielles fig\u00e9es accompagn\u00e9es des images d'illustration) dites PDF-IT et PDF-X. Cette \nversion est principallement utilis\u00e9e dans l'industrie graphique lors de la s\u00e9paration des \ncouleurs en quadrichromie, au niveau du RIP.\nUne nouvelle forme de fichiers PDF voit actuellement le jour. Dans ce dernier, le fichier \nimage du texte est transform\u00e9 en vecteurs au lieu d'un fichier bitmap, ce qui permet \nl'all\u00e9gement du fichier ainsi que la capacit\u00e9 d'\u00eatre agrandi \u00e0 l'envie.\nIooways\nFichier PDF d'exemple Le Portable Document Format (qui se traduit  de l'anglais en format de document portable >)  g\u00e9n\u00e9ralement abr\u00e9g\u00e9 PDF , est un format de fichier informatique cr\u00e9\u00e9 par Adobe Systems _ C'est un format ouvert dont les sp\u00e9cifications sont publiques et utilisables   librement (certains \u00e9l\u00e9ments sont \u00e0 disposition sur le site Adobe) . II est d\u00e9riv\u00e9 du format PostScript et contient des donn\u00e9es au format XML.\nLe format PDF est un format de fichier qui pr\u00e9serve les polices, les images, les objets graphiques et la mise en forme de tout document source, quelles que soient l'application et la plate-forme utilis\u00e9es pour le cr\u00e9er. Les fichiers PDF peuvent \u00eatre cr\u00e9\u00e9s avec des options personnalis\u00e9es, tant aux niveaux de la compression des images et des textes, de la qualit\u00e9 d'impression du fichier, ainsi que du verrouillage (interdiction d'impression, de modification.. ) \nLe format PDF n'est pas un format statique mais un format interactif. Il est en effet possible   (gr\u00e2ce \u00e0 Acrobat Pro) d'incorporer des champs de textes, des menus d\u00e9roulants, des choix, des calculs. sur un document universel PDF on parle alors de formulaire PDF .\nLe PDF est consultable sur de tr\u00e8s nombreux appareils communicants (ordinateurs, assistants personnels num\u00e9riques PDA nouveaux t\u00e9l\u00e9phones hybrides..) _ En effet, le lecteur gratuit, nomm\u00e9 Adobe Reader est disponible sur de tr\u00e8s nombreuses plateformes et syst\u00e8mes d'exploitations Mac OS, Windows, Linux, Palm OS, Pocket PC, Symbian OS, Sun Solaris Sparc, IBM AIX, HP-UX, 0S/2 Warp. _ De nombreux autes lecteurs dont certains sont des logiciels libres, existent \u00e9galement. La g\u00e9n\u00e9ration de documents dans ce format est possible \u00e0 l'aide de logiciels sp\u00e9cialis\u00e9s  d'imprimantes virtuelles mais elle est \u00e9galement possible automatiquement dans certaines suites bureautiques . C'est ainsi que ce format universel est consid\u00e9r\u00e9 comme le format mondial d'\u00e9change (et d'archivage) de documents \u00e9lectroniques.\nII existe des variantes du format PDF de base, dit PDF 1.3 ou 1.4, des versions rast\u00e9ris\u00e9es (la rast\u00e9risation consiste \u00e0 transformer les textes modifiables en images matricielles fig\u00e9es accompagn\u00e9es des images d'illustration) dites PDF-IT et PDF-X. Cette version est principallement utilis\u00e9e dans l'industrie graphique lors de la s\u00e9paration des couleurs en quadrichromie, au niveau du RIP\nUne nouvelle forme de fichiers PDF voit actuellement le jour. Dans ce dernier, le fichier image du texte est transform\u00e9 en vecteurs au lieu d'un fichier bitmap, ce qui permet l'all\u00e9gement du fichier ainsi que la capacit\u00e9 d'\u00eatre agrandi \u00e0 I'envie.",
+          "warnings": [
+            "ocr_used:image_pages_1_pages"
+          ],
+          "risk_flags": []
+        },
+        "semantic_summary": "### Semantic Profile for Orchestration\n\n**Definition**: Orchestration refers to the automated arrangement, coordination, and management of complex computer systems, middleware, and services.\n\n#### Likely Modeling Use Cases:\n1. **Microservices Management**: Automating the deployment, scaling, and management of microservices in cloud environments.\n2. **Data Integration**: Coordinating data flows between disparate systems and databases for ETL (Extract, Transform, Load) processes.\n3. **Workflow Automation**: Streamlining business processes by automating tasks across various applications and services.\n4. **API Management**: Orchestrating API calls and responses to ensure seamless communication between services.\n5. **Event-Driven Architectures**: Managing event flows in real-time applications to ensure timely processing and response.\n\n#### Risks:\n1. **Complexity**: Increased complexity can lead to difficulties in troubleshooting and maintenance.\n2. **Single Point of Failure**: Centralized orchestration can create vulnerabilities if the orchestrator fails.\n3. **Performance Bottlenecks**: Inefficient orchestration can slow down processes and degrade performance.\n4. **Security Vulnerabilities**: Improperly secured orchestration layers can expose systems to attacks.\n5. **Vendor Lock-In**: Relying on specific orchestration tools may limit flexibility and increase costs.\n\n#### Readiness:\n- **Technical Infrastructure**: Ensure robust cloud or on-premise infrastructure capable of supporting orchestration tools.\n- **Skill Set**: Teams should possess skills in DevOps, cloud computing, and specific orchestration tools (e.g., Kubernetes, Apache Airflow).\n- **Integration Capabilities**: Existing systems must be compatible with orchestration frameworks to facilitate seamless integration.\n- **Governance and Compliance**: Establish clear policies and compliance measures to manage orchestration processes effectively.\n\n### Conclusion:\nOrchestration is a powerful approach to managing complex systems, but it requires careful consideration of use cases, risks, and readiness to ensure successful implementation and operation.",
+        "warnings": [
+          "ocr_used:image_pages_1_pages"
+        ],
+        "risk_flags": []
+      }
+    ],
+    "merged_summary": {
+      "total_rows_csv": 0,
+      "total_columns_csv": 0,
+      "total_documents": 1,
+      "top_risk_flags": [],
+      "warnings": [
+        "ocr_used:image_pages_1_pages"
+      ]
+    },
+    "semantic_summary": "**Executive Semantic Summary for Multi-File Profiling Job**\n\n- **Readiness**: The profiling job has processed 1 document; however, there are no CSV files with rows or columns, indicating limited data availability for analysis.\n\n- **Likely ML Objective Fit**: Given the absence of structured data (CSV), the potential for machine learning applications is currently low. The existing document may require further processing or extraction of relevant features.\n\n- **Blocking Risks**: No significant risk flags were identified, but a warning regarding OCR usage on the document suggests potential issues with data quality or accuracy. This may hinder further analysis and model training.\n\n**Actionable Recommendations**:\n1. Investigate the content of the document to determine if it can be transformed into a structured format.\n2. Address the OCR warning to ensure data integrity before proceeding with any ML objectives.",
+    "warnings": [
+      "ocr_used:image_pages_1_pages"
+    ],
+    "risk_flags": []
+  },
+  "cleaned_data_metadata": {
+    "original_row_count": 5284,
+    "cleaned_row_count": 5195,
+    "rows_removed": 89,
+    "removal_reason_counts": {},
+    "null_values_filled": 0,
+    "duplicates_removed": 0,
+    "quality_improvement_score": 0.9831566994700984
+  },
+  "qa_pairs": [
+    {
+      "question": "Qu'est-ce que le Portable Document Format (PDF) ?",
+      "answer": "Le Portable Document Format, abr\u00e9g\u00e9 PDF, est un format de fichier informatique cr\u00e9\u00e9 par Adobe Systems, qui pr\u00e9serve les polices, les images, les objets graphiques et la mise en forme de tout document source.",
+      "source_file": "pdf-exemple.pdf (segment 1, richness: 0.31)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Pourquoi le format PDF est-il consid\u00e9r\u00e9 comme interactif ?",
+      "answer": "Le format PDF est consid\u00e9r\u00e9 comme interactif car il permet d'incorporer des champs de texte, des menus d\u00e9roulants et des calculs, notamment gr\u00e2ce \u00e0 des outils comme Acrobat Pro.",
+      "source_file": "pdf-exemple.pdf (segment 1, richness: 0.31)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quel est le point principal abord\u00e9 dans le texte concernant le PDF ?",
+      "answer": "Le texte explique que le PDF est un format de fichier ouvert qui pr\u00e9serve la mise en forme des documents et peut \u00eatre utilis\u00e9 sur divers appareils.",
+      "source_file": "pdf-exemple.pdf (segment 1, richness: 0.31)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Que peut-on d\u00e9duire sur la compatibilit\u00e9 des fichiers PDF ?",
+      "answer": "On peut d\u00e9duire que les fichiers PDF sont largement compatibles avec de nombreux appareils communicants, ce qui en fait un format universel pour le partage de documents.",
+      "source_file": "pdf-exemple.pdf (segment 1, richness: 0.31)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quels types d'options personnalis\u00e9es peuvent \u00eatre appliqu\u00e9es lors de la cr\u00e9ation d'un PDF ?",
+      "answer": "Lors de la cr\u00e9ation d'un PDF, on peut personnaliser la compression des images et des textes, la qualit\u00e9 d'impression, ainsi que le verrouillage du fichier.",
+      "source_file": "pdf-exemple.pdf (segment 1, richness: 0.31)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quelles sont les diff\u00e9rences entre un PDF et un format de fichier statique ?",
+      "answer": "Contrairement \u00e0 un format de fichier statique, un PDF permet l'interaction par l'incorporation de formulaires et d'\u00e9l\u00e9ments dynamiques, rendant le document plus flexible.",
+      "source_file": "pdf-exemple.pdf (segment 1, richness: 0.31)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quelles sont les forces du format PDF selon le texte ?",
+      "answer": "Les forces du format PDF incluent sa capacit\u00e9 \u00e0 pr\u00e9server la mise en forme des documents et sa compatibilit\u00e9 avec divers appareils, ce qui facilite le partage et l'acc\u00e8s aux informations.",
+      "source_file": "pdf-exemple.pdf (segment 1, richness: 0.31)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quel est le nom du lecteur gratuit permettant de consulter des fichiers PDF sur de nombreuses plateformes ?",
+      "answer": "Le lecteur gratuit s'appelle \u00ab Adobe Reader \u00bb.",
+      "source_file": "pdf-exemple.pdf (segment 2, richness: 0.34)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Pourquoi le format PDF est-il consid\u00e9r\u00e9 comme le format mondial d'\u00e9change de documents \u00e9lectroniques ?",
+      "answer": "Il est consid\u00e9r\u00e9 comme tel en raison de sa compatibilit\u00e9 avec de nombreux appareils et syst\u00e8mes d'exploitation, ainsi que de la possibilit\u00e9 de g\u00e9n\u00e9rer des documents dans ce format \u00e0 l'aide de divers logiciels.",
+      "source_file": "pdf-exemple.pdf (segment 2, richness: 0.34)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Que permet la nouvelle forme de fichiers PDF qui transforme le texte en vecteurs ?",
+      "answer": "Elle permet d'all\u00e9ger le fichier et d'augmenter sa capacit\u00e9 d'agrandissement sans perte de qualit\u00e9.",
+      "source_file": "pdf-exemple.pdf (segment 2, richness: 0.34)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quels types d'appareils peuvent consulter des fichiers PDF selon le texte ?",
+      "answer": "Des ordinateurs, des assistants personnels num\u00e9riques (PDA) et des t\u00e9l\u00e9phones hybrides peuvent consulter des fichiers PDF.",
+      "source_file": "pdf-exemple.pdf (segment 2, richness: 0.34)",
+      "confidence": 0.85
+    },
+    {
+      "question": "En quoi consiste la rast\u00e9risation des fichiers PDF ?",
+      "answer": "La rast\u00e9risation consiste \u00e0 transformer les textes modifiables en images matricielles fig\u00e9es, accompagn\u00e9es d'images d'illustration.",
+      "source_file": "pdf-exemple.pdf (segment 2, richness: 0.34)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quels syst\u00e8mes d'exploitation sont compatibles avec Adobe Reader ?",
+      "answer": "Adobe Reader est compatible avec Mac OS, Windows, Linux, Palm OS, Pocket PC, Symbian OS, Sun Solaris Sparc, IBM AIX, HP-UX, et OS/2 / Warp.",
+      "source_file": "pdf-exemple.pdf (segment 2, richness: 0.34)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quelle est une limitation des fichiers PDF rast\u00e9ris\u00e9s par rapport aux fichiers vectoriels ?",
+      "answer": "Les fichiers PDF rast\u00e9ris\u00e9s ne permettent pas d'agrandissement sans perte de qualit\u00e9, contrairement aux fichiers vectoriels.",
+      "source_file": "pdf-exemple.pdf (segment 2, richness: 0.34)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quel est le format de fichier cr\u00e9\u00e9 par Adobe Systems?",
+      "answer": "Le format de fichier cr\u00e9\u00e9 par Adobe Systems est le Portable Document Format, abr\u00e9g\u00e9 PDF.",
+      "source_file": "pdf-exemple.pdf (segment 3, richness: 0.29)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quel est l'avantage principal de transformer un fichier image en vecteurs?",
+      "answer": "L'avantage principal de transformer un fichier image en vecteurs est l'all\u00e9gement du fichier et la capacit\u00e9 de l'agrandir sans perte de qualit\u00e9.",
+      "source_file": "pdf-exemple.pdf (segment 3, richness: 0.29)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quelles sp\u00e9cifications sont publiques concernant le format PDF?",
+      "answer": "Les sp\u00e9cifications du format PDF sont publiques et utilisables librement, bien que certains \u00e9l\u00e9ments soient disponibles sur le site d'Adobe.",
+      "source_file": "pdf-exemple.pdf (segment 3, richness: 0.29)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quels types de donn\u00e9es un fichier PDF pr\u00e9serve-t-il?",
+      "answer": "Un fichier PDF pr\u00e9serve les polices, les images, les objets graphiques et la mise en forme de tout document source.",
+      "source_file": "pdf-exemple.pdf (segment 3, richness: 0.29)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Comment le format PDF se distingue-t-il du format bitmap?",
+      "answer": "Le format PDF se distingue du format bitmap car il utilise des vecteurs, permettant une meilleure qualit\u00e9 d'agrandissement et une r\u00e9duction de la taille du fichier.",
+      "source_file": "pdf-exemple.pdf (segment 3, richness: 0.29)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quelles options personnalis\u00e9es peuvent \u00eatre appliqu\u00e9es lors de la cr\u00e9ation d'un fichier PDF?",
+      "answer": "Lors de la cr\u00e9ation d'un fichier PDF, des options personnalis\u00e9es peuvent inclure la compression des images et des textes, la qualit\u00e9 d'impression, ainsi que des restrictions sur l'impression et la modification.",
+      "source_file": "pdf-exemple.pdf (segment 3, richness: 0.29)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quel est le lien entre le format PDF et le format PostScript?",
+      "answer": "Le format PDF est d\u00e9riv\u00e9 du format PostScript, ce qui signifie qu'il en partage certaines caract\u00e9ristiques tout en offrant des fonctionnalit\u00e9s suppl\u00e9mentaires.",
+      "source_file": "pdf-exemple.pdf (segment 3, richness: 0.29)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Qu'est-ce qu'un formulaire PDF ?",
+      "answer": "Un formulaire PDF est un document universel PDF qui incorpore des champs de textes, des menus d\u00e9roulants, des choix et des calculs.",
+      "source_file": "pdf-exemple.pdf (segment 4, richness: 0.33)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quel est le r\u00f4le d'Adobe Reader dans l'utilisation des fichiers PDF ?",
+      "answer": "Adobe Reader est un lecteur gratuit qui permet de consulter des fichiers PDF sur de nombreuses plateformes, rendant le format accessible \u00e0 un large public.",
+      "source_file": "pdf-exemple.pdf (segment 4, richness: 0.33)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Que peut-on d\u00e9duire sur l'\u00e9volution des fichiers PDF ?",
+      "answer": "On peut d\u00e9duire qu'une nouvelle forme de fichiers PDF est en cours de d\u00e9veloppement, ce qui indique une \u00e9volution continue du format.",
+      "source_file": "pdf-exemple.pdf (segment 4, richness: 0.33)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quels syst\u00e8mes d'exploitation supportent Adobe Reader ?",
+      "answer": "Adobe Reader est disponible sur Mac OS, Windows, Linux, Palm OS, Pocket PC, Symbian OS, Sun Solaris Sparc, IBM AIX, HP-UX et OS/2 Warp.",
+      "source_file": "pdf-exemple.pdf (segment 4, richness: 0.33)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quelles sont les variantes du format PDF mentionn\u00e9es dans le texte ?",
+      "answer": "Les variantes mentionn\u00e9es incluent PDF 1.3, PDF 1.4, PDF-IT et PDF-X.",
+      "source_file": "pdf-exemple.pdf (segment 4, richness: 0.33)",
+      "confidence": 0.85
+    },
+    {
+      "question": "En quoi consiste la rast\u00e9risation dans le contexte des fichiers PDF ?",
+      "answer": "La rast\u00e9risation consiste \u00e0 transformer des textes modifiables en images matricielles fig\u00e9es, accompagn\u00e9es d'images d'illustration.",
+      "source_file": "pdf-exemple.pdf (segment 4, richness: 0.33)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quels types de logiciels peuvent g\u00e9n\u00e9rer des fichiers PDF ?",
+      "answer": "Les fichiers PDF peuvent \u00eatre g\u00e9n\u00e9r\u00e9s \u00e0 l'aide de logiciels sp\u00e9cialis\u00e9s d'imprimantes virtuelles et automatiquement dans certaines suites bureautiques.",
+      "source_file": "pdf-exemple.pdf (segment 4, richness: 0.33)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quelle est l'utilisation principale de cette version de fichier PDF?",
+      "answer": "Elle est principalement utilis\u00e9e dans l'industrie graphique lors de la s\u00e9paration des couleurs en quadrichromie, au niveau du RIP.",
+      "source_file": "pdf-exemple.pdf (segment 5, richness: 0.22)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Pourquoi la nouvelle forme de fichiers PDF est-elle avantageuse?",
+      "answer": "Elle permet d'all\u00e9ger le fichier et d'augmenter sa capacit\u00e9 d'agrandissement gr\u00e2ce \u00e0 la transformation du fichier image du texte en vecteurs.",
+      "source_file": "pdf-exemple.pdf (segment 5, richness: 0.22)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quel est le point cl\u00e9 abord\u00e9 dans ce segment?",
+      "answer": "Le segment traite de l'\u00e9volution des fichiers PDF vers une version utilisant des vecteurs au lieu de bitmaps, ce qui am\u00e9liore leur utilisation dans l'industrie graphique.",
+      "source_file": "pdf-exemple.pdf (segment 5, richness: 0.22)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Que peut-on d\u00e9duire sur l'impact de cette nouvelle forme de fichiers PDF sur l'industrie graphique?",
+      "answer": "On peut d\u00e9duire qu'elle facilite le travail de s\u00e9paration des couleurs et am\u00e9liore la qualit\u00e9 d'impression en permettant des agrandissements sans perte de qualit\u00e9.",
+      "source_file": "pdf-exemple.pdf (segment 5, richness: 0.22)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quels types de fichiers sont mentionn\u00e9s dans le texte?",
+      "answer": "Le texte mentionne des fichiers PDF et des fichiers bitmap.",
+      "source_file": "pdf-exemple.pdf (segment 5, richness: 0.22)",
+      "confidence": 0.85
+    },
+    {
+      "question": "En quoi les fichiers PDF utilisant des vecteurs diff\u00e8rent-ils des fichiers bitmap?",
+      "answer": "Les fichiers PDF utilisant des vecteurs permettent un all\u00e9gement du fichier et une meilleure capacit\u00e9 d'agrandissement, contrairement aux fichiers bitmap.",
+      "source_file": "pdf-exemple.pdf (segment 5, richness: 0.22)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quelles sont les limites de l'utilisation de fichiers bitmap mentionn\u00e9es dans le texte?",
+      "answer": "Le texte ne pr\u00e9cise pas directement les limites des fichiers bitmap, mais on peut inf\u00e9rer qu'ils ne permettent pas l'agrandissement sans perte de qualit\u00e9.",
+      "source_file": "pdf-exemple.pdf (segment 5, richness: 0.22)",
+      "confidence": 0.85
+    },
+    {
+      "question": "Quel est le r\u00e9sultat de la transformation du fichier image du texte en vecteurs?",
+      "answer": "Le r\u00e9sultat est un fichier all\u00e9g\u00e9 et capable d'\u00eatre agrandi \u00e0 volont\u00e9.",
+      "source_file": "pdf-exemple.pdf (segment 5, richness: 0.22)",
+      "confidence": 0.85
+    }
+  ],
+  "total_qa_pairs_generated": 36,
+  "data_cleaning_summary": "Cleaned 5284 rows \u2192 5195 rows. Removed 89 rows ({}). Generated 36 Q&A pairs."
+}

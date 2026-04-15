@@ -1,0 +1,30 @@
+{
+  "job_id": "9056f942-b12c-4338-8f30-a3dc56001eb3",
+  "status": "success",
+  "total_files": 1,
+  "file_statuses": [
+    {
+      "filename": "job_salary_prediction_dataset.csv",
+      "status": "success",
+      "file_kind": "csv",
+      "warnings_count": 10,
+      "risk_count": 9
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 250002,
+    "total_columns_csv": 10,
+    "total_documents": 1,
+    "top_risk_flags": [
+      "near_constant_column:certifications",
+      "near_constant_column:company_size",
+      "near_constant_column:education_level",
+      "near_constant_column:experience_years",
+      "near_constant_column:industry",
+      "near_constant_column:job_title",
+      "near_constant_column:location",
+      "near_constant_column:remote_work",
+      "near_constant_column:skills_count"
+    ]
+  }
+}

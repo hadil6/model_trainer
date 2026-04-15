@@ -1,0 +1,212 @@
+{
+  "job_metadata": {
+    "job_id": "9849e58a-ff6b-4121-975c-1d911fcb8fea",
+    "created_at": "2026-03-31T16:22:21.709968Z",
+    "total_files": 1,
+    "status": "success"
+  },
+  "per_file": [
+    {
+      "metadata": {
+        "filename": "test_duplicates.csv",
+        "file_kind": "csv",
+        "size_bytes": 195,
+        "status": "success",
+        "duration_ms": 8807.39
+      },
+      "profile": {
+        "file_kind": "csv",
+        "metadata": {
+          "filename": "test_duplicates.csv",
+          "size_bytes": 195,
+          "row_count": 14,
+          "column_count": 4,
+          "delimiter": ",",
+          "encoding": "ascii"
+        },
+        "quality_checks": {
+          "duplicate_row_ratio": 0.7143,
+          "likely_id_columns": [],
+          "possible_target_candidates": [
+            "age",
+            "group",
+            "id",
+            "name"
+          ],
+          "high_null_columns": [],
+          "near_constant_columns": []
+        },
+        "columns": [
+          {
+            "name": "id",
+            "inferred_type": "Int64",
+            "null_ratio": 0.0,
+            "unique_ratio": 0.6429,
+            "numeric_stats": {
+              "min": 1,
+              "max": 9,
+              "mean": 5.142857142857143,
+              "std": 2.6849192182989805,
+              "q25": 3.0,
+              "q50": 6.0,
+              "q75": 7.0
+            }
+          },
+          {
+            "name": "name",
+            "inferred_type": "String",
+            "null_ratio": 0.0,
+            "unique_ratio": 0.6429,
+            "numeric_stats": null
+          },
+          {
+            "name": "age",
+            "inferred_type": "Int64",
+            "null_ratio": 0.0,
+            "unique_ratio": 0.6429,
+            "numeric_stats": {
+              "min": 20,
+              "max": 28,
+              "mean": 24.214285714285715,
+              "std": 2.5473537227897873,
+              "q25": 22.0,
+              "q50": 24.0,
+              "q75": 26.0
+            }
+          },
+          {
+            "name": "group",
+            "inferred_type": "String",
+            "null_ratio": 0.0,
+            "unique_ratio": 0.2143,
+            "numeric_stats": null
+          }
+        ],
+        "samples": {
+          "random_rows_seed": 42,
+          "rows": [
+            {
+              "id": 3,
+              "name": "Charlie",
+              "age": 23,
+              "group": "A"
+            },
+            {
+              "id": 9,
+              "name": "Ian",
+              "age": 28,
+              "group": "A"
+            },
+            {
+              "id": 5,
+              "name": "Eva",
+              "age": 25,
+              "group": "B"
+            },
+            {
+              "id": 2,
+              "name": "Bob",
+              "age": 22,
+              "group": "B"
+            },
+            {
+              "id": 7,
+              "name": "Grace",
+              "age": 26,
+              "group": "C"
+            },
+            {
+              "id": 6,
+              "name": "Frank",
+              "age": 24,
+              "group": "A"
+            },
+            {
+              "id": 4,
+              "name": "David",
+              "age": 21,
+              "group": "C"
+            },
+            {
+              "id": 6,
+              "name": "Frank",
+              "age": 24,
+              "group": "A"
+            },
+            {
+              "id": 7,
+              "name": "Grace",
+              "age": 26,
+              "group": "C"
+            },
+            {
+              "id": 8,
+              "name": "Hannah",
+              "age": 27,
+              "group": "B"
+            },
+            {
+              "id": 9,
+              "name": "Ian",
+              "age": 28,
+              "group": "A"
+            },
+            {
+              "id": 1,
+              "name": "Alice",
+              "age": 20,
+              "group": "A"
+            },
+            {
+              "id": 3,
+              "name": "Charlie",
+              "age": 23,
+              "group": "A"
+            },
+            {
+              "id": 2,
+              "name": "Bob",
+              "age": 22,
+              "group": "B"
+            }
+          ]
+        },
+        "warnings": [
+          "duplicate_rows_detected:0.7143",
+          "small_dataset_rows:14"
+        ],
+        "risk_flags": [
+          "high_duplicate_row_ratio"
+        ]
+      },
+      "semantic_summary": "### Semantic Profile for Orchestration\n\n**Modeling Use Cases:**\n- **Data Integration:** Combining data from multiple sources while managing duplicates.\n- **Data Quality Management:** Monitoring and improving data quality through deduplication processes.\n- **Analytics and Reporting:** Utilizing clean datasets for accurate insights and decision-making.\n\n**Risks:**\n- **High Duplicate Row Ratio (71.43%):** Significant risk of skewed analysis and reporting due to repeated entries.\n- **Small Dataset Size (14 rows):** Limited data may not represent broader trends, affecting model reliability.\n\n**Readiness:**\n- **Data Quality:** Immediate attention required to address high duplicate ratios; consider implementing deduplication strategies.\n- **Data Completeness:** All columns have a null ratio of 0%, indicating readiness for analysis, but the unique ratio in the 'group' column (21.43%) suggests potential issues with categorical diversity.\n- **Data Structure:** The dataset is well-structured with clear column types, facilitating straightforward modeling once duplicates are resolved.\n\n### Actionable Recommendations:\n1. **Deduplication Process:** Implement a deduplication algorithm to reduce the duplicate row ratio.\n2. **Expand Dataset:** Increase the dataset size for more robust analysis and modeling.\n3. **Categorical Analysis:** Investigate the 'group' column for potential data enrichment to enhance diversity.",
+      "warnings": [
+        "duplicate_rows_detected:0.7143",
+        "small_dataset_rows:14"
+      ],
+      "risk_flags": [
+        "high_duplicate_row_ratio"
+      ]
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 14,
+    "total_columns_csv": 4,
+    "total_documents": 1,
+    "top_risk_flags": [
+      "high_duplicate_row_ratio"
+    ],
+    "warnings": [
+      "duplicate_rows_detected:0.7143",
+      "small_dataset_rows:14"
+    ]
+  },
+  "semantic_summary": "**Executive Semantic Summary for Multi-File Profiling Job**\n\n**Readiness:**  \nThe dataset consists of 14 rows and 4 columns, indicating a small size that may limit the robustness of any analysis or model training.\n\n**ML Objective Fit:**  \nGiven the limited data volume, the potential for machine learning applications is constrained. However, if the objective is to explore patterns or conduct preliminary analysis, it may still be viable.\n\n**Blocking Risks:**  \n- **High Duplicate Row Ratio:** The dataset exhibits a significant level of duplication (71.43%), which could skew results and reduce the reliability of insights.\n- **Small Dataset Size:** With only 14 rows, the dataset may not provide sufficient variability or representativeness for meaningful analysis.\n\n**Recommendations:**  \n- Address the high duplicate row ratio to enhance data quality.\n- Consider augmenting the dataset with additional records to improve analysis and modeling potential.",
+  "warnings": [
+    "duplicate_rows_detected:0.7143",
+    "small_dataset_rows:14"
+  ],
+  "risk_flags": [
+    "high_duplicate_row_ratio"
+  ]
+}

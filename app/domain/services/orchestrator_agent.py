@@ -56,6 +56,11 @@ def _build_profile_summary(profile: dict) -> str:
                 lines.append(f"    SAMPLE_ROWS (first 3): {json.dumps(rows, ensure_ascii=False)}")
             else:
                 lines.append(f"    chars={pmeta.get('character_count')} words={pmeta.get('word_count')} lines={pmeta.get('line_count')}")
+                # PDF-specific enriched metadata
+                if pmeta.get('page_count'):
+                    lines.append(f"    pages={pmeta.get('page_count')} structure={pmeta.get('content_structure', '?')}")
+                    lines.append(f"    has_images={pmeta.get('has_images', False)} total_images={pmeta.get('total_images', 0)}")
+                    lines.append(f"    has_tables={pmeta.get('has_tables', False)} text_ratio={pmeta.get('text_extraction_ratio', '?')}")
                 q = p.get("quality_checks", {})
                 lines.append(f"    garbled={q.get('garbled_ratio', 0):.2f} boilerplate={q.get('boilerplate_ratio', 0):.2f}")
                 lines.append(f"    HEAD_SAMPLE: {p.get('samples', {}).get('head', '')[:200]}")
@@ -86,7 +91,7 @@ class OrchestratorAgent:
     def __init__(self, llm_client: LLMClient | None = None) -> None:
         self.settings = get_settings()
         self.llm_client = llm_client or LLMClient(settings=self.settings)
-        self.model = self.settings.openrouter_orchestrator_model
+        self.model = self.settings.mistral_model
 
     def _build_prompt(self, user_prompt: str, profile_summary: str) -> list[dict[str, str]]:
         system = """Tu es un Expert ML Senior chargé d'évaluer la faisabilité d'un fine-tuning de SLM.

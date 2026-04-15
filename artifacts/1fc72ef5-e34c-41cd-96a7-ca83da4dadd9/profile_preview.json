@@ -1,0 +1,20 @@
+{
+  "job_id": "1fc72ef5-e34c-41cd-96a7-ca83da4dadd9",
+  "status": "success",
+  "total_files": 1,
+  "file_statuses": [
+    {
+      "filename": "pdf-exemple.pdf",
+      "status": "success",
+      "file_kind": "pdf",
+      "warnings_count": 1,
+      "risk_count": 0
+    }
+  ],
+  "merged_summary": {
+    "total_rows_csv": 0,
+    "total_columns_csv": 0,
+    "total_documents": 1,
+    "top_risk_flags": []
+  }
+}

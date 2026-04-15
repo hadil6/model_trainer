@@ -1,0 +1,74 @@
+[
+  {
+    "instruction": "What’s the highest salary paid to a Data Scientist in this dataset?",
+    "input": "",
+    "output": "The highest salary for a Data Scientist here is **$172,369**, paid to someone with **19 years of experience**, a **Diploma**, working in **Consulting** at a **small company** in **Canada** with **1 certification** and **13 skills**.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does salary vary for Cybersecurity Analysts based on experience?",
+    "input": "",
+    "output": "Salaries for Cybersecurity Analysts range from **$132,855** (1 year experience, **Master’s degree**, **1 skill**, **2 certifications**) to **$164,306** (12 years experience, **High School**, **15 skills**, **5 certifications**). Experience and skills count heavily here.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which job title has the lowest average salary in this dataset?",
+    "input": "",
+    "output": "The **Data Analyst** role has the lowest salary at **$98,446**, despite having **15 years of experience**, a **Bachelor’s degree**, and **19 skills**—likely due to working in **Media** at a **startup** with **no certifications** and **remote work**.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does remote work impact salaries for Software Engineers?",
+    "input": "",
+    "output": "For Software Engineers, **remote work** (e.g., **$152,079** for **2 years of experience**, **Diploma**, **3 skills**, **4 certifications**) doesn’t significantly outpace **hybrid/no remote** (e.g., **$196,580** for **10 years of experience**, **PhD**, **1 skill**, **5 certifications** in **Manufacturing**). Location and education level matter more.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What’s the salary range for Cloud Engineers in this dataset?",
+    "input": "",
+    "output": "Cloud Engineers earn between **$185,335** (18 years experience, **High School**, **15 skills**, **2 certifications**, **remote**) and **$185,335** (only one entry). Their salary is high due to **enterprise-level** roles in **Telecom** despite lower education levels.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does education level affect salaries for Machine Learning Engineers?",
+    "input": "",
+    "output": "A **Bachelor’s degree** (4 years experience, **$164,658**) pays less than a **PhD** (11 years experience, **$193,136**), even with fewer skills (7 vs. 11). The **PhD holder** works in **Media** at an **enterprise**, while the **Bachelor’s** is in **Healthcare** at a **small company**—industry and experience drive the gap.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What’s the salary difference between a Data Scientist with 12 years of experience and one with 19 years?",
+    "input": "",
+    "output": "A **12-year** Data Scientist earns **$157,447** (Bachelor’s, **16 skills**, **small tech company**), while a **19-year** one earns **$172,369** (Diploma, **13 skills**, **consulting small company**). The **7-year jump in experience** adds **$14,922**, but education and industry shift matter too.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which job title has the highest salary-to-skills ratio?",
+    "input": "",
+    "output": "The **Software Engineer** with **1 skill** (10 years experience, **PhD**, **5 certifications**, **$196,580**) has the highest ratio—**$196,580 per skill**—due to **PhD-level expertise** and **enterprise manufacturing** role, outweighing skill quantity.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How do certifications impact salaries for Cybersecurity Analysts?",
+    "input": "",
+    "output": "More certifications correlate with higher salaries: **5 certifications** (1 year experience, **$139,804**) vs. **2 certifications** (10 years experience, **$139,097**). However, the **12-year analyst with 5 certifications** earns **$164,306**, proving experience and skills count more than certifications alone.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "What’s the salary trend for jobs in the Technology industry?",
+    "input": "",
+    "output": "Technology roles vary widely: **Data Scientist ($157,447–$172,369)**, **Software Engineer ($152,079–$196,580)**, and **Cybersecurity Analyst ($139,804)**. Higher salaries often come with **PhD/advanced degrees**, **enterprise roles**, or **specialized skills** (e.g., **16 skills for Data Scientists**).",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "How does company size affect salaries for Cybersecurity Analysts?",
+    "input": "",
+    "output": "Salaries increase with company size: **Startup ($132,855)**, **Medium ($139,097)**, and **Large ($164,306)**. The **large company** pays **$25,209 more** despite **1 year of experience** and **High School education**, highlighting the premium for **enterprise stability** and **scale**.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  },
+  {
+    "instruction": "Which location pays the highest salary for a job title in this dataset?",
+    "input": "",
+    "output": "The **UK** pays the highest salary for a **Software Engineer ($196,580)**, despite **1 skill** and **PhD education**, due to **enterprise manufacturing** roles. Other high earners include **Singapore ($193,136)** for **Machine Learning Engineers** and **Canada ($172,369)** for **Data Scientists**—all in **enterprise/consulting** roles.",
+    "system": "You are an expert assistant. Answer questions accurately and completely based on your knowledge."
+  }
+]
